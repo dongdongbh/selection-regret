@@ -1,0 +1,84 @@
+{
+  "inputs": [
+    {
+      "path": "global_metadata.yaml",
+      "sha256": "cf14bec6e7ce2d57f3e57957664d9598f49718a68463ba7748802ba482a5c362"
+    },
+    {
+      "path": "evaluation_sessions/*/metadata.yaml",
+      "sha256": "09bb9ce319621cbad6d04924125683e2ccfad5be2ce988eac53ce0eb3966e259",
+      "n_files": 3284,
+      "note": "corpus digest = sha256 of the sorted sha256sum listing in input_digests.txt"
+    }
+  ],
+  "config": {
+    "command": "parse",
+    "dump": "data/dump",
+    "dump_realpath": "<data>/roboarena/dump",
+    "valid_preferences": [
+      "A",
+      "B",
+      "TIE"
+    ],
+    "slot_letters": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "numeric_slot_fields": [
+      "binary_success",
+      "partial_success",
+      "duration"
+    ],
+    "video_suffixes": [
+      ".mp4"
+    ],
+    "forced_overwrite": true,
+    "validation": "every slot A..G validated: mapping with a non-empty string policy_name; numeric fields must be real finite numbers when present (bools/strings rejected, never coerced); text fields must be strings; duplicate slot episode-directories rejected; unknown preference values are failures and exit the command 2"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-08-02T20:45:50Z",
+  "row_counts": {
+    "sessions_parsed": 3284,
+    "sessions_skipped": 0,
+    "skip_reasons": {},
+    "exception_classes": {},
+    "preference_counts": {
+      "TIE": 479,
+      "B": 1401,
+      "A": 1404
+    },
+    "unexpected_preference_values": {},
+    "total_policy_episodes": 9589,
+    "missing_numeric_fields": {},
+    "slot_vs_episode_dir_reconciliation": {
+      "histogram": {
+        "slots=2,dirs=2": 2672,
+        "slots=4,dirs=4": 13,
+        "slots=7,dirs=7": 599
+      },
+      "sessions_with_mismatch": 0
+    },
+    "episodes_per_policy": {
+      "pi0_droid": 1431,
+      "paligemma_fast_specialist_droid": 1392,
+      "paligemma_fast_droid": 1387,
+      "paligemma_vq_droid": 1198,
+      "paligemma_diffusion_droid": 1171,
+      "pi0_fast_droid": 1168,
+      "paligemma_binning_droid": 1068,
+      "pi05_droid": 564,
+      "dam": 60,
+      "dreaming_zebra": 58,
+      "floppy_bagel_525k_temp1p0": 33,
+      "floppy_bagel_420k": 29,
+      "floppy_bagel_285k_temp1p0": 12,
+      "floppy_bagel_90k_temp1p0": 10,
+      "floppy_bagel_195k_temp1p0": 8
+    }
+  }
+}

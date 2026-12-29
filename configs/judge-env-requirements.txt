@@ -1,0 +1,42 @@
+# RoboJudge judge-arm environment — EXACT pins (do not float).
+#
+# Why these versions:
+#   transformers==4.57.1  RoboReward-4B/8B config.json declares transformers_version
+#                         4.57.1 and model_type "qwen3_vl"; Cosmos-Reason2-8B declares
+#                         4.57.0.dev0 with the same model_type.  Qwen3-VL support first
+#                         shipped in transformers 4.57.0, so anything older CANNOT load
+#                         three of the five judges.  4.57.1 also carries native
+#                         "internvl" (since 4.52) and "qwen2_5_vl" (since 4.49), so one
+#                         version covers the whole roster.
+#   torch==2.11.0         LOCKED (lock item 9); cu128 wheels; 2.9.1 was superseded —
+#                         H100 (sm90, an HPC cluster) and L40S (sm89, the lab GPU pool).
+#   qwen-vl-utils==0.0.14  # see note above: 0.0.8 lacks return_video_kwargs  the version pinned by the Qwen2.5-VL-7B/72B model cards.
+#   av==15.1.0            PyAV bundles ffmpeg; the clusters have no system ffmpeg.
+#   open_clip_torch/timm  SigLIP2 similarity arm (ViT-B-16-SigLIP2-256, webli).
+#
+# Two-step install (scripts/env.sh does this).  torch/torchvision come from the
+# PyTorch CUDA index, everything else from PyPI; mixing the two indexes in one
+# resolve makes uv pick tqdm/etc. from the torch index and fail.
+#   step 1: uv pip install --index-url https://download.pytorch.org/whl/cu128 \
+#              torch==2.9.1 torchvision==0.26.0
+#   step 2: uv pip install -r configs/judge-env-requirements.txt
+torch==2.11.0
+torchvision==0.26.0
+transformers==4.57.1
+accelerate==1.11.0
+qwen-vl-utils==0.0.14  # see note above: 0.0.8 lacks return_video_kwargs
+av==15.1.0
+open_clip_torch==3.3.0
+timm==1.0.28
+pillow==11.3.0
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==21.0.0
+scipy==1.15.3
+pyyaml==6.0.2
+choix==0.3.5
+tqdm==4.67.1
+matplotlib==3.10.6
+huggingface_hub==0.36.0
+sentencepiece==0.2.1
+einops==0.8.1

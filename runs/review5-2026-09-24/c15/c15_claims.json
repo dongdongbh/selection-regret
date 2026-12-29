@@ -1,0 +1,294 @@
+{
+  "task": "c15: what claim does each of the nine audited papers use its evaluator-reality correlation(s) to support?",
+  "date": "2026-09-24",
+  "categories": {
+    "a": "fixed-candidate ordering: ordering the specific policies/checkpoints evaluated",
+    "b": "generalization across tasks, environments or scenes",
+    "c": "generalization across policies: the evaluator ranks/predicts real performance of policies in general, including new ones",
+    "d": "other (stated per paper)"
+  },
+  "verdict_question": "Does judging the paper's policy-level coefficients as evidence for generalization across policies match the paper's own claim?",
+  "sources": "Cached arXiv text layers our local copies (not released) (pdftotext). All nine cached versions equal the latest arXiv version on 2026-09-24 (checked on arxiv.org/abs). 'txt_line_verified' is the first line of the quote in that .txt file, found by verify_quotes.py (whitespace and line-break hyphens normalized).",
+  "papers": [
+    {
+      "paper": "WorldEval",
+      "arxiv": "2505.19017",
+      "version_read": "v1",
+      "categories": [
+        "a",
+        "b",
+        "d",
+        "c (implicit)"
+      ],
+      "category_notes": "a: ranks the four policies and checkpoints within one policy. b: appendix claims correlation holds in unseen backgrounds/objects/tasks (r = 0.927). d: safety detector, beats real-to-sim, FID as a cheap ranking metric; Table 2 correlations compare action encoders. c: only implicit, through general wording ('reliable proxy for real-world robot evaluation').",
+      "quotes": [
+        {
+          "text": "WorldEval effectively ranks various robot policies and individual checkpoints within a single policy, and functions as a safety detector to prevent dangerous actions by newly developed robot models.",
+          "location": "Abstract",
+          "txt_line_verified": 29
+        },
+        {
+          "text": "We observe a robust correlation in relative performance between generated videos and real-world conditions across all four policies evaluated. This correlation supports the effectiveness of WorldEval as a tool for measuring performance during policy development.",
+          "location": "Sec. 4.1, results paragraph next to Figure 4 / Table 1",
+          "txt_line_verified": 336
+        },
+        {
+          "text": "The experimental results demonstrate that WorldEval serves as a reliable proxy for real-world robot evaluation.",
+          "location": "Sec. 4.1, last sentence",
+          "txt_line_verified": 342
+        }
+      ],
+      "interpretation": "The paper uses the correlation over its four named policies to say WorldEval ranks policies and checkpoints, then states a general 'reliable proxy' conclusion without a held-out-policy test.",
+      "verdict": "partly",
+      "verdict_reason": "The measured claim is about 'all four policies evaluated' (fixed candidates). The paper does generalize in words ('reliable proxy for real-world robot evaluation'), so testing that wording is fair, but the paper never states that the evaluator ranks new, unseen policies. Its explicit generalization claim is about new environments and objects, not new policies.",
+      "caveat": "Policy2Vec conditions the video model on each evaluated policy's own latent actions (App. B: 'we use latent actions from the final policy checkpoint to fine-tune the video generation model'), so the evaluator is partly tailored to each evaluated policy."
+    },
+    {
+      "paper": "WorldGym",
+      "arxiv": "2506.00613",
+      "version_read": "v3",
+      "categories": [
+        "b",
+        "a",
+        "c (implicit)",
+        "d"
+      ],
+      "category_notes": "b: the r = 0.78 is computed over per-task points (17 tasks x 3 policies), so it is task-level agreement. a: ranking of RT-1-X/Octo/OpenVLA, versions, sizes and checkpoints is shown by mean success rates, not by the correlation. c: contribution bullet phrases it as a general property of one world model. d: testing policies on OOD tasks.",
+      "quotes": [
+        {
+          "text": "We evaluate a set of VLA-based real-robot policies in the world model using only initial frames from real robots, and show that policy success rates within the world model highly correlate with real-world success rates. Moreoever, we show that WorldGym is able to preserve relative policy rankings across different policy versions, sizes, and training checkpoints.",
+          "location": "Abstract",
+          "txt_line_verified": 20
+        },
+        {
+          "text": "We find that real-world task performance is strongly correlated with the task performance reported by the world model, achieving a Pearson correlation of r = 0.78.",
+          "location": "Sec. 4.1, Quantitative Evaluation (Figure 4a)",
+          "txt_line_verified": 432
+        },
+        {
+          "text": "We show a single world model learned on data from diverse tasks and environments can enable policy value estimates that highly correlate with real-world policy success rates.",
+          "location": "Sec. 1, contribution list",
+          "txt_line_verified": 139
+        }
+      ],
+      "interpretation": "The paper uses r = 0.78 to show per-task success agreement for three policies, and shows ranking preservation separately with averages and known orderings.",
+      "verdict": "partly",
+      "verdict_reason": "The coefficient is a pooled (task, policy) correlation, and the paper reads it as task-level agreement. The cross-policy claim ('preserve relative policy rankings') rests on 3 policies plus known version/checkpoint orderings, not on the r. Treating r = 0.78 as policy-level evidence goes beyond how the paper uses it.",
+      "caveat": "Our table already notes the policy-level n is 3."
+    },
+    {
+      "paper": "PolaRiS",
+      "arxiv": "2512.16881",
+      "version_read": "v2",
+      "categories": [
+        "a",
+        "b",
+        "c (implicit)",
+        "d"
+      ],
+      "category_notes": "a: 'accurately ranking real-world policy performance'. b: the main generalization claim is zero-shot evaluation in unseen simulated environments. c: implicit in 'tool for cheaply and rapidly estimating VLA performance during research and development'. d: PolaRiS beats existing sim benchmarks, Libero-score and Ctrl-World.",
+      "quotes": [
+        {
+          "text": "Through extensive paired evaluations between simulation and the real world, we demonstrate that PolaRiS evaluations provide a much stronger correlation to real world generalist policy performance than existing simulated benchmarks.",
+          "location": "Abstract",
+          "txt_line_verified": 23
+        },
+        {
+          "text": "PolaRiS achieves strong real-to-sim correlation in unseen environments, accurately ranking real-world policy performance via simulation.",
+          "location": "Figure 6 caption (Sec. 5.2)",
+          "txt_line_verified": 398
+        },
+        {
+          "text": "While we find that scores correlate well, we emphasize that the simulated evaluations in our experiments only capture a small subset of the capabilities tested in RoboArena",
+          "location": "Sec. 5.2, paragraph on RoboArena correlation (Figure 8)",
+          "txt_line_verified": 466
+        }
+      ],
+      "interpretation": "The correlations support two claims: PolaRiS ranks the tested policies correctly, and it keeps doing so in simulated environments it was not co-trained on.",
+      "verdict": "partly",
+      "verdict_reason": "The paper's explicit generalization axis is environments, not policies. The co-training recipe is called 'policy-agnostic' and the tool is pitched for estimating VLA performance during development, which implies use on new policies, but no held-out-policy test is claimed. The authors themselves hedge the RoboArena r = 0.98.",
+      "caveat": "Every evaluated policy is first co-finetuned on simulation data, so the evaluated object is the co-finetuned policy."
+    },
+    {
+      "paper": "SC3-Eval",
+      "arxiv": "2606.18610",
+      "version_read": "v3",
+      "categories": [
+        "a",
+        "b",
+        "c (stated as a design goal, not tested)",
+        "d"
+      ],
+      "category_notes": "a: MMRV and ranking of the seven pi0.5 checkpoints, framed as checkpoint selection. b: generalization to a held-out task (reverse table bussing). c: the abstract names generalizing 'to policies whose behaviors lie outside the training distribution' as a challenge, but no result is framed as a test of it. d: reproduces per-trajectory failure modes; beats three video-model baselines.",
+      "quotes": [
+        {
+          "text": "Across seven real-world vision-language-action policies, SC3-Eval attains a closed-loop Pearson correlation of 0.929 and MMRV of 0.119, outperforming three strong prior video-model-based baselines, and generalizes to new tasks.",
+          "location": "Abstract",
+          "txt_line_verified": 41
+        },
+        {
+          "text": "Our evaluator attains the best MMRV in all four offline/online and in-distribution/out-of-distribution settings, preserving the ranking of policy checkpoints more accurately than every baseline regardless of evaluation mode or task split.",
+          "location": "Sec. 4.2, results paragraph next to Table 1 / Figure 4",
+          "txt_line_verified": 327
+        },
+        {
+          "text": "The Mean Maximum Rank Violation (MMRV) [11] captures the consistency of pairwise policy rankings, the relative ordering property most directly relevant to checkpoint selection in practice.",
+          "location": "Sec. 2, Problem formulation",
+          "txt_line_verified": 200
+        }
+      ],
+      "interpretation": "The correlations support ranking a fixed set of pi0.5 checkpoints, beating baselines, and holding up on one held-out task.",
+      "verdict": "partly",
+      "verdict_reason": "The results are framed as checkpoint ranking and task generalization. The abstract lists generalizing to out-of-distribution policies as a challenge the method addresses, so the paper does gesture at category c, but all seven points are checkpoints of one architecture and no claim says the evaluator ranks new policy families.",
+      "caveat": "The 0.929 pools 21 (checkpoint, criterion) points from 7 checkpoints."
+    },
+    {
+      "paper": "RoboWorld",
+      "arxiv": "2607.01060",
+      "version_read": "v4",
+      "categories": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "category_notes": "a: the ranking of the 8 RoboArena policies matches the leaderboard. b: 'across tasks and environments', 'beyond its training environments', extreme synthetic environments (r = 0.970). c: stated generally ('world-model rollouts can approximate real-world policy rankings'; 'substitute for real-world evaluations of generalist robot policies'). d: cost (100 H100 GPU hours).",
+      "quotes": [
+        {
+          "text": "Together, these components enable ROBOWORLD to align strongly with real-world robot evaluation across tasks and environments, achieving Pearson’s r = 0.989 and Spearman’s ρ = 0.970.",
+          "location": "Abstract",
+          "txt_line_verified": 35
+        },
+        {
+          "text": "ROBOWORLD shows strong positive correlation with the RoboArena leaderboard across the eight evaluated policies, achieving Pearson r = 0.989 and Spearman ρ = 0.970 (Figure 5a). The resulting policy ranking closely matches the real-world leaderboard under GPT-4o scoring.",
+          "location": "Sec. 5.3, results paragraph (Figure 5a)",
+          "txt_line_verified": 515
+        },
+        {
+          "text": "Across RoboArena policies, ROBOWORLD achieves high correlation with real-world evaluation, showing that world-model rollouts can approximate real-world policy rankings while substantially reducing evaluation cost.",
+          "location": "Sec. 6, Conclusion",
+          "txt_line_verified": 604
+        }
+      ],
+      "interpretation": "The paper uses the 8-policy correlation to claim that its world model can stand in for real-world ranking of generalist policies.",
+      "verdict": "yes",
+      "verdict_reason": "The paper states the result as a general property ('world-model rollouts can approximate real-world policy rankings') and frames the experiment as testing a 'substitute for real-world evaluations of generalist robot policies'. The world model is trained on DROID, not on the evaluated policies' rollouts. Judging the n = 8 coefficient as evidence for cross-policy ranking matches the paper's own claim.",
+      "caveat": "The 8 policies are simply all open-source RoboArena policies at the data dump; there is no held-out policy split."
+    },
+    {
+      "paper": "dWorldEval",
+      "arxiv": "2604.22152",
+      "version_read": "v1",
+      "categories": [
+        "a",
+        "b",
+        "c (implicit)",
+        "d"
+      ],
+      "category_notes": "a: ranking of pi0 checkpoints and of pi0/DexVLA/DP. b: across domains (LIBERO, RoboTwin, real robot). c: 'accurate policy ranking across diverse architectures' is phrased generally. d: beats WorldEval, Ctrl-World, WorldGym; Delta-LPIPS as a diagnostic.",
+      "quotes": [
+        {
+          "text": "Furthermore, its estimated success rates correlate strongly with actual execution performance (Pearson r ≈0.9), enabling accurate ranking of policies across capabilities.",
+          "location": "Sec. 1, contribution list",
+          "txt_line_verified": 65
+        },
+        {
+          "text": "Is dWorldEval a reliable proxy for assessing diverse robot policies? Specifically, does the performance estimated via closed-loop rollouts strongly correlate with real execution and accurately rank policies across different architectures and training stages?",
+          "location": "Sec. 4, research question RQ4",
+          "txt_line_verified": 191
+        },
+        {
+          "text": "This alignment enables accurate policy ranking across diverse architectures, bringing scalable evaluation closer to practice.",
+          "location": "Sec. 5, Conclusion",
+          "txt_line_verified": 466
+        }
+      ],
+      "interpretation": "The paper uses r of about 0.9 to claim it ranks policies of different architectures and training stages, across three platforms.",
+      "verdict": "partly",
+      "verdict_reason": "The wording ('accurate policy ranking across diverse architectures') reaches toward category c. The evidence is pi0 checkpoints (count unstated) and three named architectures on RoboTwin. The paper does not claim ranking of new, unseen policies.",
+      "caveat": "The LIBERO world-model training data include '1k failed rollouts from suboptimal policies' and the test set uses 'failure rollouts collected from undertrained checkpoints'. The paper does not say whether these overlap with the evaluated checkpoints. Unclear, not asserted."
+    },
+    {
+      "paper": "PiL-World",
+      "arxiv": "2606.05773",
+      "version_read": "v1",
+      "categories": [
+        "a",
+        "d"
+      ],
+      "category_notes": "a: agreement across checkpoints of one policy (pi0) on three tasks. d: closed-loop success-rate gap (63.2% to 12.0%), hallucination-free ratio, single-step visual quality.",
+      "quotes": [
+        {
+          "text": "PiL-World achieves a Pearson correlation of 0.94 between real and imagined success rates, indicating strong real–imagined agreement across task–checkpoint settings. This suggests that PiL-World can reflect relative policy performance, making imagined rollouts more useful as an evaluation proxy rather than only qualitative visualization.",
+          "location": "Sec. 4.3, paragraph next to Figure 3",
+          "txt_line_verified": 407
+        },
+        {
+          "text": "First, we evaluate only three dual-arm manipulation tasks, and broader tasks, object configurations, and robot platforms are needed to better assess generalization.",
+          "location": "Sec. 6, Limitations",
+          "txt_line_verified": 452
+        }
+      ],
+      "interpretation": "The correlation supports only that imagined and real success rates agree across the tested (task, checkpoint) settings of one pi0 policy; the authors say generalization is not yet assessed.",
+      "verdict": "no",
+      "verdict_reason": "The claim is 'relative policy performance' across checkpoints of one policy on three tasks, and the paper explicitly defers generalization. The world model is also fine-tuned on target-task data from the same robot setup. Reading r = 0.94 as evidence for cross-policy generalization overstates the paper.",
+      "caveat": "The number of checkpoints behind r = 0.94 is never stated."
+    },
+    {
+      "paper": "GigaWorld-1",
+      "arxiv": "2607.02642",
+      "version_read": "v1",
+      "categories": [
+        "d"
+      ],
+      "category_notes": "d: the audited coefficient (Spearman 0.7574) is agreement between a LoRA-tuned VLM judge and human WMES ratings. WMES rates how faithfully a world-model rollout reproduces the real outcome. The paper uses it to validate the VLM judge for comparing world models ('method-level WMES comparison'), not to rank policies.",
+      "quotes": [
+        {
+          "text": "predictions further correlate well with human scores, achieving Spearman correlation 0.7574 and Kendall 𝜏𝑏 0.7507. These results show that VLM-based evaluation closely follows human judgment trends and provides a reliable proxy for method-level WMES comparison.",
+          "location": "Sec. 5.1, Finding 5 (Table 1)",
+          "txt_line_verified": 897
+        },
+        {
+          "text": "Table 1: Overall agreement metrics on 5,000+ videos. We compare VLM-predicted scores against human ground-truth scores.",
+          "location": "Sec. 5.1, Table 1 caption",
+          "txt_line_verified": 894
+        }
+      ],
+      "interpretation": "This correlation checks an automatic judge against human judges of world-model rollouts; it says nothing directly about policy ranking.",
+      "verdict": "no",
+      "verdict_reason": "The coefficient is not an evaluator-reality correlation over policies. The paper's claim is that a VLM can replace human raters when comparing world models. The paper's own policy-level claims (Figure 16, task-level success alignment) are not in our table.",
+      "caveat": "Our c5 table row 82 labels the unit 'metric submission'. The paper says Table 1 covers 5,000+ videos (VLM vs human). The 'metric submission' analysis is a different one (Sec. 5.1, Figure 4, Pearson per submitted metric). Whether the Spearman is computed per video or per method is not stated. Fix the unit label."
+    },
+    {
+      "paper": "SimRealRecipe",
+      "arxiv": "2606.10366",
+      "version_read": "v1",
+      "categories": [
+        "d",
+        "a"
+      ],
+      "category_notes": "d: compares simulators (SIMPLER, VLA-Arena, REALM, ...) as proxies, tests perturbation-sensitivity alignment, and measures the effect of simulator post-training and data amount. a: ranking the five fixed policies, framed as model selection.",
+      "quotes": [
+        {
+          "text": "We conduct a systematic study across multiple simulation platforms, VLA policies, tasks, and perturbation factors, measuring whether simulated evaluation preserves real-world conclusions in terms of policy ranking consistency, performance correlation, and perturbation-wise failure patterns.",
+          "location": "Abstract",
+          "txt_line_verified": 20
+        },
+        {
+          "text": "Compared with the original zero-shot evaluation, fine-tuning improves the average policy-ranking Spearman correlation from 0.700 to 0.875, while reducing Proxy MMRV from 0.030 to 0.015. This indicates that post-training makes the simulator less likely to produce high-margin ranking mistakes when used for model selection.",
+          "location": "Sec. 4.3, Observation 3 (Table 4)",
+          "txt_line_verified": 464
+        },
+        {
+          "text": "Therefore, the results should not be interpreted as a definitive ranking of existing simulators or policies.",
+          "location": "Sec. 5, Conclusion, Limitation, and Future work",
+          "txt_line_verified": 535
+        }
+      ],
+      "interpretation": "The paper uses its 5-policy coefficients to compare simulators and simulator-use choices, and says outright that the results are bounded to its finite policy set.",
+      "verdict": "no",
+      "verdict_reason": "The coefficients are tools to compare simulators and training choices, not evidence that any simulator predicts new policies. The authors disclaim general conclusions about simulators or policies. Our critique still applies to the claim they do make (which simulator is better, and whether post-training helps, on n = 5), but it should be framed as that, not as a cross-policy generalization claim.",
+      "caveat": "Observation 3 sensitivity correlations (0.924/0.955, 0.875/0.970) are over perturbation sensitivities, not a stated number of policies."
+    }
+  ]
+}

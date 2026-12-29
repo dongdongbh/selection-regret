@@ -1,0 +1,98 @@
+{
+  "audit_episodes": 5106,
+  "audit_sessions": 2553,
+  "episodes_per_policy": {
+    "pi0_droid": 898,
+    "paligemma_fast_droid": 851,
+    "paligemma_fast_specialist_droid": 847,
+    "paligemma_vq_droid": 660,
+    "paligemma_diffusion_droid": 654,
+    "pi0_fast_droid": 642,
+    "paligemma_binning_droid": 554
+  },
+  "per_split": {
+    "train": {
+      "their_rollouts": 2750,
+      "overlapping_episodes": 876,
+      "fraction_of_audit_set": 0.1716,
+      "overlapping_sessions": 438,
+      "by_policy": {
+        "pi0_droid": 147,
+        "paligemma_fast_droid": 130,
+        "paligemma_diffusion_droid": 129,
+        "paligemma_vq_droid": 125,
+        "pi0_fast_droid": 122,
+        "paligemma_fast_specialist_droid": 118,
+        "paligemma_binning_droid": 105
+      }
+    },
+    "val": {
+      "their_rollouts": 673,
+      "overlapping_episodes": 214,
+      "fraction_of_audit_set": 0.0419,
+      "overlapping_sessions": 137,
+      "by_policy": {
+        "pi0_fast_droid": 37,
+        "paligemma_binning_droid": 36,
+        "pi0_droid": 34,
+        "paligemma_diffusion_droid": 32,
+        "paligemma_fast_droid": 28,
+        "paligemma_vq_droid": 26,
+        "paligemma_fast_specialist_droid": 21
+      }
+    },
+    "test": {
+      "their_rollouts": 676,
+      "overlapping_episodes": 232,
+      "fraction_of_audit_set": 0.0454,
+      "overlapping_sessions": 139,
+      "by_policy": {
+        "pi0_droid": 37,
+        "paligemma_fast_droid": 34,
+        "paligemma_fast_specialist_droid": 34,
+        "paligemma_vq_droid": 33,
+        "paligemma_diffusion_droid": 32,
+        "pi0_fast_droid": 32,
+        "paligemma_binning_droid": 30
+      }
+    }
+  },
+  "union_of_splits": {
+    "their_rollouts": 4099,
+    "overlapping_episodes": 1322,
+    "fraction_of_audit_set": 0.2589,
+    "overlapping_sessions": 714,
+    "by_policy": {
+      "pi0_droid": 218,
+      "paligemma_diffusion_droid": 193,
+      "paligemma_fast_droid": 192,
+      "pi0_fast_droid": 191,
+      "paligemma_vq_droid": 184,
+      "paligemma_fast_specialist_droid": 173,
+      "paligemma_binning_droid": 171
+    }
+  },
+  "source": {
+    "dataset": "teetone/RoboReward",
+    "files": [
+      "train/metadata.jsonl",
+      "val/metadata.jsonl",
+      "test/metadata.jsonl"
+    ],
+    "matched_on": "robo_arena/<session-uuid>_<SLOT>_<view>.mp4"
+  },
+  "contamination_rate_per_policy": {
+    "paligemma_binning_droid": 0.3087,
+    "pi0_fast_droid": 0.2975,
+    "paligemma_diffusion_droid": 0.2951,
+    "paligemma_vq_droid": 0.2788,
+    "pi0_droid": 0.2428,
+    "paligemma_fast_droid": 0.2256,
+    "paligemma_fast_specialist_droid": 0.2043
+  },
+  "affects": [
+    "roboreward_4b",
+    "roboreward_8b"
+  ],
+  "note": "These episodes are IN RoboReward's own dataset.  Judges outside the RoboReward family are not affected by this particular overlap (their base models may still have seen public data, which this check does not measure).  Report tau on the clean subset alongside tau on the full set for every judge."
+}

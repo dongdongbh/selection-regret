@@ -1,0 +1,11 @@
+# primary policy set; Bradley-Terry, ties = 0.5 wins to each side; mean log-strength = 0.
+# CIs: 95% percentile interval over 10000 session-level bootstrap draws (seed 20260802, ridge 1e-06).
+# ci_estimand: BT MLE (ridge=1e-06 numerical only; 0/10000 resamples separated)
+rank,policy,episodes,n_comparisons,wins,losses,ties,half_wins,bt_log_strength,bt_ci_lo,bt_ci_hi,bootstrap_mean,bootstrap_sd,bt_strength,ci_estimand
+1,pi0_fast_droid,1168,642.0,352,196,94,399.0,0.648144,0.514272,0.790355,0.650761,0.070856,1.911990,BT-MLE(ridge=1e-06)
+2,paligemma_diffusion_droid,1171,654.0,313,231,110,368.0,0.472307,0.345214,0.606112,0.474294,0.067202,1.603690,BT-MLE(ridge=1e-06)
+3,paligemma_vq_droid,1198,660.0,332,220,108,386.0,0.443031,0.309486,0.581081,0.444883,0.068803,1.557420,BT-MLE(ridge=1e-06)
+4,paligemma_fast_specialist_droid,1392,847.0,410,298,139,479.5,0.426819,0.312131,0.546108,0.428748,0.059634,1.532375,BT-MLE(ridge=1e-06)
+5,paligemma_fast_droid,1387,851.0,398,314,139,467.5,0.365355,0.251815,0.485664,0.367545,0.059331,1.441026,BT-MLE(ridge=1e-06)
+6,pi0_droid,1431,898.0,360,412,126,423.0,0.113486,-0.004942,0.230697,0.114246,0.059322,1.120176,BT-MLE(ridge=1e-06)
+7,paligemma_binning_droid,1068,554.0,17,511,26,30.0,-2.469143,-2.784862,-2.215631,-2.480478,0.146109,0.084657,BT-MLE(ridge=1e-06)

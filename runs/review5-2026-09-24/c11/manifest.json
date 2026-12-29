@@ -1,0 +1,171 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/c1.json",
+      "sha256": "a75ad92cbe850bdf17210bb4360cce1194a30bc77cb6211ff463ac5bbbf1ab44"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/pairs-o200-i500.pkl",
+      "sha256": "6f3813b4886f7ab0be8a3bf3fd329a2500e81a8de8d1ed11ebc7cbe936e82c11"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c5/c5_coefficient_table.csv",
+      "sha256": "1c6ca9b5a1b3a6c0a45496024e61f6272d6a6b2c83dd1e3b23224ea9c44e04ec"
+    },
+    {
+      "path": "<robojudge>/runs/ranking_freeze/2026-08-02/manifest.json",
+      "sha256": "172046de7b42545166efa408dea45b874ffa5c4a1b2bd157fc0170da2ecbc31e"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_parts/ties.json",
+      "sha256": "26111b16a684dfdfde5bb85cf02204d1e1fa0ff36853872b3823a61765d22556"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_parts/double/matched-o400-i1000.pkl",
+      "sha256": "46a1c050d6556d29860de6cb876b67938477f928be1fc7d2109709496f24d877"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_parts/double/own-1839-o400-i1000.pkl",
+      "sha256": "283a63f082c746d1af9c7e9596b29172e8660ae10b1ada10e8c2468cbe240d77"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_parts/double/own-2506-o400-i1000.pkl",
+      "sha256": "96c4d765e2e1a3165081f11b5e77d5635373e1e0776eb50c8b3833b53d419148"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_parts/double/own-2545-o400-i1000.pkl",
+      "sha256": "8a8b3adf5477ab68d6345679c9e5be3af22ca57a9ce8a4dfc496f0de34450771"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_parts/double/own-2553-o400-i1000.pkl",
+      "sha256": "ca9d4c42d5b965bb05cadffab30517d3a998238979e5e6b898f1d520eac4874b"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/sim_summary.json",
+      "sha256": "ae6ffd35d32d5400f6b21c9d8772de98c3bdbbb377ec328da83b7d6ba096a5fd"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap0-0000-0050-o400-i1000.pkl",
+      "sha256": "9121e64c8c42d9a407b53cc81730d4b60968fad73c7159163838d917d592684d"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap0-0050-0100-o400-i1000.pkl",
+      "sha256": "b542416947f2ef08806bed43798c0e8915638beaee040eb22506fe7106ff8774"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap0-0100-0150-o400-i1000.pkl",
+      "sha256": "77a8873cf32e4ab72291985e6ea533b73c57e70e4644e982ddeaefbd838bb559"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap0-0150-0200-o400-i1000.pkl",
+      "sha256": "9a2552e4d00837c5b1259848c628e2b99794f3b196f7d8a67d0267b51ffd4328"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap1-0000-0050-o400-i1000.pkl",
+      "sha256": "9e22dc5520915ce095464ad798b384ac61661a8fd9d5ff08ded7bfecb9cb3cb5"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap1-0050-0100-o400-i1000.pkl",
+      "sha256": "58cbb2d8dfea6b88787c8bd5ac06d7f50bd937318b99ea8689ba703932bed020"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap1-0100-0150-o400-i1000.pkl",
+      "sha256": "3f18bff85f5f3f8edfcf29ccf0af57d17e433b1f9d8f7893fdf7bf777abf3c68"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap1-0150-0200-o400-i1000.pkl",
+      "sha256": "f1d623d9d7cb1288c6d9429295f026a2f9e0234f681e2dd154de1645f15aa718"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap2-0000-0050-o400-i1000.pkl",
+      "sha256": "60c0ad5e8d8193738f15fb161e7bdb819e3119dfe75f1dbb9e487d521fc42b4f"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap2-0050-0100-o400-i1000.pkl",
+      "sha256": "36d3b5cba00c76536e15bb14db5846c17c7e62b09f7fb73c65de78806b3b746e"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap2-0100-0150-o400-i1000.pkl",
+      "sha256": "91ecf53976b9e2d4926c8f4acbe92e060cce9d73179b6e0f856f178aef4a67ca"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap2-0150-0200-o400-i1000.pkl",
+      "sha256": "380b73227099b4c480a743da061f88be9b861bc1639f232688d4537039f69d40"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap3-0000-0050-o400-i1000.pkl",
+      "sha256": "99ab34669c363f140342fc3d3762edbbc8086ecb9a098a7b7c421475f01ba9bb"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap3-0050-0100-o400-i1000.pkl",
+      "sha256": "c975810e187542a4482e0e3e4f50daf9ab3dfee185c6342951adb169e75a4511"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap3-0100-0150-o400-i1000.pkl",
+      "sha256": "0aed9d1bf4a16ca3d62348b60be5e69dc78483a087f769407a3255828329068e"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c11/_sim/gap3-0150-0200-o400-i1000.pkl",
+      "sha256": "9c0c6263c028cd25f65273a01a937286afafa5fe6ebada6cb71d495a199e72c0"
+    }
+  ],
+  "config": {
+    "analysis": "c11",
+    "seed": 20260802,
+    "n_bootstrap": 10000,
+    "ridge": 1e-06,
+    "ci_level": 0.95,
+    "policies": [
+      "pi0_droid",
+      "paligemma_fast_specialist_droid",
+      "paligemma_fast_droid",
+      "paligemma_vq_droid",
+      "paligemma_diffusion_droid",
+      "pi0_fast_droid",
+      "paligemma_binning_droid"
+    ],
+    "n_outer": 400,
+    "n_inner": 1000,
+    "n_single_draws": 10000,
+    "param_boot": 2000,
+    "arms": [
+      "roboreward_4b/video",
+      "roboreward_8b/video",
+      "cosmos_reason2_8b/video",
+      "qwen25vl_7b/video",
+      "internvl3_8b/video",
+      "siglip2_b16/video",
+      "roboreward_4b/video#clean",
+      "roboreward_8b/video#clean",
+      "qwen25vl_72b/video",
+      "llmv_qwen35_9b/video",
+      "HUMAN partial_success",
+      "HUMAN binary_success"
+    ],
+    "matched_diffs": [
+      [
+        "llmv_qwen35_9b/video",
+        "internvl3_8b/video"
+      ],
+      [
+        "llmv_qwen35_9b/video",
+        "roboreward_8b/video"
+      ],
+      [
+        "llmv_qwen35_9b/video",
+        "roboreward_4b/video"
+      ]
+    ]
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-24T22:33:00Z",
+  "row_counts": {
+    "arms": 12,
+    "bt_pairs": 21,
+    "papers": 9
+  }
+}

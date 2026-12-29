@@ -1,0 +1,227 @@
+# RoboJudge — FROZEN judge roster (arms A1 + A2 of Prereg-RoboJudge-Audit §4).
+#
+# STATUS: DRAFT pending the prereg LOCK.  Once the lock happens this file does
+# not change; a change after lock is a logged deviation.
+#
+# Every field below is traceable to a published artefact.  The provenance of
+# each value is written next to it.  `revision` is the exact snapshot already
+# present in the shared Hugging Face cache, verified on 2026-08-08.
+#
+# Vocabulary
+#   video_input: native  -> the model's own video processor samples the frames
+#                           from the .mp4, using the config shipped WITH the
+#                           checkpoint (plus the overrides listed here, each of
+#                           which comes from the model card).
+#   video_input: frames  -> our own deterministic uniform sampler picks
+#                           `n_frames` frames and hands them over as images.
+#                           Pre-registration §4/A2 fixes this at 3 frames per
+#                           view for judges that do NOT read video directly.
+#   readout: text        -> parse the score out of the generated text with
+#                           `answer_regex` (the published recipe).
+#   readout: cosine      -> SigLIP2 image/text cosine similarity, no generation.
+
+protocol_version: "judges-v1-2026-08-08"
+
+# Verified decoding recipe for the RoboReward leaderboard (RoboRewardBench
+# v0.0.1).  The paper does not print it; it is in the raw HELM run artefacts
+# under
+# https://storage.googleapis.com/crfm-helm-public/robo-reward-bench/benchmark_output/runs/v0.0.1/
+# (run_specs.json, display_requests.json).  Read on 2026-08-08:
+#   temperature 0.0, num_completions 1, top_p 1.0, top_k_per_token 1,
+#   max_tokens 5000, stop_sequences [], zero-shot (max_train_instances 0),
+#   adapter method "generation_multimodal", one trial.
+# The whole .mp4 is handed to the model as one media object; HELM does no frame
+# extraction, so frame sampling is the checkpoint's own video processor.
+# WARNING: both RoboReward repos ship generation_config.json with
+# do_sample=true, temperature=0.7, top_k=20, top_p=0.8.  Loading with the
+# shipped defaults does NOT reproduce the leaderboard.  We override to greedy,
+# which is also the pre-registration's "temperature 0".
+
+# RoboRewardBench v0.0.1 published scores, for prereg H5.  The metric is mean
+# absolute error against a 1-5 human progress label (LOWER is better), macro-
+# averaged over 23 subsets -- NOT accuracy.  H5 must be restated in terms of
+# MAE.  Numbers read from the leaderboard on 2026-08-08.
+roborewardbench_mae:
+  roboreward_8b:  {overall: 0.665, robo_arena: 0.768}
+  roboreward_4b:  {overall: 0.845, robo_arena: 0.806}
+  qwen25vl_72b:   {overall: 0.991, robo_arena: 0.848}
+  qwen25vl_7b:    {overall: 1.172, robo_arena: 1.035}
+  cosmos_reason2_8b: null    # not evaluated on RoboRewardBench
+  internvl3_8b:      null    # not evaluated on RoboRewardBench
+  siglip2_b16:       null    # not a generative judge
+
+# Contamination, measured 2026-08-08 with `judge contamination`.
+# RoboReward's own dataset is built partly FROM RoboArena (paper §4.1, Table 4).
+# 1,322 of our 5,106 audit episodes (25.9%) appear in it: 876 in their train
+# split, 214 in val, 232 in test.  Per-policy rates run 20.4%-30.9%.
+# This affects roboreward_4b and roboreward_8b only.  Every headline number
+# must also be reported on the 3,784-episode clean subset.
+contamination_measured: runs/judge/2026-08-08/contamination/overlap.json
+
+defaults:
+  dtype: bfloat16
+  attn_implementation: sdpa
+  do_sample: false          # prereg §4/A2: "temperature 0"
+  seed: 20260802            # same seed as the frozen human ranking
+  view_rule: exterior_then_wrist_fallback
+  arms: [video, blind]
+
+# ---------------------------------------------------------------------------
+# Which camera view each judge sees.
+#
+# Measured over all 6,568 compared episodes in the dump (2026-08-08):
+#   wrist present in 6,568 (100%), right in 5,856 (89.2%), left in 3,083 (46.9%)
+#   view sets: {right,wrist} 3,485 | {left,right,wrist} 2,371 | {left,wrist} 712
+# `exterior_then_wrist_fallback` = use `right` if present, else `left`, else
+# `wrist`.  That yields exactly one exterior view for 6,568/6,568 episodes
+# (100% coverage) and never falls through to wrist in this dump.  One view per
+# episode matches the single-video recipe published for RoboReward and for
+# Cosmos-Reason2 and keeps every judge on identical pixels.
+# OPEN AT LOCK (Q1): one exterior view vs. all available views.
+view_rules:
+  exterior_then_wrist_fallback: [right, left, wrist]
+  wrist_only: [wrist]
+
+# ---------------------------------------------------------------------------
+judges:
+
+  - id: roboreward_4b
+    family: qwen3_vl
+    repo: teetone/RoboReward-4B
+    revision: 4dec8af8d89d214de7028d70f9f9aee3b3a44c3d
+    base_model: Qwen/Qwen3-VL-4B-Instruct        # model card frontmatter
+    arm: A1
+    paper: https://arxiv.org/abs/2601.00675
+    prompt: roboreward_progress_v1                # verbatim from the model card
+    video_input: native
+    # fps / min_frames / max_frames are NOT our choice: they are the values in
+    # the checkpoint's own video_preprocessor_config.json.
+    video_kwargs: {fps: 2, min_frames: 4, max_frames: 8}
+    readout: text
+    answer_regex: 'ANSWER:\s*([1-5])'
+    score_range: [1, 5]
+    max_new_tokens: 5000        # HELM run spec value; the model stops at EOS
+    approx_weights_gb: 8.3
+
+  - id: roboreward_8b
+    family: qwen3_vl
+    repo: teetone/RoboReward-8B
+    revision: 3a185b4fce2b1253643105be1f234ae618b9732f
+    base_model: Qwen/Qwen3-VL-8B-Instruct
+    arm: A1
+    paper: https://arxiv.org/abs/2601.00675
+    prompt: roboreward_progress_v1
+    video_input: native
+    video_kwargs: {fps: 2, min_frames: 4, max_frames: 8}
+    readout: text
+    answer_regex: 'ANSWER:\s*([1-5])'
+    score_range: [1, 5]
+    max_new_tokens: 5000        # HELM run spec value; the model stops at EOS
+    approx_weights_gb: 17.0
+
+  - id: cosmos_reason2_8b
+    family: qwen3_vl
+    repo: nvidia/Cosmos-Reason2-8B
+    revision: a9fae2cf89dc64db96b12860417f0eb403013bb9
+    base_model: Qwen/Qwen3-VL-8B-Instruct
+    arm: A2
+    # Model card, "Input"/"Inference": FPS=4 to match the training setup; the
+    # think/answer system-prompt suffix; "4096 or more output max tokens".
+    # The checkpoint's own video_preprocessor_config.json sets NO frame cap, so
+    # fps=4 on a 26 s episode would decode ~104 frames.  max_frames below is
+    # OURS and is lock question Q2.  MEASURED on one 40.1 s episode
+    # (2026-08-08, CPU, processors only):
+    #   published fps=4 with no cap -> 160 frames, 12,428 input tokens
+    #   fps=4 with max_frames=32    ->  32 frames,  2,652 input tokens
+    # NOTE: max_frames must be set on the processor's video_processor object.
+    # Cosmos's shipped video_preprocessor_config.json does not declare it, so
+    # transformers 4.57.1 ignores it as a call-time keyword; backends.py
+    # applies it as an attribute (see apply_video_kwargs).
+    prompt: generic_progress_v1
+    system_prompt: cosmos_think_answer_v1
+    video_input: native
+    video_kwargs: {fps: 4, max_frames: 32}
+    readout: text
+    answer_regex: 'ANSWER:\s*([1-5])'
+    answer_tag: answer            # score is parsed inside <answer>...</answer>
+    score_range: [1, 5]
+    max_new_tokens: 4096
+    approx_weights_gb: 17.0
+
+  - id: qwen25vl_7b
+    family: qwen2_5_vl
+    repo: Qwen/Qwen2.5-VL-7B-Instruct
+    revision: cc594898137f460bfe9f0759e9844b3ce807cfb5
+    arm: A2
+    prompt: generic_progress_v1
+    video_input: native
+    # Model card video example: fps 1.0 with a max_pixels budget per frame.
+    video_kwargs: {fps: 1.0, max_pixels: 151200}   # 360*420, the card's value
+    readout: text
+    answer_regex: 'ANSWER:\s*([1-5])'
+    score_range: [1, 5]
+    max_new_tokens: 5000        # HELM used 5000 for the Qwen baselines too
+    approx_weights_gb: 16.0
+
+  - id: internvl3_8b
+    family: internvl
+    repo: OpenGVLab/InternVL3-8B-hf
+    revision: 259a3b64a14623c0ec91a045cb43f7c5af5fa6af
+    # The transformers-native conversion of OpenGVLab/InternVL3-8B
+    # (revision 853e3a797a661694b1b8ece0cb72dc2b23e3dac9).  We use it instead of
+    # the trust_remote_code original because the original's modelling code was
+    # written against transformers 4.37 and is not tested at 4.57.1.
+    # OPEN AT LOCK (Q3): native conversion vs. the original model.chat path.
+    arm: A2
+    prompt: generic_progress_v1
+    # Published recipe: load_video(..., num_segments=8, max_num=1), 448 px tiles,
+    # frames prefixed "Frame{i}: <image>".
+    video_input: frames
+    n_frames: 8
+    frame_prefix_template: "Frame{i}: "
+    # The published load_video uses max_num=1, i.e. ONE 448 px tile per frame.
+    # The HF processor defaults to crop_to_patches=True (up to 12 tiles), which
+    # in the dry run turned 8 frames into 6,372 input tokens instead of ~2,200.
+    processor_kwargs: {crop_to_patches: false}
+    readout: text
+    answer_regex: 'ANSWER:\s*([1-5])'
+    score_range: [1, 5]
+    max_new_tokens: 1024        # InternVL3 card's generation_config value
+    approx_weights_gb: 15.0
+
+  - id: qwen25vl_72b
+    family: qwen2_5_vl
+    repo: Qwen/Qwen2.5-VL-72B-Instruct
+    revision: 89c86200743eec961a297729e7990e8f2ddbc4c5
+    arm: A2
+    # DOES NOT FIT a single L40S (48 GB) or two (96 GB) in bf16: ~145 GB of
+    # weights.  Placement: an HPC cluster, 2xH100-80GB with device_map="auto".
+    placement: hpc_h100_x2
+    prompt: generic_progress_v1
+    video_input: native
+    video_kwargs: {fps: 1.0, max_pixels: 151200}
+    readout: text
+    answer_regex: 'ANSWER:\s*([1-5])'
+    score_range: [1, 5]
+    max_new_tokens: 5000        # HELM used 5000 for the Qwen baselines too
+    approx_weights_gb: 145.0
+
+  - id: siglip2_b16
+    family: siglip2_open_clip
+    repo: timm/ViT-B-16-SigLIP2-256
+    revision: fb14461786ff5cd7b18210817522546f28c7143a
+    open_clip_model: ViT-B-16-SigLIP2-256
+    open_clip_pretrained: webli
+    arm: A2
+    # Image-only, so prereg §4/A2's default applies verbatim: 3 sampled frames
+    # per view.  Score = mean cosine similarity between the frame embeddings and
+    # the text embedding of the instruction.  No generation, no blind arm is
+    # meaningful without pixels -> the blind arm for this judge is text-only
+    # cosine against a fixed reference and is reported as degenerate.
+    prompt: siglip2_instruction_v1
+    video_input: frames
+    n_frames: 3
+    readout: cosine
+    score_range: [-1.0, 1.0]
+    arms: [video]
+    approx_weights_gb: 0.4

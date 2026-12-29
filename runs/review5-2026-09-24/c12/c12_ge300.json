@@ -1,0 +1,90 @@
+{
+ "threshold": "ge300",
+ "min_episodes": 300,
+ "policies": [
+  "pi0_droid",
+  "paligemma_fast_specialist_droid",
+  "paligemma_fast_droid",
+  "paligemma_vq_droid",
+  "paligemma_diffusion_droid",
+  "pi0_fast_droid",
+  "paligemma_binning_droid",
+  "pi05_droid"
+ ],
+ "n_sessions_threshold": 3087,
+ "n_draws": 10000,
+ "arm": {
+  "n_sessions": 3022,
+  "tau": 0.7857142857142857,
+  "tau_ci": [
+   0.35714285714285715,
+   0.8571428571428571
+  ],
+  "n_undefined_tau_draws": 0,
+  "winner_agrees_point": false,
+  "p_agree": 0.1968,
+  "p_keep": 0.7567,
+  "regret_mean": 0.12848562105266073,
+  "regret_ci": [
+   0.0,
+   0.37471540449079627
+  ],
+  "judge_top1": "pi0_fast_droid",
+  "paired_human_top1": "pi05_droid",
+  "paired_human_p_keep": 0.8358,
+  "judge_max_abs_theta": 1.894932598596087,
+  "judge_draws_separated": 0,
+  "tie_rate": 0.0,
+  "sessions_dropped": 65,
+  "frozen": {
+   "pick": "pi0_fast_droid",
+   "p_ref_winner_is_pick": 0.1629,
+   "regret_mean": 0.11308131178204715,
+   "regret_ci": [
+    0.0,
+    0.3103251700548944
+   ]
+  },
+  "frozen_ge600_pick": {
+   "pick": "pi0_fast_droid",
+   "p_ref_winner_is_pick": 0.1629,
+   "regret_mean": 0.11308131178204715,
+   "regret_ci": [
+    0.0,
+    0.3103251700548944
+   ]
+  },
+  "judge_theta": {
+   "pi0_droid": 0.12602377264668885,
+   "paligemma_fast_specialist_droid": 0.2447017206164434,
+   "paligemma_fast_droid": 0.112216980804445,
+   "paligemma_vq_droid": 0.24869041691360183,
+   "paligemma_diffusion_droid": 0.3814403253181652,
+   "pi0_fast_droid": 0.4691520057200146,
+   "paligemma_binning_droid": -1.894932598596087,
+   "pi05_droid": 0.31270737657672837
+  }
+ },
+ "score_stats": {
+  "campaign": {
+   "shards_found": 80,
+   "shards_complete": 80,
+   "rows": 5106,
+   "parse_failed": 47,
+   "exceptions": 0,
+   "parse_ok_locked_regex": 5059,
+   "parse_ok_tag_bare": 0
+  },
+  "thresh": {
+   "shards_found": 23,
+   "shards_complete": 23,
+   "rows": 1462,
+   "parse_failed": 23,
+   "exceptions": 0,
+   "parse_ok_locked_regex": 1439,
+   "parse_ok_tag_bare": 0
+  }
+ },
+ "checks": {},
+ "seconds": 128.8089873790741
+}

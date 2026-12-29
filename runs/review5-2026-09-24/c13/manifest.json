@@ -1,0 +1,46 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c13/c13_ge600.json",
+      "sha256": "9639af8bf274d6201e84c04b043f5c5f746887f692323306469c400fd8be982d"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c13/c13_ge300.json",
+      "sha256": "55389085b6200f84cf06abcb4312766b72de597ec7472dce8fba0eb017b54f03"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c13/c13_all.json",
+      "sha256": "d47cc72736b5a3b0ca63d5e9648b6940331854af4a3a720bdb5d1eb2ec3e3895"
+    },
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/c1.json",
+      "sha256": "a75ad92cbe850bdf17210bb4360cce1194a30bc77cb6211ff463ac5bbbf1ab44"
+    }
+  ],
+  "config": {
+    "analysis": "c13",
+    "seed": 20260802,
+    "ridge": 1e-06,
+    "thresholds": {
+      "ge600": 600,
+      "ge300": 300,
+      "all": 0
+    },
+    "tags": [
+      "appendix72b-2026-08-15",
+      "thresh72b-2026-09-24"
+    ],
+    "judge": "qwen25vl_72b/video"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-24T19:28:48Z",
+  "row_counts": {
+    "ge600": 2553,
+    "ge300": 3087,
+    "all": 3284
+  }
+}

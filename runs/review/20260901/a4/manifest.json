@@ -1,0 +1,39 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    }
+  ],
+  "config": {
+    "analysis": "a4",
+    "seed": 20260802,
+    "n_bootstrap": 10000,
+    "ridge": 1e-06,
+    "ci_level": 0.95,
+    "policies": [
+      "pi0_droid",
+      "paligemma_fast_specialist_droid",
+      "paligemma_fast_droid",
+      "paligemma_vq_droid",
+      "paligemma_diffusion_droid",
+      "pi0_fast_droid",
+      "paligemma_binning_droid"
+    ],
+    "units": [
+      "session (campaign unit)",
+      "task instruction",
+      "rater x calendar day",
+      "calendar day",
+      "rater",
+      "site"
+    ],
+    "rule": "the wider intervals are the headline; ties broken by the coarsest unit with >= 30 clusters"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-02T00:22:38Z",
+  "row_counts": {
+    "units": 6,
+    "arms": 8
+  }
+}

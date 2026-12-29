@@ -1,0 +1,12 @@
+roboreward_4b/video|runs/judge/full-2026-08/roboreward_4b/video|
+roboreward_8b/video|runs/judge/full-2026-08/roboreward_8b/video|
+cosmos_reason2_8b/video|runs/judge/full-2026-08/cosmos_reason2_8b/video|
+qwen25vl_7b/video|runs/judge/full-2026-08/qwen25vl_7b/video|
+internvl3_8b/video|runs/judge/full-2026-08/internvl3_8b/video|--rerun-scores runs/review/20260901/rerun_internvl3_8b_attention
+siglip2_b16/video|runs/judge/full-2026-08/siglip2_b16/video|
+roboreward_4b/video#clean|runs/judge/full-2026-08/roboreward_4b/video|--clean-ids runs/judge/2026-08-08/contamination/clean_episode_ids.txt
+roboreward_8b/video#clean|runs/judge/full-2026-08/roboreward_8b/video|--clean-ids runs/judge/2026-08-08/contamination/clean_episode_ids.txt
+qwen25vl_72b/video|runs/judge/appendix72b-2026-08-15/qwen25vl_72b/video|
+llmv_qwen35_9b/video|runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video|
+HUMAN partial_success|runs/review3-2026-09-22/cards/_inputs/human_partial_success.jsonl|
+HUMAN binary_success|runs/review3-2026-09-22/cards/_inputs/human_binary_success.jsonl|

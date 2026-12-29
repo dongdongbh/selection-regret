@@ -1,0 +1,39 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/review/20260901/a7/a7.json",
+      "sha256": "7827cea855133ac3f78e9494e0ed4b13dd15867709f8a5eef59de5b1220f2032"
+    },
+    {
+      "path": "<robojudge>/scripts/review_a7.py",
+      "sha256": "658a0ea6a4619bbc96f481a0aa335b5062e6e9c9d3054d82af13f73335b5fcbb"
+    }
+  ],
+  "config": {
+    "analysis": "c4_stack_heldout",
+    "seed": 20260802,
+    "n_bootstrap": 10000,
+    "procs": 4,
+    "lambda_per_fold": {
+      "pi0_droid": 10.0,
+      "paligemma_fast_specialist_droid": 10.0,
+      "paligemma_fast_droid": 10.0,
+      "paligemma_vq_droid": 10.0,
+      "paligemma_diffusion_droid": 10.0,
+      "pi0_fast_droid": 10.0,
+      "paligemma_binning_droid": 10.0
+    },
+    "statistic": "heldout_pair_tau: pooled concordance over the 6 (p,q) pairs of each leave-one-policy-out fold"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-23T01:17:48Z",
+  "row_counts": {
+    "sessions": 2553,
+    "folds": 7,
+    "pair_evaluations": 42
+  }
+}

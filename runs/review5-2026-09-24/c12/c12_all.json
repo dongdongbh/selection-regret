@@ -1,0 +1,104 @@
+{
+ "threshold": "all",
+ "min_episodes": 0,
+ "policies": [
+  "pi0_droid",
+  "paligemma_fast_specialist_droid",
+  "paligemma_fast_droid",
+  "paligemma_vq_droid",
+  "paligemma_diffusion_droid",
+  "pi0_fast_droid",
+  "paligemma_binning_droid",
+  "pi05_droid",
+  "dam",
+  "dreaming_zebra",
+  "floppy_bagel_525k_temp1p0",
+  "floppy_bagel_420k",
+  "floppy_bagel_285k_temp1p0",
+  "floppy_bagel_90k_temp1p0",
+  "floppy_bagel_195k_temp1p0"
+ ],
+ "n_sessions_threshold": 3284,
+ "n_draws": 10000,
+ "arm": {
+  "n_sessions": 3214,
+  "tau": 0.6571428571428571,
+  "tau_ci": [
+   0.21904761904761905,
+   0.7904761904761904
+  ],
+  "n_undefined_tau_draws": 0,
+  "winner_agrees_point": true,
+  "p_agree": 0.5684,
+  "p_keep": 0.6025,
+  "regret_mean": 0.41259359003196666,
+  "regret_ci": [
+   0.0,
+   1.9773513509457048
+  ],
+  "judge_top1": "dreaming_zebra",
+  "paired_human_top1": "dreaming_zebra",
+  "paired_human_p_keep": 0.7149,
+  "judge_max_abs_theta": 1.8145213480155564,
+  "judge_draws_separated": 1199,
+  "tie_rate": 0.0,
+  "sessions_dropped": 70,
+  "frozen": {
+   "pick": "dreaming_zebra",
+   "p_ref_winner_is_pick": 0.7149,
+   "regret_mean": 0.3124905872610915,
+   "regret_ci": [
+    0.0,
+    1.481895850793637
+   ]
+  },
+  "frozen_ge600_pick": {
+   "pick": "pi0_fast_droid",
+   "p_ref_winner_is_pick": 0.0016,
+   "regret_mean": 0.8972288002772085,
+   "regret_ci": [
+    0.15139453445086715,
+    1.984072657982771
+   ]
+  },
+  "judge_theta": {
+   "pi0_droid": 0.1975997268239093,
+   "paligemma_fast_specialist_droid": 0.3020025218364546,
+   "paligemma_fast_droid": 0.1792374155348454,
+   "paligemma_vq_droid": 0.3174159179664935,
+   "paligemma_diffusion_droid": 0.4526073083577997,
+   "pi0_fast_droid": 0.5237467526050632,
+   "paligemma_binning_droid": -1.8145213480155564,
+   "pi05_droid": 0.36153445792673755,
+   "dam": -0.09258743582411648,
+   "dreaming_zebra": 0.9198875671601741,
+   "floppy_bagel_525k_temp1p0": -0.07858657487834782,
+   "floppy_bagel_420k": -0.4873599029703605,
+   "floppy_bagel_285k_temp1p0": -0.3022396213403632,
+   "floppy_bagel_90k_temp1p0": -0.8887322473098846,
+   "floppy_bagel_195k_temp1p0": 0.40999546212715193
+  }
+ },
+ "score_stats": {
+  "campaign": {
+   "shards_found": 80,
+   "shards_complete": 80,
+   "rows": 5106,
+   "parse_failed": 47,
+   "exceptions": 0,
+   "parse_ok_locked_regex": 5059,
+   "parse_ok_tag_bare": 0
+  },
+  "thresh": {
+   "shards_found": 23,
+   "shards_complete": 23,
+   "rows": 1462,
+   "parse_failed": 23,
+   "exceptions": 0,
+   "parse_ok_locked_regex": 1439,
+   "parse_ok_tag_bare": 0
+  }
+ },
+ "checks": {},
+ "seconds": 541.102906703949
+}

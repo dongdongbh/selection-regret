@@ -1,0 +1,278 @@
+{
+  "arms": {
+    "discrete (modal letter)": {
+      "n_sessions": 2419,
+      "tau": 0.5238095238095238,
+      "tau_ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "tau_excludes_zero": true,
+      "top1": "pi0_fast_droid",
+      "p_top1_agree": 0.6811,
+      "tie_rate": 0.6907813145928069,
+      "tie_rate_ci": [
+        0.6721785861926416,
+        0.7097974369574204
+      ],
+      "accuracy_ties_half": 0.6324927656056222,
+      "accuracy_ci": [
+        0.621331128565523,
+        0.643866267052501
+      ]
+    },
+    "continuous (recorded score)": {
+      "n_sessions": 2419,
+      "tau": 0.8095238095238095,
+      "tau_ci": [
+        0.5238095238095238,
+        1.0
+      ],
+      "tau_excludes_zero": true,
+      "top1": "pi0_fast_droid",
+      "p_top1_agree": 0.8779,
+      "tie_rate": 0.0,
+      "tie_rate_ci": [
+        0.0,
+        0.0
+      ],
+      "accuracy_ties_half": 0.7170318313352625,
+      "accuracy_ci": [
+        0.7015243902439025,
+        0.7329474989665151
+      ]
+    },
+    "discrete (median letter)": {
+      "n_sessions": 2419,
+      "tau": 0.5238095238095238,
+      "tau_ci": [
+        0.3333333333333333,
+        0.9047619047619048
+      ],
+      "tau_excludes_zero": true,
+      "top1": "pi0_fast_droid",
+      "p_top1_agree": 0.6811,
+      "tie_rate": 0.6333195535345184,
+      "tie_rate_ci": [
+        0.61511988424969,
+        0.6531624638280281
+      ],
+      "accuracy_ties_half": 0.6401405539479124,
+      "accuracy_ci": [
+        0.628358825961141,
+        0.6521289789169078
+      ]
+    },
+    "continuous (mean over the same reps)": {
+      "n_sessions": 2419,
+      "tau": 0.8095238095238095,
+      "tau_ci": [
+        0.42857142857142855,
+        1.0
+      ],
+      "tau_excludes_zero": true,
+      "top1": "pi0_fast_droid",
+      "p_top1_agree": 0.8106,
+      "tie_rate": 0.0,
+      "tie_rate_ci": [
+        0.0,
+        0.0
+      ],
+      "accuracy_ties_half": 0.7178586192641587,
+      "accuracy_ci": [
+        0.7025630425795784,
+        0.7341876808598594
+      ]
+    },
+    "context: RoboReward-4B, same episodes": {
+      "n_sessions": 2419,
+      "tau": 0.7142857142857143,
+      "tau_ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "tau_excludes_zero": true,
+      "top1": "pi0_fast_droid",
+      "p_top1_agree": 0.425,
+      "tie_rate": 0.41132699462587846,
+      "tie_rate_ci": [
+        0.392310872261265,
+        0.4315832988838363
+      ],
+      "accuracy_ties_half": 0.7354278627532038,
+      "accuracy_ci": [
+        0.7230260438197602,
+        0.7480363786688714
+      ]
+    }
+  },
+  "contrasts": {
+    "primary": {
+      "contrast": "discrete (modal letter) minus continuous (recorded score)",
+      "d_tau_point": -0.2857142857142857,
+      "d_tau_ci": [
+        -0.5714285714285714,
+        0.2857142857142857
+      ],
+      "d_tau_excludes_zero": false,
+      "d_p_top1_point": -0.19679999999999997,
+      "d_p_top1_ci": [
+        -1.0,
+        1.0
+      ],
+      "d_p_top1_excludes_zero": false,
+      "discordant_draws": 2962,
+      "only_first_recovers": 497,
+      "only_second_recovers": 2465,
+      "share_of_discordant_won_by_first": 0.16779203241053342,
+      "share_ci": [
+        0.15476687950461468,
+        0.18167775945375544
+      ],
+      "first_better_at_95pct": false,
+      "second_better_at_95pct": true,
+      "d_accuracy": -0.08453906572964032,
+      "d_tie_rate": 0.6907813145928069
+    },
+    "secondary": {
+      "contrast": "discrete (median letter) minus continuous (mean over the same reps)",
+      "d_tau_point": -0.2857142857142857,
+      "d_tau_ci": [
+        -0.4761904761904762,
+        0.2857142857142857
+      ],
+      "d_tau_excludes_zero": false,
+      "d_p_top1_point": -0.12949999999999995,
+      "d_p_top1_ci": [
+        -1.0,
+        1.0
+      ],
+      "d_p_top1_excludes_zero": false,
+      "discordant_draws": 3173,
+      "only_first_recovers": 939,
+      "only_second_recovers": 2234,
+      "share_of_discordant_won_by_first": 0.2959344468956823,
+      "share_ci": [
+        0.28030644683176303,
+        0.3120559619361177
+      ],
+      "first_better_at_95pct": false,
+      "second_better_at_95pct": true,
+      "d_accuracy": -0.07771806531624637,
+      "d_tie_rate": 0.6333195535345184
+    },
+    "discrete_vs_best_registered_judge": {
+      "contrast": "discrete (modal letter) minus context: RoboReward-4B, same episodes",
+      "d_tau_point": -0.19047619047619047,
+      "d_tau_ci": [
+        -0.380952380952381,
+        0.4761904761904762
+      ],
+      "d_tau_excludes_zero": false,
+      "d_p_top1_point": 0.25610000000000005,
+      "d_p_top1_ci": [
+        -1.0,
+        1.0
+      ],
+      "d_p_top1_excludes_zero": false,
+      "discordant_draws": 4613,
+      "only_first_recovers": 3587,
+      "only_second_recovers": 1026,
+      "share_of_discordant_won_by_first": 0.7775850856275742,
+      "share_ci": [
+        0.7653560329740708,
+        0.7893522070299449
+      ],
+      "first_better_at_95pct": true,
+      "second_better_at_95pct": false,
+      "d_accuracy": -0.10293509714758164,
+      "d_tie_rate": 0.27945431996692843
+    },
+    "continuous_vs_best_registered_judge": {
+      "contrast": "continuous (recorded score) minus context: RoboReward-4B, same episodes",
+      "d_tau_point": 0.09523809523809523,
+      "d_tau_ci": [
+        -0.19047619047619047,
+        0.5714285714285714
+      ],
+      "d_tau_excludes_zero": false,
+      "d_p_top1_point": 0.4529,
+      "d_p_top1_ci": [
+        -1.0,
+        1.0
+      ],
+      "d_p_top1_excludes_zero": false,
+      "discordant_draws": 5153,
+      "only_first_recovers": 4841,
+      "only_second_recovers": 312,
+      "share_of_discordant_won_by_first": 0.9394527459732195,
+      "share_ci": [
+        0.9326077613964707,
+        0.9456430120984596
+      ],
+      "first_better_at_95pct": true,
+      "second_better_at_95pct": false,
+      "d_accuracy": -0.018396031417941328,
+      "d_tie_rate": -0.41132699462587846
+    }
+  },
+  "bookkeeping": {
+    "tally": {
+      "episodes": 5106,
+      "reps": 20424,
+      "reps_usable_by_both": 14718,
+      "episodes_in_the_common_set": 4971,
+      "reps_continuous_only": 1568,
+      "reps_discrete_only": 498,
+      "reps_neither": 3640,
+      "episodes_without_a_continuous_score": 47,
+      "episodes_without_a_reconstructable_letter": 135
+    },
+    "letter_histogram": {
+      "A": 10187,
+      "B": 697,
+      "C": 427,
+      "D": 178,
+      "E": 66,
+      "F": 1191,
+      "G": 169,
+      "H": 87,
+      "I": 5,
+      "J": 11,
+      "K": 38,
+      "L": 6,
+      "M": 18,
+      "N": 242,
+      "O": 2,
+      "P": 19,
+      "Q": 28,
+      "R": 30,
+      "S": 192,
+      "T": 1125
+    }
+  },
+  "gate": {
+    "published": {
+      "tau": 0.81,
+      "ci": [
+        0.429,
+        1.0
+      ],
+      "top1": "pi0_fast_droid",
+      "n_sessions": 2506,
+      "source": "runs/judge/llmv-2026-09-04.MANIFEST.md and the paper's appendix LLM-as-a-Verifier table"
+    },
+    "recomputed": {
+      "tau": 0.8095238095238095,
+      "ci": [
+        0.42857142857142855,
+        1.0
+      ],
+      "top1": "pi0_fast_droid",
+      "n_sessions": 2506
+    },
+    "match": true
+  },
+  "n_sessions_common": 2419,
+  "interpretation_rule_readout_explains_it": false
+}

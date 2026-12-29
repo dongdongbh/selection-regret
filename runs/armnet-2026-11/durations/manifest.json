@@ -1,0 +1,20 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/armnet-2026-11/index",
+      "index_digest": "7c0362437494fcb6460244f6f039645836e00479c56474e984e2b45d94494b93"
+    },
+    {
+      "path": "<data>/armnetbench_v01"
+    }
+  ],
+  "config": {
+    "command": "probe_durations.py"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-11-07T23:44:24Z",
+  "row_counts": {
+    "episodes": 2518,
+    "probed": 2518
+  }
+}

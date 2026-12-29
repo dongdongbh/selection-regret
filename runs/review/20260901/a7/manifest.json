@@ -1,0 +1,40 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    }
+  ],
+  "config": {
+    "analysis": "a7",
+    "seed": 20260802,
+    "n_bootstrap": 10000,
+    "ridge": 1e-06,
+    "ci_level": 0.95,
+    "policies": [
+      "pi0_droid",
+      "paligemma_fast_specialist_droid",
+      "paligemma_fast_droid",
+      "paligemma_vq_droid",
+      "paligemma_diffusion_droid",
+      "pi0_fast_droid",
+      "paligemma_binning_droid"
+    ],
+    "lambda_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "folds": "leave-one-policy-out over the frozen 7",
+    "decision_rule": "interval of (stacked - best single) excludes zero AND top-1 flip does not rise"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-02T00:19:29Z",
+  "row_counts": {
+    "sessions": 2553,
+    "folds": 7
+  }
+}

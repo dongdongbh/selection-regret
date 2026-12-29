@@ -1,0 +1,229 @@
+{
+ "inputs_sha256": {
+  "in/polaris_src/figures/roboarena_correlation.png": "03102ec0933084dd1ade3fa7ea035dac83262ca165e472544c6e051838708b57",
+  "in/robolab_src/imgs/policy_scores_correlation.png": "0123ba51f77471c247c04f8ad3558e46b43e7ddd4ae9ff3480c2fbce1a036a53",
+  "in/robolab_src/table_overall.tex": "3a4dfb0a13d1c85800ec497b8ea349bee5e61e721602ddf856aac39ce96bf426",
+  "in/polaris_2512.16881v2.pdf": "0db552e4ba53e68a3070314df2124ac7a63074f50d4acd425e35feb33dd64a46",
+  "in/robolab_2604.09860v4.pdf": "49da5e317e36c4320eb3896cfca4ea1600908f8ed591a1e643ff65c405fba73e",
+  "<paper>/artifacts_bundle/human_reference/sessions.csv": "47e68c1d206ddbe27f321c078b728f8d3c946905c9263c40ae5af45d8613da5c"
+ },
+ "seed": 20260802,
+ "draws": 10000,
+ "polaris": {
+  "input": "CLAIMED: PolaRiS arXiv 2512.16881v2, Figure 8 (page 11), 'Correlation with RoboArena'; x = PolaRiS sim score (progress, 6 scenes x 50 rollouts, after 1k-step sim co-finetune), y = RoboArena average progress score (Section 5.2 text). Values digitized.",
+  "printed": {
+   "pearson": 0.98,
+   "mmrv": 0.0
+  },
+  "digitized": {
+   "pi05_droid": {
+    "sim": 0.561,
+    "roboarena_progress": 0.538
+   },
+   "pi0_fast_droid": {
+    "sim": 0.376,
+    "roboarena_progress": 0.447
+   },
+   "pi0_droid": {
+    "sim": 0.304,
+    "roboarena_progress": 0.337
+   },
+   "paligemma_binning_droid": {
+    "sim": 0.044,
+    "roboarena_progress": 0.073
+   }
+  },
+  "digitize_check": {
+   "x_tick_fit_max_abs_resid": 0.0001816530112019321,
+   "y_tick_fit_max_abs_resid": 0.00024349924460015382,
+   "marker_bbox_px": {
+    "pi05_droid": [
+     74,
+     74
+    ],
+    "pi0_fast_droid": [
+     105,
+     105
+    ],
+    "pi0_droid": [
+     69,
+     69
+    ],
+    "paligemma_binning_droid": [
+     75,
+     75
+    ]
+   }
+  },
+  "vs_roboarena_progress": {
+   "sim_pick": "pi05_droid",
+   "reference_best": "pi05_droid",
+   "rank_of_pick_in_reference": 1,
+   "regret_progress_points": 0.0,
+   "gap_best_to_second_progress_points": 9.1,
+   "pearson": 0.985,
+   "spearman": 1.0,
+   "kendall_tau": 1.0,
+   "mmrv": 0.0
+  },
+  "sim_pick_share_under_sim_noise_n300": {
+   "pi05_droid": 1.0,
+   "pi0_fast_droid": 0.0,
+   "pi0_droid": 0.0,
+   "paligemma_binning_droid": 0.0
+  }
+ },
+ "robolab": {
+  "input": "CLAIMED: RoboLab arXiv 2604.09860v4. Sim success: Table I (page 6), 'Overall Metrics Succ%', 120 tasks x N=10 episodes (Sec. IV and Appendix). Reference: Fig. 10 (page 8) RoboArena Elo, digitized.",
+  "table_I_success_pct": {
+   "pi05_droid": 28.0,
+   "pi0_fast_droid": 15.5,
+   "groot_n1_6": 7.2,
+   "pi0_droid": 5.0,
+   "paligemma_binning_droid": 3.4
+  },
+  "table_I_score": {
+   "pi05_droid": 0.43,
+   "pi0_fast_droid": 0.27,
+   "groot_n1_6": 0.17,
+   "pi0_droid": 0.12,
+   "paligemma_binning_droid": 0.1
+  },
+  "printed_caption": {
+   "policies": 4,
+   "pearson": 0.68,
+   "spearman": 1.0
+  },
+  "printed_in_figure_image": {
+   "policies": 5,
+   "pearson": 0.75,
+   "spearman": 0.9,
+   "note": "the v4 figure plots DreamZero as a fifth point and prints r = 0.75, rho = 0.90; the caption says four policies, r = 0.68, rho = 1.00. DreamZero is not in Table I."
+  },
+  "digitized": {
+   "pi05_droid": {
+    "success_pct_from_figure": 28.0,
+    "roboarena_elo": 1550.0
+   },
+   "pi0_fast_droid": {
+    "success_pct_from_figure": 15.5,
+    "roboarena_elo": 1549.0
+   },
+   "pi0_droid": {
+    "success_pct_from_figure": 5.0,
+    "roboarena_elo": 1417.0
+   },
+   "paligemma_binning_droid": {
+    "success_pct_from_figure": 3.4,
+    "roboarena_elo": 720.0
+   },
+   "dreamzero": {
+    "success_pct_from_figure": 25.7,
+    "roboarena_elo": 1737.0
+   }
+  },
+  "digitize_check": {
+   "x_tick_fit_max_abs_resid": 0.024189611648097298,
+   "y_tick_fit_max_abs_resid": 0.7472872993030251,
+   "figure_x_minus_table_I_pct": {
+    "pi05_droid": -0.01,
+    "pi0_fast_droid": 0.02,
+    "pi0_droid": 0.0,
+    "paligemma_binning_droid": 0.02
+   }
+  },
+  "recomputed_4_policies_figure_values": {
+   "pearson": 0.665,
+   "spearman": 1.0,
+   "kendall_tau": 1.0
+  },
+  "recomputed_5_policies_figure_values": {
+   "pearson": 0.746,
+   "spearman": 0.9,
+   "kendall_tau": 0.8
+  },
+  "vs_roboarena_elo": {
+   "sim_pick": "pi05_droid",
+   "reference_best": "pi05_droid",
+   "rank_of_pick_in_reference": 1,
+   "regret_elo": 0.0,
+   "gap_best_to_second_elo": 1.7,
+   "pearson": 0.665,
+   "spearman": 1.0,
+   "kendall_tau": 1.0,
+   "mmrv": 0.0
+  },
+  "sim_pick_share_under_sim_noise_n1200": {
+   "pi05_droid": 1.0,
+   "pi0_fast_droid": 0.0,
+   "pi0_droid": 0.0,
+   "paligemma_binning_droid": 0.0
+  },
+  "elo_gap_pi05_minus_pi0_fast": {
+   "elo": 1.7,
+   "win_prob": 0.502
+  }
+ },
+ "audit_reference_4_policies": {
+  "input": "our audit: artifacts_bundle/human_reference/sessions.csv, sessions where both policies are among the four",
+  "n_sessions": 545,
+  "sessions_per_pair": {
+   "pi0_droid vs pi0_fast_droid": 135,
+   "paligemma_binning_droid vs pi05_droid": 69,
+   "paligemma_binning_droid vs pi0_droid": 97,
+   "pi05_droid vs pi0_droid": 87,
+   "paligemma_binning_droid vs pi0_fast_droid": 81,
+   "pi05_droid vs pi0_fast_droid": 76
+  },
+  "bt_log_strength": {
+   "pi05_droid": 1.09,
+   "pi0_fast_droid": 0.816,
+   "pi0_droid": 0.477,
+   "paligemma_binning_droid": -2.383
+  },
+  "bt_ci95": {
+   "pi05_droid": [
+    0.88,
+    1.346
+   ],
+   "pi0_fast_droid": [
+    0.606,
+    1.063
+   ],
+   "pi0_droid": [
+    0.282,
+    0.712
+   ],
+   "paligemma_binning_droid": [
+    -2.927,
+    -2.031
+   ]
+  },
+  "reference_best": "pi05_droid",
+  "share_of_draws_each_policy_is_top": {
+   "pi05_droid": 0.9619,
+   "pi0_fast_droid": 0.0381,
+   "pi0_droid": 0.0,
+   "paligemma_binning_droid": 0.0
+  },
+  "frozen_choice_regret_of_pi05": {
+   "point": 0.0,
+   "mean": 0.002,
+   "ci95": [
+    0.0,
+    0.027
+   ]
+  },
+  "converged_draws": 9712,
+  "max_grad_of_unconverged_draws": 1.7874561878861661e-06,
+  "regret_ci95_converged_draws_only": [
+   0.0,
+   0.027
+  ],
+  "share_pi05_top_converged_draws_only": 0.9615,
+  "separated_draws": 0,
+  "tau_polaris_sim_vs_audit": 1.0,
+  "tau_robolab_sim_vs_audit": 1.0
+ },
+ "computed_at": "2026-11-07 18:00:19"
+}

@@ -1,0 +1,47 @@
+{
+  "n_scorers": 200,
+  "n_boot": 1000,
+  "bands": {
+    "null": {
+      "mean_auroc": 0.5005235309041322,
+      "class_share": {
+        "costly miss": 0.285,
+        "miss, cost not established": 0.6,
+        "picks the winner": 0.02,
+        "picks the winner, unstable": 0.095
+      }
+    },
+    "sigma=4.0": {
+      "mean_auroc": 0.5691529984460724,
+      "class_share": {
+        "costly miss": 0.11,
+        "miss, cost not established": 0.46,
+        "picks the winner": 0.055,
+        "picks the winner, unstable": 0.375
+      }
+    },
+    "sigma=2.0": {
+      "mean_auroc": 0.6386580962800875,
+      "class_share": {
+        "miss, cost not established": 0.305,
+        "picks the winner": 0.27,
+        "picks the winner, unstable": 0.425
+      }
+    },
+    "sigma=1.0": {
+      "mean_auroc": 0.7599150770621254,
+      "class_share": {
+        "miss, cost not established": 0.025,
+        "picks the winner": 0.7,
+        "picks the winner, unstable": 0.275
+      }
+    },
+    "sigma=0.5": {
+      "mean_auroc": 0.9212602353090412,
+      "class_share": {
+        "picks the winner": 0.975,
+        "picks the winner, unstable": 0.025
+      }
+    }
+  }
+}

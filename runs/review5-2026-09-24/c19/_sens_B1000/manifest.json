@@ -1,0 +1,68 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c19/_sens_B1000/c19.json",
+      "sha256": "4b5e762e420eb984932d11638fb210b43304366d8dda082fa8de751d6294a290"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c19/_sens_B1000/c19_regret.csv",
+      "sha256": "310733ddfcdb1004d912e68fd03b29e8a6e5c68da01169f001c340e84939f3ea"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c19/_sens_B1000/c19_diffs.csv",
+      "sha256": "c9980499614abeea9345565d3ca94a8fb6706f31a3c97b1bf71895376f1bd8cd"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c19/_sens_B1000/c19_outer.npz",
+      "sha256": "a5b80153d1d10f7029cc36f2e8f8973f3408918c78e4cf33da81d6f862a8d462"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c16/c16.json",
+      "sha256": "a688d24ed5d7dc65fb64c66bc823c26f921f0643f9dc586f68c6ecd40e1ca58a"
+    },
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/index/episodes.jsonl",
+      "sha256": "085ee96b0bbd6ff62593e9fd9c8920e993dae683d5cd32fe0c1771b1cd515fe0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/contamination/clean_episode_ids.txt",
+      "sha256": "d2756466963b53692da27fe351bdd3549dc42812bc86bbadda730305eb9b81d1"
+    }
+  ],
+  "config": {
+    "analysis": "c19",
+    "seed": 20260802,
+    "ridge": 1e-06,
+    "B": 1000,
+    "R": 100,
+    "R_point": 2000,
+    "dropped_policy_six": "paligemma_binning_droid",
+    "selectors": [
+      "roboreward_4b/video",
+      "roboreward_8b/video",
+      "cosmos_reason2_8b/video",
+      "qwen25vl_7b/video",
+      "internvl3_8b/video",
+      "siglip2_b16/video",
+      "qwen25vl_72b/video",
+      "llmv_qwen35_9b/video",
+      "human preferences (same budget)",
+      "HUMAN partial_success",
+      "uniform random",
+      "pi0_droid (fixed baseline choice, not a predeclared incumbent)"
+    ],
+    "outer": "session bootstrap stratified by unordered policy pair; copies are distinct sessions",
+    "inner": "c16 splits (stratified half split, nested selection subsets)",
+    "random_in_bootstrap": "exact expected regret max(h)-mean(h)"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-25T01:39:31Z",
+  "row_counts": {
+    "seven": 2498,
+    "six": 1954
+  }
+}

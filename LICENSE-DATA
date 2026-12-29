@@ -1,0 +1,29 @@
+Data license
+
+Our derived data in this repository (per-episode evaluator scores and raw model
+output in data/*.tar.xz, the frozen reference ranking and its bootstrap draws,
+the literature coefficient table, the report cards and every analysis output
+under runs/) are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party data keep their own licenses:
+
+- runs/parse/dev/sessions.parquet and the RoboArena episode indexes are derived
+  from the RoboArena data dump (DataDump_02-03-2026), released under the MIT
+  license: https://huggingface.co/datasets/RoboArena/DataDump_02-03-2026
+  Copyright the RoboArena authors. Raters and sites are pseudonymized and the
+  free-text feedback column is removed. The MIT license text is in
+  LICENSES/RoboArena-MIT.txt (copied from the RoboArena repository,
+  https://github.com/robo-arena/roboarena/blob/main/LICENSE, because the
+  dataset card names MIT without a copyright line).
+- runs/armnet-2026-11/index is derived from ArmnetBench v0.1
+  (armnet/armnetbench_v01_robometer, revision
+  087b1d4f42a4e2df4ca79a191a943a4f756865e7), released under the Apache License
+  2.0: https://www.apache.org/licenses/LICENSE-2.0 (full text in
+  LICENSES/Apache-2.0.txt).
+  We changed the data by selecting the 2,518 benchmark rollouts and re-encoding
+  their labels as JSON lines (see src/robojudge/datasets/armnet.py).
+- Model outputs in data/*.tar.xz were produced by the models listed in
+  configs/judges.yaml and by Claude Opus 5.5 through the Anthropic API; the
+  models keep their own licenses and terms.

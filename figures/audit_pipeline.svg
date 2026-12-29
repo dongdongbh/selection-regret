@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 288" role="img" aria-labelledby="pipe-title pipe-desc">
+  <title id="pipe-title">The audit pipeline</title>
+  <desc id="pipe-desc">Human pairwise preferences give a frozen Bradley-Terry ranking; six evaluators score the frozen episodes, their induced preferences are fit with the same Bradley-Terry code path, and agreement with the frozen human ranking is measured with Kendall tau under a paired session bootstrap.</desc>
+  <defs>
+    <marker id="pipe-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#555555"/>
+    </marker>
+    <marker id="pipe-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#D55E00"/>
+    </marker>
+  </defs>
+  <rect width="720" height="288" fill="#ffffff"/>
+
+  <!-- lane eyebrows -->
+  <text x="8" y="20" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#8a8a8a" letter-spacing="2">HUMAN SIDE</text>
+  <text x="8" y="144" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#8a8a8a" letter-spacing="2">EVALUATOR SIDE</text>
+
+  <!-- arrows (drawn before boxes) -->
+  <line x1="216" y1="80" x2="260" y2="80" stroke="#555555" stroke-width="1" marker-end="url(#pipe-arrow)"/>
+  <path d="M496,80 H536 Q544,80 544,88 V108 Q544,116 552,116 H572" fill="none" stroke="#D55E00" stroke-width="1.6" marker-end="url(#pipe-arrow-accent)"/>
+  <line x1="144" y1="216" x2="172" y2="216" stroke="#555555" stroke-width="1" marker-end="url(#pipe-arrow)"/>
+  <line x1="376" y1="216" x2="404" y2="216" stroke="#555555" stroke-width="1" marker-end="url(#pipe-arrow)"/>
+  <path d="M544,216 H548 Q556,216 556,208 V188 Q556,180 564,180 H572" fill="none" stroke="#555555" stroke-width="1" marker-end="url(#pipe-arrow)"/>
+
+  <!-- human side -->
+  <rect x="8" y="32" width="208" height="96" rx="6" fill="#555555" fill-opacity="0.08" stroke="#8a8a8a" stroke-width="1"/>
+  <text x="20" y="56" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" font-weight="700" fill="#262626">RoboArena human preferences</text>
+  <text x="20" y="80" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#555555">3,284 double-blind</text>
+  <text x="20" y="96" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#555555">pairwise comparisons</text>
+
+  <rect x="264" y="32" width="232" height="96" rx="6" fill="#262626" fill-opacity="0.05" stroke="#555555" stroke-width="1"/>
+  <text x="276" y="52" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" font-weight="700" fill="#262626">Frozen human ranking</text>
+  <text x="276" y="68" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#555555">pi0_fast &gt; pg_diffusion &gt;</text>
+  <text x="276" y="84" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#555555">pg_vq &gt; pg_fast_specialist &gt;</text>
+  <text x="276" y="100" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#555555">pg_fast &gt; pi0 &gt; pg_binning</text>
+  <text x="276" y="120" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">frozen before any judge ran</text>
+
+  <!-- evaluator side -->
+  <rect x="8" y="184" width="136" height="64" rx="6" fill="#555555" fill-opacity="0.08" stroke="#8a8a8a" stroke-width="1"/>
+  <text x="20" y="208" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" font-weight="700" fill="#262626">Audit episodes</text>
+  <text x="20" y="228" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#555555">5,106 frozen</text>
+
+  <rect x="176" y="152" width="200" height="128" rx="6" fill="#ffffff" stroke="#262626" stroke-width="1"/>
+  <text x="188" y="172" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" font-weight="700" fill="#262626">Six evaluators</text>
+  <text x="188" y="188" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">one exterior view &#183; temp 0</text>
+  <text x="188" y="204" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">video judges sample the file</text>
+  <text x="188" y="220" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">frame judges: 3 frames</text>
+  <text x="188" y="236" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">(InternVL3 8 &#183; Cosmos &#8804;32)</text>
+  <text x="188" y="252" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">arms: blind (no pixels);</text>
+  <text x="188" y="268" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">+ first-frame &#183; shuffled</text>
+
+  <rect x="408" y="176" width="136" height="80" rx="6" fill="#ffffff" stroke="#262626" stroke-width="1"/>
+  <text x="420" y="196" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" font-weight="700" fill="#262626">Judge ranking</text>
+  <text x="420" y="212" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">induced preferences</text>
+  <text x="420" y="228" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#555555">2,553 sessions</text>
+  <text x="420" y="244" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">Bradley&#8211;Terry fit</text>
+
+  <!-- agreement node (focal) -->
+  <rect x="576" y="48" width="136" height="200" rx="6" fill="#D55E00" fill-opacity="0.07" stroke="#D55E00" stroke-width="1.2"/>
+  <text x="588" y="76" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" font-weight="700" fill="#262626">Agreement</text>
+  <text x="588" y="100" font-family="'DejaVu Sans Mono', monospace" font-size="12" fill="#262626">Kendall &#964;</text>
+  <text x="588" y="116" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">vs the frozen</text>
+  <text x="588" y="132" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">human ranking</text>
+  <text x="588" y="160" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">paired session</text>
+  <text x="588" y="176" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">bootstrap &#183; 95% CI</text>
+  <text x="588" y="204" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">noise floors</text>
+  <text x="588" y="220" font-family="Helvetica, 'Nimbus Sans', sans-serif" font-size="12" fill="#555555">measured beside</text>
+</svg>

@@ -1,0 +1,1004 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/c1.json",
+      "sha256": "a75ad92cbe850bdf17210bb4360cce1194a30bc77cb6211ff463ac5bbbf1ab44"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00000/scores.jsonl",
+      "sha256": "4ad8485a6e86ca9b3eadb03932c27099e029c7abc0d072432c8023cf2ea14947"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00001/scores.jsonl",
+      "sha256": "788383bbf2b163960b2929d1707a18c41c20f69b3b7dfd4f85116b413657ed16"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00002/scores.jsonl",
+      "sha256": "dfe5a97a502b7e750a80e2b1374b3738b7d4ba04fc6e6e20734b3c8e99eba1ec"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00003/scores.jsonl",
+      "sha256": "99a45349f528c19aca094b4be85de4b2ed07d83dfa032bc6664b06fed0c6e380"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00004/scores.jsonl",
+      "sha256": "740614d054b3db26257cd83c342ddb45f760e27581aeb40c5c706d2223e810a8"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00005/scores.jsonl",
+      "sha256": "ccb54dcc821605f369641e960ec358624e57c5555c098e4a1a41ee8db7258dc0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00006/scores.jsonl",
+      "sha256": "ba990676fae5ef20d1f424f360008c302643c9791e59686f8f325f02c26d3530"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00007/scores.jsonl",
+      "sha256": "fed58315358662acba813fb5112b7dcca873a37e1c5f08a0c4d822e5dbdf2417"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00008/scores.jsonl",
+      "sha256": "6c2759eeafb927ea96ec68e95ac91e70255d3e357d2478c5d44752090777222c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00009/scores.jsonl",
+      "sha256": "5d063b3449d19bf6ee28bb7551117dc6339944fd027257f54a856768c2b52aef"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00010/scores.jsonl",
+      "sha256": "9b5dc8f33f1fc3aa094db2d4fa41053440df9e02b9ee12ceefc710ea42a2fcb2"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00011/scores.jsonl",
+      "sha256": "14cbaf96d4945b72d1ee83112b8e63f483e01b9552cf61cc0fae36542a9fda5b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00012/scores.jsonl",
+      "sha256": "b0de82e35e2b0c523247609f887f95bea7eff161f3286137e1a90f16ae75a66a"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00013/scores.jsonl",
+      "sha256": "89c35f337498e243f62bc3bcc37c79cfeab97e3510c6efe4889738232aac47d6"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00014/scores.jsonl",
+      "sha256": "71605d448e7f53d4c8bb34273141d30db9ba489506f853b32d0cc994378e5903"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00015/scores.jsonl",
+      "sha256": "5603cd149eb8bf063988e3084850e12c30dcc31c7247903650efd9feb4da159a"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00016/scores.jsonl",
+      "sha256": "968cdabbf186b61e734b02924b5950b95a381bccda2b69d08092ad5bcd3c55eb"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00017/scores.jsonl",
+      "sha256": "db59d1a8ffe917e1d53f26914bba2f25618690303b82540281b6113a1c0e6181"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00018/scores.jsonl",
+      "sha256": "92f93fcab0296e8e08676f4a44b1f95b906b76ca2113e0485c0da6e9161746ce"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00019/scores.jsonl",
+      "sha256": "450a51b0e8bab6ae32d313081061e9ebdfd4bd94d8b2191102b3d56d4289a86b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00020/scores.jsonl",
+      "sha256": "8195e77d4f5b144c10796fc2ef4e8835f2a72d25bc542a71ea8f2ca971ef7026"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00021/scores.jsonl",
+      "sha256": "b0d143c6c0db99fd771076c3ca17b3ad180f36081d33800f840978f7f26c35a0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00022/scores.jsonl",
+      "sha256": "623984b3cc8dc455edbcc3fe1a9f0418ccd42cae5041f719eade248e11220560"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00023/scores.jsonl",
+      "sha256": "8fc1dd21390d45f886ef6ac693a81ae770c5334c8a6b9101a19b06fb9ebb80a5"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00024/scores.jsonl",
+      "sha256": "e25a98a8eb0b6d2797b27af70b711dbc0d9c576c452060d35f36fde599591fd4"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00025/scores.jsonl",
+      "sha256": "314ed0a4b14eed607f0857fe903a1cf7d595baa9696406b8307a6a083981696f"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00026/scores.jsonl",
+      "sha256": "15dcf51dd7a127ffe670fd163735a3991c883f7614fcb30ea93bb0bab771222c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00027/scores.jsonl",
+      "sha256": "6c2f3b970e1589bf38e673a13571a4a737abc8f330f050375494e55331a5c194"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00028/scores.jsonl",
+      "sha256": "0f09644c6f5c171cd0502949410f0735fedd31a1eb7751bae4da5d6a314aeec6"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00029/scores.jsonl",
+      "sha256": "f35a9f07dbcc64c8a1ad1a6be50bd4b55eba99e5011007aa1a49dd4ac95517e7"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00030/scores.jsonl",
+      "sha256": "1024dc95cef5f41fa55e65217a8c65a3078bf0f4415a4604067e0ce1219b844b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00031/scores.jsonl",
+      "sha256": "46b323b6803cbe4c7bde69e6b2432ad53d2929fc38dc71f15677a93785242b78"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00032/scores.jsonl",
+      "sha256": "3408223be1cb78eb1e0639311292166640d47a2262eaeba00a5517ec5ab887e1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00033/scores.jsonl",
+      "sha256": "1cf9900a86179c2dc6183889603b9bd51314ea1bf0e7f8b62ab3f4283482b8b3"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00034/scores.jsonl",
+      "sha256": "8cd859c1d0039b59e1f9c948fb5228eb4fe5c6372289b92b3fbaecf22a35cf88"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00035/scores.jsonl",
+      "sha256": "1b9e6b5dc258695b419ec419ecc70fa85b9dec7d4905f27b91254931f81fac30"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00036/scores.jsonl",
+      "sha256": "4a6279bb7b678521f00ee97f076211985ef16d08385620eae91333f24f7f2de1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00037/scores.jsonl",
+      "sha256": "935de1399dfcdcb89bb761d089cc7a53239f9530a2bf4bbe4e9e13a661a02e16"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00038/scores.jsonl",
+      "sha256": "daf4a5ee2bee63a16eba66b457caff4bb52d3935945d96432781df6151d38974"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00039/scores.jsonl",
+      "sha256": "4257287ef0af3111aea5dd6abb216b2c5bd656a422beebef5d5875558920e47e"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00040/scores.jsonl",
+      "sha256": "dedcfd7cfe51beb6e5664ae9b98534d0eff6055f0c3be946b97fc386db3e4e75"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00041/scores.jsonl",
+      "sha256": "83498a6c61e3572ae9776ae6160c15d3bc90d12b6b3be57218b539c46fc7f03d"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00042/scores.jsonl",
+      "sha256": "f9750fa10296dd729cc733030940d1ed080f6a61981954e8fc8812fe5f72af94"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00043/scores.jsonl",
+      "sha256": "a361acf35636a0898217ce94134fd24f1621ac0fb83421aaf72fb6b756f4319a"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00044/scores.jsonl",
+      "sha256": "456a4dbd42c39d0eed3da2e263f989f34126c6ea697870d078e4eff729085e84"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00045/scores.jsonl",
+      "sha256": "cb6c2b95c360716d5f270f2292ba7b4b7da2e4064e7e0af87f2ee4fb8c050983"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00046/scores.jsonl",
+      "sha256": "348d4ad463573da30f418ccbe5c0d4bb3e9676ee0d55ed11822a61584c35b54b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00047/scores.jsonl",
+      "sha256": "611544c8bcae71f1e7532ef3db9c1c2a15986ca2ce84fdf4fd96deeb10ecd1b9"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00048/scores.jsonl",
+      "sha256": "84e746e48d721f29c432b6ffd882c111506f3ea915f58231faab35e407fdba1b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00049/scores.jsonl",
+      "sha256": "5591443068060056c4f133fb558f5d88b4190268fd9035374189cf189b827a49"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00050/scores.jsonl",
+      "sha256": "209eff845c084c4f6886cced6d5fc7cbdd3e796212ed562c03502dc3e9756815"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00051/scores.jsonl",
+      "sha256": "4636c9a583070e0cd31316594572f6bf056fb397f1541a1dc5160b90488d579c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00052/scores.jsonl",
+      "sha256": "b032deff352ec3406a6748d249745c661a7f5687adf722838555fb2e4372580c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00053/scores.jsonl",
+      "sha256": "1a47f416866a3edf21415570454d8360ab6c3a5356e36a776e686b8c5416fa6b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00054/scores.jsonl",
+      "sha256": "cb4db56b16e9933e0eefee3e7f3d6220f1dca426fbb460fef86d4f0f5cf6f55d"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00055/scores.jsonl",
+      "sha256": "64f2f7e5971be59fe1011042178f45848e5e464b0e15ec7d6ebb1b7e0c9c841b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00056/scores.jsonl",
+      "sha256": "dd87a405fe77767233d7a34cbdc7f165095005c7ff751802a3b7e0a9257136c3"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00057/scores.jsonl",
+      "sha256": "cc5fcbe254cec59c16e65ac223f92989fe70a9c3a260f5da9cbc125aa5f5190b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00058/scores.jsonl",
+      "sha256": "a9dbe3a7b1eab02f6be05f427ad2ae3757adebc8779406a9ca967a3c67e86cc1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00059/scores.jsonl",
+      "sha256": "2627ffe4d506ebd6ad201e14c8c6e764618d19e24071a6e81ee1d92a06a9f74f"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00060/scores.jsonl",
+      "sha256": "75d8d23a257b5ee48fbebc9fbe1052f8d781064b0c8933d65d01edec120698dd"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00061/scores.jsonl",
+      "sha256": "f336ea10731ea616454b7077702bb08073d39855b60a03058ea009e78cb2650a"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00062/scores.jsonl",
+      "sha256": "72c712cd9454ed1ba56182fa695ff45c22ab44b92dcce337157295561ac90700"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00063/scores.jsonl",
+      "sha256": "10eb9971f033c5e326f26502cdd22c820a942ccfc9d642388d242f6d6bcb2708"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00064/scores.jsonl",
+      "sha256": "28563c59e1b3cf9c9099b6c49c53bf070dfbfcf76d8525cacd35f8804a4187ab"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00065/scores.jsonl",
+      "sha256": "f1177a03bb0a96486af85aab6a3d03467a07d5684400d0ee345770912de9f106"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00066/scores.jsonl",
+      "sha256": "33bf8a16692ac228d3d8197e6dac2604b9f9b85421fecc02a5f78643d2b682eb"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00067/scores.jsonl",
+      "sha256": "8ca9e4ebfe8e43b8355939c5b9ef7013f3ad8695e09616fd696b3a79b92a375d"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00068/scores.jsonl",
+      "sha256": "8112311009423b960ef0202132336f46e14824710b81c953ba9b7e10bd41ba16"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00069/scores.jsonl",
+      "sha256": "b1a94e0da4a8e076d8f337acf15e02c9172b3124edf89e92f424a9ee3b67884c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00070/scores.jsonl",
+      "sha256": "142b73040835aa9267fad0c52b6a315909c5521ec1175156b2f3238d218a32cf"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00071/scores.jsonl",
+      "sha256": "3c9d64e5eec816b481c17a5533016143741b40b2835c3e27f60a8c04889e8af3"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00072/scores.jsonl",
+      "sha256": "77e085e9b03559c11ee163aeb9e854e01ba0b242942bbce9520fdc20a2341052"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00073/scores.jsonl",
+      "sha256": "c6c84ab0d1ed1e33749b4d359b0fe4a068ccb0b5a5e4b0d2078c40701151467d"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00074/scores.jsonl",
+      "sha256": "ed62aaf29151f9de3a5b629974d63a29270824935a72fc1a3a6370bcf90ab658"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00075/scores.jsonl",
+      "sha256": "eabb15d6da3b9cb9c90d7b7cac0cecdb7ef5a1c3748826c57d14ef95dc119ba9"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00076/scores.jsonl",
+      "sha256": "3f971675b8d0b2556635edda3e3cd6d3b8c69fc02cf8d3ce9ad29ba9cd09098c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00077/scores.jsonl",
+      "sha256": "9ad928e1100b38d61a632d9676c528c42e90e73c62bce0934078ef3df35b6e28"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00078/scores.jsonl",
+      "sha256": "162aa60c549006f9c74f5d62de3c44a4c8179bce6ae64e08f513d910ebaeed03"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-2026-09-04/llmv_qwen35_9b/video/shard-00079/scores.jsonl",
+      "sha256": "2ea0fa1934af335bea20f20786910d3ed25311933ca4889688082e4f11e484e2"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00000/scores.jsonl",
+      "sha256": "07dddfba31ab875fc65cce976f48fd38a263a05eaa07c52197df2a8376840a08"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00001/scores.jsonl",
+      "sha256": "8d3a40221ce66e0cf7edc913f1e8d510006ce99cf7954b44c6fdf5f41ab6d873"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00002/scores.jsonl",
+      "sha256": "d77bf63dba5f3f07a44c6f2c6da99624d7a16b932d7d83310b22b1f9a66adcd1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00003/scores.jsonl",
+      "sha256": "10d5b324cad9bd3f7eba275161ef8263a90d19d8865b7dfa7ad32f76bfde6341"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00004/scores.jsonl",
+      "sha256": "b3b2dde83a66e69d9ed806d4e976549d76d447333b4f91802fb45941f5c44d99"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00005/scores.jsonl",
+      "sha256": "beacca2a69af86879a37a4ea26ce0aaf535eb3349c25f6af8e9648e9d0b1cc91"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00006/scores.jsonl",
+      "sha256": "b51d2438613bf58edf75a19d6eb204f106fef0f20967b4abe6a8efc9e5965f0c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00007/scores.jsonl",
+      "sha256": "4a3f8ee8deb8902b4b4d8c73062462c70758c3cb01f52ba94cd96da903acf8a8"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00008/scores.jsonl",
+      "sha256": "92325a2a12488c90b62e53d8ca13e4c6cac720b01c12415d824297ff7eefc7ac"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00009/scores.jsonl",
+      "sha256": "c24efab7897fdac36f2c2b11b44015cb64e4b96e50ef59b57ae842fe77cace89"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00010/scores.jsonl",
+      "sha256": "b2b322875f32fd6ab2112d0101ded7c92f9c0aeaad6a803fd4ec2aa74a145517"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00011/scores.jsonl",
+      "sha256": "bc51a49119dba682224bba06a89b27bfec4951a5c17a4370bb3d8f5964666158"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00012/scores.jsonl",
+      "sha256": "22ecda0cb9ed5fd5092b33bf6b9877c9e26ffd22080c08d1f3a2e645884b1ab5"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00013/scores.jsonl",
+      "sha256": "0f9e61efc38277a7813241c90d9c924849e48174018c8aa6ef56768a6ac37fc4"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00014/scores.jsonl",
+      "sha256": "01d2fd0d0c8af2cd35b36460d635df2e68ed8fb2f99bae3efb7793dd72bb252d"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00015/scores.jsonl",
+      "sha256": "6b9eb664f40b5a5d1a53c196aadbdb284898bab72c90f42ca2d6636a7862f622"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00016/scores.jsonl",
+      "sha256": "29b2e3afafea61de832ee42ae9b87f109bd353fe781a35493acbe50792a51f52"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00017/scores.jsonl",
+      "sha256": "7426f7f4c8320d3665ce76d1731fff2074f7f44cf24be10c2adb0d4900d3ca18"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00018/scores.jsonl",
+      "sha256": "fb8df7a9d7245296c041ddf8e1110c541587840304298d9fabdcdf22cb0c7fd3"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00019/scores.jsonl",
+      "sha256": "4dae2c88b6e954258f10a1d0d2217f0edb92d833b7ab223f326b0b7026e814ef"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00020/scores.jsonl",
+      "sha256": "7583f73ae4b151788b3fc0549a6009ec8eb0bad99401479f8b89845ec24f7350"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00021/scores.jsonl",
+      "sha256": "b46ab907839143b55ba828b9f52a3c315bc569939b37596cb0860b096c7dfe57"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00022/scores.jsonl",
+      "sha256": "ba63da6f4b230d941168976d78685a0431e8497c4324a966c9775858432ed4c4"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00023/scores.jsonl",
+      "sha256": "831d8c69479a1a52547d1ea8523049188a57c84c46873dd45a12c5384ce62836"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00024/scores.jsonl",
+      "sha256": "4455573e4238b52bc8dbde7977453b232e9b57e28aef834f8c16eeb14c863c84"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00025/scores.jsonl",
+      "sha256": "2403e9c980cec5c32735990a95d3291aa743af4442958bfde8e36a15421c8411"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00026/scores.jsonl",
+      "sha256": "5d8c5259c66a336893954a5c271e043de554c8f72d4bc73146f1b84c761381a4"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00027/scores.jsonl",
+      "sha256": "10e023e3946dc0799d372747163e74653ee276dedaa70d78d2144ee385dd3afd"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00028/scores.jsonl",
+      "sha256": "363042ad46e852bf3b082e2c0fd6833ddc65e7f24665c59d9c9b3c5942e7a940"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00029/scores.jsonl",
+      "sha256": "6e47d148c5917624811f48ed6ba1de2c77685e3b38338462f0c605c7e18c0154"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00030/scores.jsonl",
+      "sha256": "e918909dcd62160aae5b1eaac14ba88efa207dbda6dfd56aa6140cc94164d070"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00031/scores.jsonl",
+      "sha256": "736f3a1d76d5ebe682321bb0e1411c15842decbaa606a7f869718e1712734d98"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00032/scores.jsonl",
+      "sha256": "3792220a949ae47b9780da28d41511fbacfc664742dc654efb844571797b5cf2"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00033/scores.jsonl",
+      "sha256": "5df8c0caf3bc5b03c6f223d82ec7f1291ab81da8edc9022f13b1c2162ff946e0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00034/scores.jsonl",
+      "sha256": "41dfd85683d3ad98aa323f676379e8726f53433441fc5349980a508745761df5"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00035/scores.jsonl",
+      "sha256": "346a2aab88119cb7e37de301626f87ac029bc7e2a4b456437e6897e377d53287"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00036/scores.jsonl",
+      "sha256": "3c276bbf2fc2ee963dd35cd798c9bbf29ec327eef7bf94d6980d14081e134251"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00037/scores.jsonl",
+      "sha256": "8f88edda54183ef0d69043139527015331d95a034496a6e2196636aa073d41b9"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00038/scores.jsonl",
+      "sha256": "74b83e237f9024bae6877f37763542dd4200655bbc2b112ed11b2fe0adb6ae85"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00039/scores.jsonl",
+      "sha256": "f2a51fb5b69c57425a453ed717ec16cadeaae603dc37e72baf28f362333e0d11"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00040/scores.jsonl",
+      "sha256": "bd42c282fb09c015cb33f0c3e5aaa952f0e376206b786bae4782f51b72766863"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00041/scores.jsonl",
+      "sha256": "db21392a87e6634a7a402ad3ca171639a1444a07094c884fcbc43132c8e1243b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00042/scores.jsonl",
+      "sha256": "85fb0c37acbfbc3fdb3924e5efd89ca8fc1d3e0dba5895c3b2599d1bec536022"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00043/scores.jsonl",
+      "sha256": "ee65a995001be799d30a72167e552844474e5596662003d3d85ff45aecaf7ac7"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00044/scores.jsonl",
+      "sha256": "40012e43c30bcf69876eee87c0d3b9f994476af15dbfa1761a98a2ac533d5bda"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00045/scores.jsonl",
+      "sha256": "a914fa57ed3bb3b52bdb320b418f78ca8c478f6791916ac54400bb321ce72595"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00046/scores.jsonl",
+      "sha256": "fbd14ca69dce68d5e2244be8467eae931180dc6d6c5eae041829d8057708280e"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00047/scores.jsonl",
+      "sha256": "3b9536076f411b99a67f5ebe3ae48be4189db823dbf535eddecbfbe97b57ca97"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00048/scores.jsonl",
+      "sha256": "038fd5dc8d7f8ba4e150360b0b92adf208640fd05762f75ee37db655618b1fc9"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00049/scores.jsonl",
+      "sha256": "ff82b380988af7ddd121edf0d5ff8e58aa65ef3c63a9f54dcd1bf1bff2af7e3e"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00050/scores.jsonl",
+      "sha256": "82172fefb544bbdd2cdd031bf4c396df4153b94334542ccddefafc811970e433"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00051/scores.jsonl",
+      "sha256": "31f756f08d8750c622757c0b6fdcc9b8ec9e221fc207659ad379aec7948de39e"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00052/scores.jsonl",
+      "sha256": "ab17b8b9216d1bafa190af042cbf458c2e321bf6875736bb88943c652a2d6271"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00053/scores.jsonl",
+      "sha256": "6c85b614879e98f092d31b4c25eefd46119c4de0d1173c880b0f7773cdee537d"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00054/scores.jsonl",
+      "sha256": "b7cd49119c71a4e7fdc862c564ae869f084e881fbd722e9d753e48151bc42046"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00055/scores.jsonl",
+      "sha256": "74493ef272e0c9a65f074c4f8c86532e88e271facbd0a689038634da00aa36a7"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00056/scores.jsonl",
+      "sha256": "3c44087863688cec2b2b8d71ce60e2e229e0a1ad14a808c07a660c8e67960de2"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00057/scores.jsonl",
+      "sha256": "b4c4bcffcb694e47cbcdeabdf996b435b68cdd274a8c80c750f77d8ca8112587"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00058/scores.jsonl",
+      "sha256": "7d9fa7723462c2b47219e2c3b773005d1594820e82b6598578560c6d48ad02d3"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00059/scores.jsonl",
+      "sha256": "4f7915da01ac77083448faea3f0cfa687f9da744ef8f68faaf537d6041be5dad"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00060/scores.jsonl",
+      "sha256": "6ccc90e669514ca5f6db416d661cd27950f132040aef95fa1188dae272b3bd17"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00061/scores.jsonl",
+      "sha256": "970d82389e685b415af7dd2a797db8a89729291e0ef145965050207737fb0ea0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00062/scores.jsonl",
+      "sha256": "1a38c78aa76f492b53c074dbd792cf9c8fe316c6bd6976596257a3455daeb043"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00063/scores.jsonl",
+      "sha256": "4d8bdd5906edf00f3b2c0683a2bf6d1670b4155186655bcb86d1c75737928d3a"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00064/scores.jsonl",
+      "sha256": "7ae92a2237f165fe2e7b23b9ac8a7c665f8fbdaa3e1cd29ee792376d2e8af8d6"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00065/scores.jsonl",
+      "sha256": "9fb12605e85585efb08b6ead550e44bbaddd0fd4e6074332a81e02d02c0f20ea"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00066/scores.jsonl",
+      "sha256": "6bf25ed0e2f1bd564773f82fa0ed7b6f8103e1a5258ee467a3ae06d83cd77ae7"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00067/scores.jsonl",
+      "sha256": "f5c22c1fec2dd50a2a3ddd9febef6fa78f57ebc4ae60870cb585149879011bd6"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00068/scores.jsonl",
+      "sha256": "939823bba99162759f8dba35a8b13712d16c489faf702f6b8e7d9411c99d3761"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00069/scores.jsonl",
+      "sha256": "bade985fd13c13efa7b3f12ac14b5842d7b63688a8855d0cacf599ddd772dacb"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00070/scores.jsonl",
+      "sha256": "49e32f756970f5d0ef6235a027072a660fcc0a821c210f831a0b0aa9a973a925"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00071/scores.jsonl",
+      "sha256": "edaae09fa35f6c57073585e70b24c4196c2616a7e824f14bf115f994fc932693"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00072/scores.jsonl",
+      "sha256": "b4e52341028cd609bce7e275208596b995fc6ca3269dc3dfeef4a0c0d450e560"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00073/scores.jsonl",
+      "sha256": "03beb1645dff1705a9fe5900984385000dbcdd7fcaf8eabfa0d04c71ae7f1c1a"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00074/scores.jsonl",
+      "sha256": "d0c9d08939277245b9906e7a99a366fb2224fabc1e4aa20734257ee4799fcd9b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00075/scores.jsonl",
+      "sha256": "878a1e7382b4c202a6aa377722123c7c7dbd420386b51f7c3831d188bab2ade4"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00076/scores.jsonl",
+      "sha256": "4667af842620e59557578f6edd819707f7047a9f0217ca1ea9eccafb02d4c5fc"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00077/scores.jsonl",
+      "sha256": "3d428de8f363d52e0c659c59648c34346794c80adf8948777ec2254fb873f4c2"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00078/scores.jsonl",
+      "sha256": "072ccc1d16714c9f339d75a535aecc9ed4fb362cd38e29b8fb2ee48bfb5f1f8c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun1-2026-09-24/llmv_qwen35_9b/video/shard-00079/scores.jsonl",
+      "sha256": "1c58f3ae9a8ceee0e8fb05de97421be9347908f6e77d19186c3948ca80575984"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00000/scores.jsonl",
+      "sha256": "97c413b1c14879491353735eeaa5c9be4f967921ce7013165f3884b0d8aca039"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00001/scores.jsonl",
+      "sha256": "ac4b94a55b451dd79447eb83b5fe33acf5f523ac0510341ce5bb52117802d1f9"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00002/scores.jsonl",
+      "sha256": "69695d07b5aa55f9fa19a2bcc35ce6143b3c198ef0bb9fa330ba2a231438e895"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00003/scores.jsonl",
+      "sha256": "6db45940adee88162c1d8a5f22c85580502d295409411b4abe1a17e3257f3315"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00004/scores.jsonl",
+      "sha256": "1d29e0ffddb3002840ac0e09e9b6ef1df117e97af5105100f3ce0f005ed23af4"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00005/scores.jsonl",
+      "sha256": "ae355390476ed3b31e95a54c2dde432df042de7c738ed02f45bb2049f8280af2"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00006/scores.jsonl",
+      "sha256": "7348b357f640029440f8b5f5e7e130ffdbee776fb819593dd9f1ea1a40c3e48d"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00007/scores.jsonl",
+      "sha256": "b67e67aae113f0641025859fb5cbce512735111e5c2edd0f4f0a079000e58a0c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00008/scores.jsonl",
+      "sha256": "37a639dcf68754dbc2fc2ecf656640fd9bef7433c1a1c52b99a429c256be5949"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00009/scores.jsonl",
+      "sha256": "4a55aeb13acae0792b908b0e5767a96e070aabd545a04cf10369932362a3779e"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00010/scores.jsonl",
+      "sha256": "336d7ba258027a5313b316c36e87ae43685916761b3b87dd73fc2dae280eb784"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00011/scores.jsonl",
+      "sha256": "c0ccd538e4ad73657873d9970956f1e71a5bff5291db3e1101050b1cfc1d428b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00012/scores.jsonl",
+      "sha256": "77029c6a966a8d38453c0ed8cd70de12ed9580fb69c7034158ebfd290e33fbca"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00013/scores.jsonl",
+      "sha256": "0ffb1f941e241b00a81794ac885ae000af2a47437043dc761c8a7d798e7c5dbc"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00014/scores.jsonl",
+      "sha256": "0140ea155cf7bb5a8aad68e785677d3f6689295355df132fee4731a1824a619c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00015/scores.jsonl",
+      "sha256": "2a801d5f37cbdefd07cf19ba6a4aa561226b0d43113d350bf8103cbe550f09e0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00016/scores.jsonl",
+      "sha256": "548e25abba74f0632441b3e7ac903fb43ce71610ff912b2f1e4c9561b022e7a5"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00017/scores.jsonl",
+      "sha256": "246298caba958e1281d9c2b02b6f140a089b26bcc93405ac2679ff811275e9eb"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00018/scores.jsonl",
+      "sha256": "84e49bf1546bd63f1010e267e840fdbe4b4cdfc3e85a6dbc81d2d6989657e841"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00019/scores.jsonl",
+      "sha256": "c3e193b849cde658c8f52415615cb9f8ef1e35bc323b79769c52e55249d68422"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00020/scores.jsonl",
+      "sha256": "24b792cbde1b7a654adc736c4d6d35571eab5a96d51be55dd90d98ae8b10d667"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00021/scores.jsonl",
+      "sha256": "1dd78ba67d6de6695b53b004c38382d6fd94878deb2a74d89208e0281655c61b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00022/scores.jsonl",
+      "sha256": "ba153622d443159c25bf9ecc45a60afb4333d48a23e0bc8c347b9acec11db339"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00023/scores.jsonl",
+      "sha256": "5b6ffffa64b57b6a30e20d1e878a6571821c4c13f9b2c3aa7f9906204fe63633"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00024/scores.jsonl",
+      "sha256": "d529bff1e4572c498471d233de661a5405b7f54fe7e391aca5b73518767b4cdd"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00025/scores.jsonl",
+      "sha256": "f35ce393cbed487836900ad7060c67171a1a8e05781523ca6be0844b2d7b0c29"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00026/scores.jsonl",
+      "sha256": "c96228d195e2e7ac73ad3249cf8d9f8fb80bb61d8ca29299b9e677c554637830"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00027/scores.jsonl",
+      "sha256": "d5d7c236875e89f66d2130c8243e3766e146f12cd3e4f3c954f407eb508e977b"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00028/scores.jsonl",
+      "sha256": "ec36fd9babe817906074e07e00f59977dfed19b46eb8c7500562aca523f2d27c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00029/scores.jsonl",
+      "sha256": "6d5b741291d900345d65e065915e9187799a7f5cd5ddedc52c01a4ffb03cf494"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00030/scores.jsonl",
+      "sha256": "ea70744b64d50a75cc308c54b8328552ed10ade0560277fb0d00f18fbdfb67fa"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00031/scores.jsonl",
+      "sha256": "d49621e0d2894e30a3f5a17cca5fe325e1f432ec7e26db27974f24f4cba35a2c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00032/scores.jsonl",
+      "sha256": "a155755c8974888e567208472e7d88987a2f3c791263cc9b7b21f76e5e7f0eaf"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00033/scores.jsonl",
+      "sha256": "c65d52dda46c38a8e7e3f1f880028090334f86590456f6be03faec266fa11a2f"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00034/scores.jsonl",
+      "sha256": "498dcdaf30f3a5d001577f430b44b9dd7066612a6401f9dd261e49650c89e742"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00035/scores.jsonl",
+      "sha256": "d181a24527d4baeed774d42746b0828aa71c655f93392808fd595d042f2b3a96"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00036/scores.jsonl",
+      "sha256": "a601f8779688024a3ca1cca9b6c6a8c03371f80e83ffbc37439376aaec24bad1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00037/scores.jsonl",
+      "sha256": "ef24f5934a978378a3c4a7df83cf5faeac555b4f0e44a651bfd9cc695fbe50f8"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00038/scores.jsonl",
+      "sha256": "7d654afeb3991a6250686ee93222d931a93786138386504cc4d2cfbf43bb9950"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00039/scores.jsonl",
+      "sha256": "bef656c86535334f74c902462edb48daf439e1aed3ef213537d38083fee845a6"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00040/scores.jsonl",
+      "sha256": "9888216f9899e61edbf24c40f5256c6050f9f62c8a356de93fed760f6c63b962"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00041/scores.jsonl",
+      "sha256": "c879485c31429d2c9d984f6d601ba7d121e33b77ea162f72f6d8523b497f0e9c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00042/scores.jsonl",
+      "sha256": "e4deccd764f4d2b97dbfcfff901c8506f7cf9b7794edb4efac7510f24baf3bad"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00043/scores.jsonl",
+      "sha256": "a3ca6c5a0975241542026827efdb6b6a7bdb213ada8726755027f8a0f3b78b32"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00044/scores.jsonl",
+      "sha256": "47417e0e1778068b3fd243c984c1cc97e5b80385d1031b506c3a83666dc2f2aa"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00045/scores.jsonl",
+      "sha256": "66bf52fadc9d013f05d8ce5e3e1cc086bbde1b24b52884087050abc92630156c"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00046/scores.jsonl",
+      "sha256": "ea4de1f7e4beee97741147ea462eae400cd089941f999560a4f4c2450eeea005"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00047/scores.jsonl",
+      "sha256": "7cce1be87c5fdc70246dac3f4e140d5b67e3209f5c35e6eef1104db7582f2d4a"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00048/scores.jsonl",
+      "sha256": "b282aebfd39eae7cd000a9b6158ad33bfe754bd56c2d0baee9ba553fa0882b43"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00049/scores.jsonl",
+      "sha256": "37cbeefbd5ecf0b42e741089bc37a4855d38e409818a8f02c58f0c6319558c1e"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00050/scores.jsonl",
+      "sha256": "2464a900e74eb9fdebff578c925d8f65ef373c9db2b547283a112528732ddd16"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00051/scores.jsonl",
+      "sha256": "0b84793d460c43d2a749af37fc28f5a2f237922f83f5210b1dda5531f1fe5d61"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00052/scores.jsonl",
+      "sha256": "f922d8587ac85244506fc33147fa2116ef3d8ab21297fdcb0d7b46b5abb058d1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00053/scores.jsonl",
+      "sha256": "04fe547b5a4029125a3a1998012274e0c3b2ef4114d01ad7924b6e33f0b93c02"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00054/scores.jsonl",
+      "sha256": "9484383778a18956092728d641567e21785c54baa9f9a6ff1380990235df44db"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00055/scores.jsonl",
+      "sha256": "ede84d072b5d83d9377797b8365254837b59bd700fdb8d52ea6954a82eb258d2"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00056/scores.jsonl",
+      "sha256": "e91495e886cdc42207e5c2bab55860bd0ce589e10c5bf048d828c8ae6c44ffc8"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00057/scores.jsonl",
+      "sha256": "f39193ae5760ce8c003f91b3e724b339fca813fb0d2191c4a13debc91af5dc64"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00058/scores.jsonl",
+      "sha256": "2b7d198c9ace15919a1318388640967198d09da51728994d4c198db8a42c05c6"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00059/scores.jsonl",
+      "sha256": "a1587b308cd9b35eef3fb3977e40fab8a027c6d9edf53353fc83d90e546cdcc9"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00060/scores.jsonl",
+      "sha256": "3d9e92c25aa2d8a569e1618e3baec51dd04c513579249e8b79273ad11900adf0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00061/scores.jsonl",
+      "sha256": "200287f4c0904bdd69185cffa464fde7560a7d63cba080df07802d7c06e75ed3"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00062/scores.jsonl",
+      "sha256": "4834bbbf0c0da3e3dedcd87d86be3c49105f47265a3b227443883d986dc09c95"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00063/scores.jsonl",
+      "sha256": "aef5d1976b7ea85a2bde5abe1af05b04dae96f6a6f48848e01801105e1960e21"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00064/scores.jsonl",
+      "sha256": "7b49cd9611be84688819e620270917c4ffe11a38c4d797bb19fdbc1d12da9fc9"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00065/scores.jsonl",
+      "sha256": "c32c02599ad5df50051f39a5be0127e51723d53f7df28944607e8fea875db3e6"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00066/scores.jsonl",
+      "sha256": "75b7c8eefde89b82d9bf6beedd82edb3cbcde90cb93d0c6bbee809c34dbb5acc"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00067/scores.jsonl",
+      "sha256": "4b41f3ed5f194ecdeebb314d9aca0898d21be9cbcf09beafd43f3c9ad9cdf4e8"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00068/scores.jsonl",
+      "sha256": "7571aa0c4cb60806da976cb1f75a42b4d8822514c82481cc0def50d1b0bec3d1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00069/scores.jsonl",
+      "sha256": "54e3126d82674fdd7a865c55e4a2848f4f1e38ab3457ebb4acb9eaac09d5abca"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00070/scores.jsonl",
+      "sha256": "85cddbd2f397bacbc6e0a505e639b5a40e89fb4711861fa17382644b9c2b27c2"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00071/scores.jsonl",
+      "sha256": "d083eba768a3de04de58ca23692e05f0aa5a2a1a704df0f00aa83488ffb4d54d"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00072/scores.jsonl",
+      "sha256": "92ec819c8c3a9a23f0a4120385cef0e030921c50be81cefa686cce4b69a7b4ad"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00073/scores.jsonl",
+      "sha256": "dce85ce0d51c1180ad302b0ceb1b0bc119c8690e65014f998b1953b7ff1d9ed7"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00074/scores.jsonl",
+      "sha256": "8d980cc553abb9800a38ec00edbcd5ca8300a650f90bf821b544d899e46f3390"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00075/scores.jsonl",
+      "sha256": "447224383308e34a71cb7709025104af1bd7ea6654753a7f24d8e0c01180a6ef"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00076/scores.jsonl",
+      "sha256": "5b5530b3740b44b62f4507393affbb314868feef37dc2ab0aebcd0b6d0773f65"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00077/scores.jsonl",
+      "sha256": "01cd43116c8ab03dbb680c6ecf1ca04dd89431ed58747f0c3585352cdfb01662"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00078/scores.jsonl",
+      "sha256": "b29037182f91143bffd99cc5f7389adc6b739c2e95f28a84831a87c680faf5c6"
+    },
+    {
+      "path": "<robojudge>/runs/judge/llmv-rerun2-2026-09-24/llmv_qwen35_9b/video/shard-00079/scores.jsonl",
+      "sha256": "ab6bf267dde2215718f23d822f74d087ac08045177d395ca95d408f44b9e72e4"
+    }
+  ],
+  "config": {
+    "analysis": "c10",
+    "seed": 20260802,
+    "n_bootstrap": 10000,
+    "ridge": 1e-06,
+    "ci_level": 0.95,
+    "policies": [
+      "pi0_droid",
+      "paligemma_fast_specialist_droid",
+      "paligemma_fast_droid",
+      "paligemma_vq_droid",
+      "paligemma_diffusion_droid",
+      "pi0_fast_droid",
+      "paligemma_binning_droid"
+    ],
+    "runs": {
+      "original": "llmv-2026-09-04",
+      "rerun1": "llmv-rerun1-2026-09-24",
+      "rerun2": "llmv-rerun2-2026-09-24"
+    },
+    "schemes": [
+      "session",
+      "rater",
+      "site"
+    ]
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-24T15:34:04Z",
+  "row_counts": {
+    "runs": 3,
+    "schemes": 3
+  }
+}

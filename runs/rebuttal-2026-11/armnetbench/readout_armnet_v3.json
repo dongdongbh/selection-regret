@@ -1,0 +1,2294 @@
+{
+  "rules": "analysis_rules_v3.md",
+  "index_digest": "7c0362437494fcb6460244f6f039645836e00479c56474e984e2b45d94494b93",
+  "n_boot": 10000,
+  "seed": 20260802,
+  "overdispersion": {
+    "strict": {
+      "cells_multi_session": 33,
+      "cells_used": 27,
+      "x2": 35.43296104591291,
+      "df": 30.0,
+      "phi_hat": 1.1810987015304304,
+      "phi_hi": 1.9160552978552443,
+      "p_overdispersion": 0.22722806172835835
+    },
+    "lenient": {
+      "cells_multi_session": 33,
+      "cells_used": 27,
+      "x2": 42.91360198307559,
+      "df": 30.0,
+      "phi_hat": 1.4304533994358528,
+      "phi_hi": 2.320574741782911,
+      "p_overdispersion": 0.05963099920014539
+    }
+  },
+  "phi_used": {
+    "strict": 1.9160552978552443,
+    "lenient": 2.320574741782911
+  },
+  "main": {
+    "reference_rate_pct": {
+      "strict": {
+        "pi0.5": 47.63231197771588,
+        "pi0": 35.097493036211695,
+        "grootn1.7": 29.444444444444446,
+        "diffusion": 26.666666666666668,
+        "act": 19.166666666666668,
+        "molmoact2": 18.88888888888889,
+        "smolvla": 15.0
+      },
+      "lenient": {
+        "pi0.5": 51.532033426183844,
+        "pi0": 40.389972144846794,
+        "grootn1.7": 33.05555555555556,
+        "diffusion": 29.72222222222222,
+        "act": 21.11111111111111,
+        "molmoact2": 21.666666666666668,
+        "smolvla": 19.166666666666668
+      }
+    },
+    "winner_counts": {
+      "strict": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 9998,
+          "pi0": 1,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {
+          "pi0.5+pi0": 1
+        }
+      },
+      "lenient": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 9996,
+          "pi0": 2,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {
+          "pi0.5+pi0": 2
+        }
+      }
+    },
+    "winner_counts_inflated": {
+      "strict": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 9980,
+          "pi0": 20,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      },
+      "lenient": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 9918,
+          "pi0": 82,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      }
+    },
+    "scorers": {
+      "roboreward_8b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9999
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.998
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9998
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9918
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "qwen25vl_7b": {
+        "pick": [
+          "smolvla"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 32.63231197771588,
+            "ci95": [
+              26.793543020736614,
+              38.19792633859487
+            ],
+            "median": 32.6311513463324,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 32.63231197771588,
+            "ci95": [
+              24.910186205239473,
+              40.336327166429264
+            ],
+            "median": 32.63124093431414,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 32.36536675951718,
+            "ci95": [
+              26.521974620860412,
+              37.9333023831631
+            ],
+            "median": 32.36536675951718,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 32.36536675951718,
+            "ci95": [
+              23.465053319340733,
+              40.8472440625909
+            ],
+            "median": 32.36536675951718,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "llmv_qwen35_9b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9999
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.998
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9998
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9918
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "roboreward_4b": {
+        "pick": [
+          "pi0"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 12.534818941504183,
+            "ci95": [
+              6.128133704735378,
+              18.662952646239557
+            ],
+            "median": 12.534818941504177,
+            "share_draws_regret_zero": 0.0002
+          },
+          "frozen_inflated": {
+            "regret_points": 12.534818941504183,
+            "ci95": [
+              3.666579575099782,
+              21.017482683282296
+            ],
+            "median": 12.534818941504177,
+            "share_draws_regret_zero": 0.002
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 11.142061281337046,
+            "ci95": [
+              5.013927576601674,
+              17.270194986072422
+            ],
+            "median": 11.142061281337046,
+            "share_draws_regret_zero": 0.0004
+          },
+          "frozen_inflated": {
+            "regret_points": 11.142061281337046,
+            "ci95": [
+              1.80680999724257,
+              20.477312565431525
+            ],
+            "median": 11.142061281337046,
+            "share_draws_regret_zero": 0.0082
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "internvl3_8b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9999
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.998
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9998
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9918
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "cosmos_reason2_8b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9999
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.998
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9998
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9918
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "siglip2_b16": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 20.965645311049215,
+            "ci95": [
+              15.123026926648093,
+              26.8160205818632
+            ],
+            "median": 20.965645311049215,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 20.965645311049215,
+            "ci95": [
+              12.87924085182972,
+              29.063831247687837
+            ],
+            "median": 20.965645311049215,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 21.809811203961623,
+            "ci95": [
+              15.963324048282262,
+              27.655543949241718
+            ],
+            "median": 21.811358712472924,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 21.809811203961623,
+            "ci95": [
+              12.907140377097281,
+              30.71486888484747
+            ],
+            "median": 21.812168590649527,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "qwen25vl_72b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9999
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.998
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9998
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9918
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "internvl3_8b/shuffled": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9999
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.998
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9998
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9918
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "internvl3_8b/first_frame": {
+        "pick": [
+          "molmoact2"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 28.74342308882699,
+            "ci95": [
+              22.903899721448465,
+              34.31449241720829
+            ],
+            "median": 28.74342308882699,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 28.74342308882699,
+            "ci95": [
+              20.661302803214454,
+              36.45498913352263
+            ],
+            "median": 28.74342308882699,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 29.865366759517176,
+            "ci95": [
+              24.03122098421542,
+              35.70028628907459
+            ],
+            "median": 29.865366759517176,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 29.865366759517176,
+            "ci95": [
+              21.378774683067647,
+              38.753952200921304
+            ],
+            "median": 29.865366759517176,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "siglip2_b16/shuffled": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 20.965645311049215,
+            "ci95": [
+              15.123026926648093,
+              26.8160205818632
+            ],
+            "median": 20.965645311049215,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 20.965645311049215,
+            "ci95": [
+              12.87924085182972,
+              29.063831247687837
+            ],
+            "median": 20.965645311049215,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 21.809811203961623,
+            "ci95": [
+              15.963324048282262,
+              27.655543949241718
+            ],
+            "median": 21.811358712472924,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 21.809811203961623,
+            "ci95": [
+              12.907140377097281,
+              30.71486888484747
+            ],
+            "median": 21.812168590649527,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "siglip2_b16/first_frame": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 20.965645311049215,
+            "ci95": [
+              15.123026926648093,
+              26.8160205818632
+            ],
+            "median": 20.965645311049215,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 20.965645311049215,
+            "ci95": [
+              12.87924085182972,
+              29.063831247687837
+            ],
+            "median": 20.965645311049215,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 21.809811203961623,
+            "ci95": [
+              15.963324048282262,
+              27.655543949241718
+            ],
+            "median": 21.811358712472924,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 21.809811203961623,
+            "ci95": [
+              12.907140377097281,
+              30.71486888484747
+            ],
+            "median": 21.812168590649527,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "duration_shorter_preferred": {
+        "pick": [
+          "grootn1.7"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 18.187867533271433,
+            "ci95": [
+              12.069018879603838,
+              24.305942432683374
+            ],
+            "median": 18.18632002476014,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.187867533271433,
+            "ci95": [
+              9.71910057963089,
+              26.65660771082693
+            ],
+            "median": 18.185725446467956,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 18.476477870628287,
+            "ci95": [
+              12.358402971216343,
+              24.331863200247508
+            ],
+            "median": 18.475704116372643,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.476477870628287,
+            "ci95": [
+              9.161264373380979,
+              27.39623975097979
+            ],
+            "median": 18.47529917728434,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "duration_longer_preferred": {
+        "pick": [
+          "smolvla"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 32.63231197771588,
+            "ci95": [
+              26.793543020736614,
+              38.19792633859487
+            ],
+            "median": 32.6311513463324,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 32.63231197771588,
+            "ci95": [
+              24.910186205239473,
+              40.336327166429264
+            ],
+            "median": 32.63124093431414,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 32.36536675951718,
+            "ci95": [
+              26.521974620860412,
+              37.9333023831631
+            ],
+            "median": 32.36536675951718,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 32.36536675951718,
+            "ci95": [
+              23.465053319340733,
+              40.8472440625909
+            ],
+            "median": 32.36536675951718,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      }
+    }
+  },
+  "B4a_drop_120_ambiguous": {
+    "reference_rate_pct": {
+      "strict": {
+        "pi0.5": 47.63231197771588,
+        "pi0": 35.097493036211695,
+        "grootn1.7": 29.444444444444446,
+        "diffusion": 26.666666666666668,
+        "act": 23.0,
+        "molmoact2": 20.606060606060606,
+        "smolvla": 15.757575757575756
+      },
+      "lenient": {
+        "pi0.5": 51.532033426183844,
+        "pi0": 40.389972144846794,
+        "grootn1.7": 33.05555555555556,
+        "diffusion": 29.72222222222222,
+        "act": 25.333333333333336,
+        "molmoact2": 23.636363636363637,
+        "smolvla": 20.303030303030305
+      }
+    },
+    "winner_counts": {
+      "strict": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 10000,
+          "pi0": 0,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      },
+      "lenient": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 10000,
+          "pi0": 0,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      }
+    },
+    "winner_counts_inflated": {
+      "strict": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 9982,
+          "pi0": 18,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      },
+      "lenient": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 9930,
+          "pi0": 70,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      }
+    },
+    "scorers": {
+      "roboreward_8b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9982
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.993
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "qwen25vl_7b": {
+        "pick": [
+          "smolvla"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 31.87473622014012,
+            "ci95": [
+              26.034439098505953,
+              37.617118257786785
+            ],
+            "median": 31.899214991136997,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 31.87473622014012,
+            "ci95": [
+              23.790500623809155,
+              39.82343614236004
+            ],
+            "median": 31.908620138667885,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 31.229003123153543,
+            "ci95": [
+              25.208069553473457,
+              37.16744745505191
+            ],
+            "median": 31.25348189415042,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 31.229003123153543,
+            "ci95": [
+              22.094344015411497,
+              40.27529237628134
+            ],
+            "median": 31.26629269439855,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "llmv_qwen35_9b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9982
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.993
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "roboreward_4b": {
+        "pick": [
+          "pi0"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 12.534818941504183,
+            "ci95": [
+              6.4066852367688,
+              18.66295264623955
+            ],
+            "median": 12.534818941504177,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 12.534818941504183,
+            "ci95": [
+              4.052155199726054,
+              21.01748268328229
+            ],
+            "median": 12.534818941504177,
+            "share_draws_regret_zero": 0.0018
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 11.142061281337046,
+            "ci95": [
+              5.292479108635096,
+              16.991643454039
+            ],
+            "median": 11.142061281337046,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 11.142061281337046,
+            "ci95": [
+              2.2311396010650353,
+              20.052982961609068
+            ],
+            "median": 11.142061281337046,
+            "share_draws_regret_zero": 0.007
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "internvl3_8b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9982
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.993
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "cosmos_reason2_8b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9982
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.993
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "siglip2_b16": {
+        "pick": [
+          "act"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 24.63231197771588,
+            "ci95": [
+              18.73259052924791,
+              30.477367688022273
+            ],
+            "median": 24.518105849582174,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 24.63231197771588,
+            "ci95": [
+              16.472085852031483,
+              32.72313449096753
+            ],
+            "median": 24.47422597161911,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 26.19870009285051,
+            "ci95": [
+              20.139275766016713,
+              32.093779015784584
+            ],
+            "median": 26.093779015784584,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 26.19870009285051,
+            "ci95": [
+              17.1279475951387,
+              35.178928941746854
+            ],
+            "median": 26.038869275410708,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "qwen25vl_72b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9982
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.993
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "internvl3_8b/shuffled": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9982
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.993
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "internvl3_8b/first_frame": {
+        "pick": [
+          "molmoact2"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 27.026251371655274,
+            "ci95": [
+              20.980839030978306,
+              32.866548493289436
+            ],
+            "median": 26.989533215159955,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 27.026251371655274,
+            "ci95": [
+              18.658091906281314,
+              35.11048696798623
+            ],
+            "median": 26.975425493863625,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 27.89566978982021,
+            "ci95": [
+              21.825778678146367,
+              33.79482147379082
+            ],
+            "median": 27.89566978982021,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 27.89566978982021,
+            "ci95": [
+              18.76007844279705,
+              36.88210285186333
+            ],
+            "median": 27.89566978982021,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "siglip2_b16/shuffled": {
+        "pick": [
+          "act"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 24.63231197771588,
+            "ci95": [
+              18.73259052924791,
+              30.477367688022273
+            ],
+            "median": 24.518105849582174,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 24.63231197771588,
+            "ci95": [
+              16.472085852031483,
+              32.72313449096753
+            ],
+            "median": 24.47422597161911,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 26.19870009285051,
+            "ci95": [
+              20.139275766016713,
+              32.093779015784584
+            ],
+            "median": 26.093779015784584,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 26.19870009285051,
+            "ci95": [
+              17.1279475951387,
+              35.178928941746854
+            ],
+            "median": 26.038869275410708,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "siglip2_b16/first_frame": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 20.965645311049215,
+            "ci95": [
+              15.125328845558654,
+              26.808263695450318
+            ],
+            "median": 20.96409780253791,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 20.965645311049215,
+            "ci95": [
+              12.88140971471825,
+              29.053094037585392
+            ],
+            "median": 20.963503224245727,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 21.809811203961623,
+            "ci95": [
+              15.967192819560506,
+              27.927112349117916
+            ],
+            "median": 21.808263695450318,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 21.809811203961623,
+            "ci95": [
+              12.911825683139485,
+              31.128560781240783
+            ],
+            "median": 21.808632510617677,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "duration_shorter_preferred": {
+        "pick": [
+          "grootn1.7"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 18.187867533271433,
+            "ci95": [
+              12.071301454657997,
+              24.300545496750228
+            ],
+            "median": 18.18399876199319,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.187867533271433,
+            "ci95": [
+              9.723384753237841,
+              26.649137183099803
+            ],
+            "median": 18.182512316262734,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 18.476477870628287,
+            "ci95": [
+              12.358402971216343,
+              24.593005261528944
+            ],
+            "median": 18.47106159083875,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.476477870628287,
+            "ci95": [
+              9.160056212703429,
+              27.794048754563512
+            ],
+            "median": 18.469405710564583,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "duration_longer_preferred": {
+        "pick": [
+          "smolvla"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 31.87473622014012,
+            "ci95": [
+              26.034439098505953,
+              37.617118257786785
+            ],
+            "median": 31.899214991136997,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 31.87473622014012,
+            "ci95": [
+              23.790500623809155,
+              39.82343614236004
+            ],
+            "median": 31.908620138667885,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 31.229003123153543,
+            "ci95": [
+              25.208069553473457,
+              37.16744745505191
+            ],
+            "median": 31.25348189415042,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 31.229003123153543,
+            "ci95": [
+              22.094344015411497,
+              40.27529237628134
+            ],
+            "median": 31.26629269439855,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      }
+    },
+    "rollouts_dropped": 120,
+    "picks_changed": {
+      "siglip2_b16": [
+        [
+          "diffusion"
+        ],
+        [
+          "act"
+        ]
+      ],
+      "siglip2_b16/shuffled": [
+        [
+          "diffusion"
+        ],
+        [
+          "act"
+        ]
+      ]
+    }
+  },
+  "B4b_drop_3_tasks": {
+    "reference_rate_pct": {
+      "strict": {
+        "pi0.5": 50.92936802973978,
+        "pi0": 34.81481481481482,
+        "grootn1.7": 31.48148148148148,
+        "diffusion": 33.7037037037037,
+        "act": 25.555555555555554,
+        "molmoact2": 19.25925925925926,
+        "smolvla": 18.14814814814815
+      },
+      "lenient": {
+        "pi0.5": 56.13382899628253,
+        "pi0": 41.85185185185185,
+        "grootn1.7": 36.2962962962963,
+        "diffusion": 37.77777777777778,
+        "act": 28.14814814814815,
+        "molmoact2": 22.962962962962962,
+        "smolvla": 23.703703703703706
+      }
+    },
+    "winner_counts": {
+      "strict": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 10000,
+          "pi0": 0,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      },
+      "lenient": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 10000,
+          "pi0": 0,
+          "grootn1.7": 0,
+          "diffusion": 0,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      }
+    },
+    "winner_counts_inflated": {
+      "strict": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 9986,
+          "pi0": 9,
+          "grootn1.7": 0,
+          "diffusion": 5,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      },
+      "lenient": {
+        "n_draws": 10000,
+        "sole_winner": {
+          "pi0.5": 9931,
+          "pi0": 59,
+          "grootn1.7": 1,
+          "diffusion": 9,
+          "act": 0,
+          "molmoact2": 0,
+          "smolvla": 0
+        },
+        "ties": {}
+      }
+    },
+    "scorers": {
+      "roboreward_8b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9986
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9931
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "qwen25vl_7b": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              10.169317086603327,
+              24.639990362109323
+            ],
+            "median": 17.229794850612695,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              7.460057947800302,
+              27.48869670526122
+            ],
+            "median": 17.231381866277335,
+            "share_draws_regret_zero": 0.0005
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              11.303868924686771,
+              25.773096516590943
+            ],
+            "median": 18.360181743081366,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              7.617351532506989,
+              29.65475731390904
+            ],
+            "median": 18.362343425352,
+            "share_draws_regret_zero": 0.0009
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "llmv_qwen35_9b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9986
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9931
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "roboreward_4b": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              10.169317086603327,
+              24.639990362109323
+            ],
+            "median": 17.229794850612695,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              7.460057947800302,
+              27.48869670526122
+            ],
+            "median": 17.231381866277335,
+            "share_draws_regret_zero": 0.0005
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              11.303868924686771,
+              25.773096516590943
+            ],
+            "median": 18.360181743081366,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              7.617351532506989,
+              29.65475731390904
+            ],
+            "median": 18.362343425352,
+            "share_draws_regret_zero": 0.0009
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "internvl3_8b": {
+        "pick": [
+          "pi0"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 16.11455321492496,
+            "ci95": [
+              8.692000550736612,
+              23.53022167148562
+            ],
+            "median": 16.117306897976043,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 16.11455321492496,
+            "ci95": [
+              5.840133401386,
+              26.37944379472852
+            ],
+            "median": 16.118364908419135,
+            "share_draws_regret_zero": 0.0009
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 14.28197714443068,
+            "ci95": [
+              7.218642434255821,
+              21.33140575519758
+            ],
+            "median": 14.283353985956222,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 14.28197714443068,
+            "ci95": [
+              3.5306406096813148,
+              25.020676830428446
+            ],
+            "median": 14.284074546713105,
+            "share_draws_regret_zero": 0.0059
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "cosmos_reason2_8b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9986
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9931
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "siglip2_b16": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              10.169317086603327,
+              24.639990362109323
+            ],
+            "median": 17.229794850612695,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              7.460057947800302,
+              27.48869670526122
+            ],
+            "median": 17.231381866277335,
+            "share_draws_regret_zero": 0.0005
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              11.303868924686771,
+              25.773096516590943
+            ],
+            "median": 18.360181743081366,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              7.617351532506989,
+              29.65475731390904
+            ],
+            "median": 18.362343425352,
+            "share_draws_regret_zero": 0.0009
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "qwen25vl_72b": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9986
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9931
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "internvl3_8b/shuffled": {
+        "pick": [
+          "pi0.5"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9986
+          },
+          "label_v3": "picks the winner"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 1.0
+          },
+          "frozen_inflated": {
+            "regret_points": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "median": 0.0,
+            "share_draws_regret_zero": 0.9931
+          },
+          "label_v3": "picks the winner"
+        }
+      },
+      "internvl3_8b/first_frame": {
+        "pick": [
+          "molmoact2"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 31.670108770480514,
+            "ci95": [
+              24.98275505989261,
+              38.35192069392813
+            ],
+            "median": 31.672862453531597,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 31.670108770480514,
+            "ci95": [
+              22.413363473716633,
+              40.91918303408739
+            ],
+            "median": 31.673920463974692,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 33.17086603331957,
+            "ci95": [
+              26.4904309513975,
+              39.856842902381935
+            ],
+            "median": 33.16948919179403,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 33.17086603331957,
+            "ci95": [
+              22.998464963575593,
+              43.355903951815115
+            ],
+            "median": 33.168768631037146,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "siglip2_b16/shuffled": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              10.169317086603327,
+              24.639990362109323
+            ],
+            "median": 17.229794850612695,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              7.460057947800302,
+              27.48869670526122
+            ],
+            "median": 17.231381866277335,
+            "share_draws_regret_zero": 0.0005
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              11.303868924686771,
+              25.773096516590943
+            ],
+            "median": 18.360181743081366,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              7.617351532506989,
+              29.65475731390904
+            ],
+            "median": 18.362343425352,
+            "share_draws_regret_zero": 0.0009
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "siglip2_b16/first_frame": {
+        "pick": [
+          "diffusion"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              10.169317086603327,
+              24.639990362109323
+            ],
+            "median": 17.229794850612695,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 17.22566432603607,
+            "ci95": [
+              7.460057947800302,
+              27.48869670526122
+            ],
+            "median": 17.231381866277335,
+            "share_draws_regret_zero": 0.0005
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              11.303868924686771,
+              25.773096516590943
+            ],
+            "median": 18.360181743081366,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 18.356051218504753,
+            "ci95": [
+              7.617351532506989,
+              29.65475731390904
+            ],
+            "median": 18.362343425352,
+            "share_draws_regret_zero": 0.0009
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "duration_shorter_preferred": {
+        "pick": [
+          "grootn1.7"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 19.447886548258293,
+            "ci95": [
+              12.38882004681261,
+              26.86217816329341
+            ],
+            "median": 19.447886548258293,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 19.447886548258293,
+            "ci95": [
+              9.676610275949947,
+              29.710871281314766
+            ],
+            "median": 19.447886548258293,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 19.837532699986234,
+            "ci95": [
+              12.779808619027946,
+              26.89529120198265
+            ],
+            "median": 19.840974803800087,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 19.837532699986234,
+            "ci95": [
+              9.088346002576358,
+              30.588921669792636
+            ],
+            "median": 19.843824906833486,
+            "share_draws_regret_zero": 0.0001
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      },
+      "duration_longer_preferred": {
+        "pick": [
+          "smolvla"
+        ],
+        "strict": {
+          "frozen": {
+            "regret_points": 32.781219881591625,
+            "ci95": [
+              25.733133691312133,
+              39.46578548809032
+            ],
+            "median": 32.781219881591625,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 32.781219881591625,
+            "ci95": [
+              23.025190383259968,
+              42.03410583869267
+            ],
+            "median": 32.781219881591625,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        },
+        "lenient": {
+          "frozen": {
+            "regret_points": 32.43012529257883,
+            "ci95": [
+              25.37381247418422,
+              39.48509569048602
+            ],
+            "median": 32.43012529257883,
+            "share_draws_regret_zero": 0.0
+          },
+          "frozen_inflated": {
+            "regret_points": 32.43012529257883,
+            "ci95": [
+              21.687230802016217,
+              43.177267022763324
+            ],
+            "median": 32.43012529257883,
+            "share_draws_regret_zero": 0.0
+          },
+          "label_v3": "costly pick, cost established"
+        }
+      }
+    },
+    "rollouts_dropped": 629,
+    "picks_changed": {
+      "qwen25vl_7b": [
+        [
+          "smolvla"
+        ],
+        [
+          "diffusion"
+        ]
+      ],
+      "roboreward_4b": [
+        [
+          "pi0"
+        ],
+        [
+          "diffusion"
+        ]
+      ],
+      "internvl3_8b": [
+        [
+          "pi0.5"
+        ],
+        [
+          "pi0"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+ "threshold": "ge300",
+ "min_episodes": 300,
+ "policies": [
+  "pi0_droid",
+  "paligemma_fast_specialist_droid",
+  "paligemma_fast_droid",
+  "paligemma_vq_droid",
+  "paligemma_diffusion_droid",
+  "pi0_fast_droid",
+  "paligemma_binning_droid",
+  "pi05_droid"
+ ],
+ "episodes": {
+  "pi0_droid": 1431,
+  "paligemma_fast_specialist_droid": 1392,
+  "paligemma_fast_droid": 1387,
+  "paligemma_vq_droid": 1198,
+  "paligemma_diffusion_droid": 1171,
+  "pi0_fast_droid": 1168,
+  "paligemma_binning_droid": 1068,
+  "pi05_droid": 564
+ },
+ "n_draws": 10000,
+ "human_full": {
+  "n_sessions": 3087,
+  "top1": "pi05_droid",
+  "p_keeps_top1": 0.8376,
+  "second": "pi0_fast_droid",
+  "theta": {
+   "pi0_droid": 0.025703243274089602,
+   "paligemma_fast_specialist_droid": 0.3311054549176885,
+   "paligemma_fast_droid": 0.30350424431514833,
+   "paligemma_vq_droid": 0.3625182706692016,
+   "paligemma_diffusion_droid": 0.3820087649563335,
+   "pi0_fast_droid": 0.5588954387191278,
+   "paligemma_binning_droid": -2.625024391107506,
+   "pi05_droid": 0.6612889742559169
+  },
+  "n_draws_separated": 0
+ },
+ "arms": {
+  "roboreward_4b/video": {
+   "n_sessions": 3087,
+   "tau": 0.8571428571428571,
+   "tau_ci": [
+    0.2857142857142857,
+    0.8571428571428571
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.444,
+   "p_keep": 0.404,
+   "regret_mean": 0.11265838920255969,
+   "regret_ci": [
+    0.0,
+    0.40623361889973403
+   ],
+   "judge_top1": "pi05_droid",
+   "paired_human_top1": "pi05_droid",
+   "paired_human_p_keep": 0.8376,
+   "judge_max_abs_theta": 1.468933967635567,
+   "judge_draws_separated": 0,
+   "tie_rate": 0.4152899254940071,
+   "sessions_dropped": 0
+  },
+  "roboreward_8b/video": {
+   "n_sessions": 3087,
+   "tau": 0.8571428571428571,
+   "tau_ci": [
+    0.35714285714285715,
+    0.8571428571428571
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.531,
+   "p_keep": 0.5188,
+   "regret_mean": 0.08421478746424013,
+   "regret_ci": [
+    0.0,
+    0.37186087479623625
+   ],
+   "judge_top1": "pi05_droid",
+   "paired_human_top1": "pi05_droid",
+   "paired_human_p_keep": 0.8376,
+   "judge_max_abs_theta": 1.576353560528207,
+   "judge_draws_separated": 0,
+   "tie_rate": 0.4114026563006155,
+   "sessions_dropped": 0
+  },
+  "qwen25vl_7b/video": {
+   "n_sessions": 3087,
+   "tau": 0.7142857142857143,
+   "tau_ci": [
+    0.2857142857142857,
+    0.8571428571428571
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.4129,
+   "p_keep": 0.4759,
+   "regret_mean": 0.13420814753748364,
+   "regret_ci": [
+    0.0,
+    0.41262555374106763
+   ],
+   "judge_top1": "paligemma_diffusion_droid",
+   "paired_human_top1": "pi05_droid",
+   "paired_human_p_keep": 0.8376,
+   "judge_max_abs_theta": 1.6511080707301713,
+   "judge_draws_separated": 0,
+   "tie_rate": 0.369290573372206,
+   "sessions_dropped": 0
+  },
+  "internvl3_8b/video": {
+   "n_sessions": 3087,
+   "tau": 0.7142857142857143,
+   "tau_ci": [
+    0.35714285714285715,
+    0.9285714285714286
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.5794,
+   "p_keep": 0.6202,
+   "regret_mean": 0.07719281546131922,
+   "regret_ci": [
+    0.0,
+    0.38519127339008774
+   ],
+   "judge_top1": "pi05_droid",
+   "paired_human_top1": "pi05_droid",
+   "paired_human_p_keep": 0.8376,
+   "judge_max_abs_theta": 0.7279717591204669,
+   "judge_draws_separated": 0,
+   "tie_rate": 0.5711046323291221,
+   "sessions_dropped": 0
+  },
+  "siglip2_b16/video": {
+   "n_sessions": 3087,
+   "tau": -0.35714285714285715,
+   "tau_ci": [
+    -0.5,
+    0.07142857142857142
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.0004,
+   "p_keep": 0.9995,
+   "regret_mean": 3.3087850225855626,
+   "regret_ci": [
+    2.9802622331978315,
+    3.678489495337613
+   ],
+   "judge_top1": "paligemma_binning_droid",
+   "paired_human_top1": "pi05_droid",
+   "paired_human_p_keep": 0.8376,
+   "judge_max_abs_theta": 0.5057771341621876,
+   "judge_draws_separated": 0,
+   "tie_rate": 0.0,
+   "sessions_dropped": 0
+  },
+  "cosmos_reason2_8b/video": {
+   "n_sessions": 3077,
+   "tau": 0.5,
+   "tau_ci": [
+    0.14285714285714285,
+    0.7857142857142857
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.0975,
+   "p_keep": 0.6581,
+   "regret_mean": 0.22292367508972483,
+   "regret_ci": [
+    0.0,
+    0.4601339879153473
+   ],
+   "judge_top1": "paligemma_diffusion_droid",
+   "paired_human_top1": "pi05_droid",
+   "paired_human_p_keep": 0.8577,
+   "judge_max_abs_theta": 1.1658906652231171,
+   "judge_draws_separated": 0,
+   "tie_rate": 0.4163145921351966,
+   "sessions_dropped": 10
+  }
+ },
+ "score_stats": {
+  "roboreward_4b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  },
+  "roboreward_8b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  },
+  "cosmos_reason2_8b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 8,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 4463,
+    "parse_ok_tag_bare": 635
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 2,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1302,
+    "parse_ok_tag_bare": 158
+   }
+  },
+  "qwen25vl_7b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  },
+  "internvl3_8b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  },
+  "siglip2_b16/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  }
+ },
+ "checks": {},
+ "seconds": 148.83789801597595
+}

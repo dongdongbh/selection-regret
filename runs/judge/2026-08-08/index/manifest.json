@@ -1,0 +1,63 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    }
+  ],
+  "config": {
+    "command": "judge index",
+    "sessions": "<robojudge>/runs/parse/dev/sessions.parquet",
+    "dump": "<data>/roboarena/dump",
+    "view_rule": "exterior_then_wrist_fallback",
+    "view_priority": [
+      "right",
+      "left",
+      "wrist"
+    ],
+    "primary_only": true,
+    "primary_policies": [
+      "pi0_droid",
+      "paligemma_fast_specialist_droid",
+      "paligemma_fast_droid",
+      "paligemma_vq_droid",
+      "paligemma_diffusion_droid",
+      "pi0_fast_droid",
+      "paligemma_binning_droid"
+    ],
+    "shard_size": 64,
+    "roster_sha256": "88c1734add9a83a125af52bceab6a792b7c0be94c4556f23f4d4db26bec6f8ee",
+    "protocol_version": "judges-v1-2026-08-08",
+    "episode_definition": "one policy slot (A or B) of one session; the two rollouts a human compared"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-08-08T23:22:45Z",
+  "row_counts": {
+    "sessions_in_table": 3284,
+    "sessions_kept": 2553,
+    "sessions_dropped_not_primary": 731,
+    "episodes": 5106,
+    "episodes_per_policy": {
+      "pi0_droid": 898,
+      "paligemma_fast_droid": 851,
+      "paligemma_fast_specialist_droid": 847,
+      "paligemma_vq_droid": 660,
+      "paligemma_diffusion_droid": 654,
+      "pi0_fast_droid": 642,
+      "paligemma_binning_droid": 554
+    },
+    "view_chosen": {
+      "left": 645,
+      "right": 4461
+    },
+    "views_available": {
+      "left,right,wrist": 1826,
+      "left,wrist": 645,
+      "right,wrist": 2635
+    },
+    "episodes_without_any_view": 0,
+    "episodes_missing_instruction": 2,
+    "n_shards": 80,
+    "index_digest": "29a7d60600f09d8f0673bc95ab62a74f8a28107409936ef3109c08cb97488dd3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c17/c17.json",
+      "sha256": "1f824a299f266802cafc1b865938f772e31e9213c8fd69c630a9bf24d8815a22"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c17/c17_calibration.json",
+      "sha256": "8207d181811509d608a0ee979e598a2314113d254a74751af9e90698ead8ead3"
+    },
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c17/_parts/0000-0050-o200-i500.pkl",
+      "sha256": "bca7f4ca967ae32e5514671b7c356667a70115a9022e7418a1a7cfcc8a70755f"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c17/_parts/0050-0100-o200-i500.pkl",
+      "sha256": "dfeacf4561d9c005a95497c3882cf3ffc8193d15d141fa0ecefbaedc5459a163"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c17/_parts/0100-0150-o200-i500.pkl",
+      "sha256": "4f9e09832178312e599c554d5dff94bce6df898a2ec9709857a530241535819b"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c17/_parts/0150-0200-o200-i500.pkl",
+      "sha256": "71ef1b0b758c74ac6c42f0fd675371990b8df9a9c725fa74aea4788cf5037fb5"
+    }
+  ],
+  "config": {
+    "analysis": "c17",
+    "seed": 20260802,
+    "gap_index": 2,
+    "n_outer": 200,
+    "n_inner": 500,
+    "n_truth": 20000,
+    "b": {
+      "top RR-8B-like": 0.7,
+      "top LLMv-like": 0.7,
+      "fav2 RR-8B-like": 0.12,
+      "fav2 LLMv-like": 0.28
+    }
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-25T00:52:48Z",
+  "row_counts": {
+    "datasets": 200,
+    "sessions": 2553,
+    "leading_pair_sessions": 109
+  }
+}

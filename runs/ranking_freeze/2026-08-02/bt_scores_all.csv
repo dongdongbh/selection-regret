@@ -1,0 +1,19 @@
+# all policy set; Bradley-Terry, ties = 0.5 wins to each side; mean log-strength = 0.
+# CIs: 95% percentile interval over 10000 session-level bootstrap draws (seed 20260802, ridge 1e-06).
+# ci_estimand: penalized-BT (Gaussian prior, ridge=1e-06) MAP; 343/10000 bootstrap resamples separated (max|theta| > 5), where the penalty sets the magnitude -- NOT an MLE interval
+rank,policy,episodes,n_comparisons,wins,losses,ties,half_wins,bt_log_strength,bt_ci_lo,bt_ci_hi,bootstrap_mean,bootstrap_sd,bt_strength,ci_estimand
+1,dreaming_zebra,58,58.0,38,17,3,39.5,1.005010,0.409959,1.695317,1.024547,0.323957,2.731934,penalized-BT-MAP(ridge=1e-06)
+2,pi05_droid,564,564.0,311,164,89,355.5,0.517316,0.188381,0.851204,0.524856,0.201162,1.677519,penalized-BT-MAP(ridge=1e-06)
+3,pi0_fast_droid,1168,739.0,391,238,110,446.0,0.403961,0.066197,0.725088,0.411365,0.199022,1.497745,penalized-BT-MAP(ridge=1e-06)
+4,floppy_bagel_195k_temp1p0,8,8.0,4,3,1,4.5,0.344269,-1.346117,2.497478,0.524809,1.943860,1.410958,penalized-BT-MAP(ridge=1e-06)
+5,floppy_bagel_525k_temp1p0,33,33.0,14,14,5,16.5,0.241803,-0.508530,0.984962,0.247993,0.374836,1.273544,penalized-BT-MAP(ridge=1e-06)
+6,paligemma_vq_droid,1198,762.0,374,266,122,435.0,0.222910,-0.100508,0.543054,0.228810,0.197639,1.249708,penalized-BT-MAP(ridge=1e-06)
+7,paligemma_diffusion_droid,1171,751.0,343,282,126,406.0,0.205640,-0.116019,0.528119,0.212179,0.198216,1.228310,penalized-BT-MAP(ridge=1e-06)
+8,paligemma_fast_specialist_droid,1392,953.0,441,355,157,519.5,0.156163,-0.154623,0.461204,0.161345,0.194965,1.169016,penalized-BT-MAP(ridge=1e-06)
+9,paligemma_fast_droid,1387,951.0,435,359,157,513.5,0.137008,-0.184030,0.445848,0.143642,0.196403,1.146837,penalized-BT-MAP(ridge=1e-06)
+10,dam,60,60.0,27,27,6,30.0,0.024326,-0.566579,0.613779,0.028191,0.300449,1.024624,penalized-BT-MAP(ridge=1e-06)
+11,floppy_bagel_420k,29,29.0,10,14,5,12.5,-0.050988,-0.834202,0.709483,-0.050882,0.388790,0.950290,penalized-BT-MAP(ridge=1e-06)
+12,pi0_droid,1431,1009.0,392,472,145,464.5,-0.123725,-0.444370,0.191078,-0.118086,0.197244,0.883623,penalized-BT-MAP(ridge=1e-06)
+13,floppy_bagel_285k_temp1p0,12,12.0,3,5,4,5.0,-0.125695,-1.325134,0.914474,-0.179649,0.645966,0.881884,penalized-BT-MAP(ridge=1e-06)
+14,floppy_bagel_90k_temp1p0,10,10.0,4,5,1,4.5,-0.197356,-2.656588,1.297292,-0.386268,1.430645,0.820899,penalized-BT-MAP(ridge=1e-06)
+15,paligemma_binning_droid,1068,629.0,18,584,27,31.5,-2.760641,-3.274063,-2.348495,-2.772851,0.242215,0.063251,penalized-BT-MAP(ridge=1e-06)

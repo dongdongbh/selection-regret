@@ -1,0 +1,339 @@
+{
+ "threshold": "all",
+ "min_episodes": 0,
+ "policies": [
+  "pi0_droid",
+  "paligemma_fast_specialist_droid",
+  "paligemma_fast_droid",
+  "paligemma_vq_droid",
+  "paligemma_diffusion_droid",
+  "pi0_fast_droid",
+  "paligemma_binning_droid",
+  "pi05_droid",
+  "dam",
+  "dreaming_zebra",
+  "floppy_bagel_525k_temp1p0",
+  "floppy_bagel_420k",
+  "floppy_bagel_285k_temp1p0",
+  "floppy_bagel_90k_temp1p0",
+  "floppy_bagel_195k_temp1p0"
+ ],
+ "episodes": {
+  "pi0_droid": 1431,
+  "paligemma_fast_specialist_droid": 1392,
+  "paligemma_fast_droid": 1387,
+  "paligemma_vq_droid": 1198,
+  "paligemma_diffusion_droid": 1171,
+  "pi0_fast_droid": 1168,
+  "paligemma_binning_droid": 1068,
+  "pi05_droid": 564,
+  "dam": 60,
+  "dreaming_zebra": 58,
+  "floppy_bagel_525k_temp1p0": 33,
+  "floppy_bagel_420k": 29,
+  "floppy_bagel_285k_temp1p0": 12,
+  "floppy_bagel_90k_temp1p0": 10,
+  "floppy_bagel_195k_temp1p0": 8
+ },
+ "n_draws": 10000,
+ "human_full": {
+  "n_sessions": 3284,
+  "top1": "dreaming_zebra",
+  "p_keeps_top1": 0.6674,
+  "second": "pi05_droid",
+  "theta": {
+   "pi0_droid": -0.12372496660814448,
+   "paligemma_fast_specialist_droid": 0.15616259509597769,
+   "paligemma_fast_droid": 0.13700790631148355,
+   "paligemma_vq_droid": 0.2229101058299684,
+   "paligemma_diffusion_droid": 0.20563951863086122,
+   "pi0_fast_droid": 0.4039607427419613,
+   "paligemma_binning_droid": -2.7606412187682268,
+   "pi05_droid": 0.517315877900643,
+   "dam": 0.02432582243228921,
+   "dreaming_zebra": 1.005009742686684,
+   "floppy_bagel_525k_temp1p0": 0.24180337732801532,
+   "floppy_bagel_420k": -0.050987945609342014,
+   "floppy_bagel_285k_temp1p0": -0.12569460099350754,
+   "floppy_bagel_90k_temp1p0": -0.19735561576991548,
+   "floppy_bagel_195k_temp1p0": 0.3442686587912525
+  },
+  "n_draws_separated": 343
+ },
+ "arms": {
+  "roboreward_4b/video": {
+   "n_sessions": 3284,
+   "tau": 0.2761904761904762,
+   "tau_ci": [
+    0.12380952380952381,
+    0.7714285714285715
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.4393,
+   "p_keep": 0.4229,
+   "regret_mean": 0.6306457952182424,
+   "regret_ci": [
+    0.0,
+    2.3598712725174704
+   ],
+   "judge_top1": "dreaming_zebra",
+   "paired_human_top1": "dreaming_zebra",
+   "paired_human_p_keep": 0.6674,
+   "judge_max_abs_theta": 1.5932116832046317,
+   "judge_draws_separated": 120,
+   "tie_rate": 0.4165651644336175,
+   "sessions_dropped": 0
+  },
+  "roboreward_8b/video": {
+   "n_sessions": 3284,
+   "tau": 0.5428571428571428,
+   "tau_ci": [
+    0.23809523809523808,
+    0.8095238095238095
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.6862,
+   "p_keep": 0.7604,
+   "regret_mean": 0.24468881425447603,
+   "regret_ci": [
+    0.0,
+    1.496379370688103
+   ],
+   "judge_top1": "dreaming_zebra",
+   "paired_human_top1": "dreaming_zebra",
+   "paired_human_p_keep": 0.6674,
+   "judge_max_abs_theta": 1.6158206495097336,
+   "judge_draws_separated": 51,
+   "tie_rate": 0.4113885505481121,
+   "sessions_dropped": 0
+  },
+  "qwen25vl_7b/video": {
+   "n_sessions": 3284,
+   "tau": 0.7142857142857143,
+   "tau_ci": [
+    0.18095238095238095,
+    0.8095238095238095
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.5483,
+   "p_keep": 0.6394,
+   "regret_mean": 0.4605995206402751,
+   "regret_ci": [
+    0.0,
+    2.1479969666350245
+   ],
+   "judge_top1": "dreaming_zebra",
+   "paired_human_top1": "dreaming_zebra",
+   "paired_human_p_keep": 0.6674,
+   "judge_max_abs_theta": 1.6677096693388598,
+   "judge_draws_separated": 170,
+   "tie_rate": 0.3702801461632156,
+   "sessions_dropped": 0
+  },
+  "internvl3_8b/video": {
+   "n_sessions": 3284,
+   "tau": 0.2571428571428571,
+   "tau_ci": [
+    0.06666666666666667,
+    0.7142857142857143
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.3802,
+   "p_keep": 0.5085,
+   "regret_mean": 0.8081115020630355,
+   "regret_ci": [
+    0.0,
+    3.0033651466720794
+   ],
+   "judge_top1": "floppy_bagel_90k_temp1p0",
+   "paired_human_top1": "dreaming_zebra",
+   "paired_human_p_keep": 0.6674,
+   "judge_max_abs_theta": 0.8641820514370748,
+   "judge_draws_separated": 44,
+   "tie_rate": 0.574299634591961,
+   "sessions_dropped": 0
+  },
+  "siglip2_b16/video": {
+   "n_sessions": 3284,
+   "tau": -0.21904761904761905,
+   "tau_ci": [
+    -0.4857142857142857,
+    0.1433333333333264
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.0536,
+   "p_keep": 0.478,
+   "regret_mean": 2.005162943579621,
+   "regret_ci": [
+    0.0,
+    5.383949838621947
+   ],
+   "judge_top1": "floppy_bagel_90k_temp1p0",
+   "paired_human_top1": "dreaming_zebra",
+   "paired_human_p_keep": 0.6674,
+   "judge_max_abs_theta": 0.9027809109216394,
+   "judge_draws_separated": 1030,
+   "tie_rate": 0.0,
+   "sessions_dropped": 0
+  },
+  "cosmos_reason2_8b/video": {
+   "n_sessions": 3274,
+   "tau": 0.5619047619047619,
+   "tau_ci": [
+    0.14285714285714285,
+    0.7523809523809524
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.5665,
+   "p_keep": 0.7127,
+   "regret_mean": 0.4524122884426617,
+   "regret_ci": [
+    0.0,
+    2.2209832749266094
+   ],
+   "judge_top1": "dreaming_zebra",
+   "paired_human_top1": "dreaming_zebra",
+   "paired_human_p_keep": 0.6761,
+   "judge_max_abs_theta": 1.228419675603732,
+   "judge_draws_separated": 38,
+   "tie_rate": 0.41967012828344535,
+   "sessions_dropped": 10
+  }
+ },
+ "score_stats": {
+  "roboreward_4b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  },
+  "roboreward_8b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  },
+  "cosmos_reason2_8b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 8,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 4463,
+    "parse_ok_tag_bare": 635
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 2,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1302,
+    "parse_ok_tag_bare": 158
+   }
+  },
+  "qwen25vl_7b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  },
+  "internvl3_8b/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  },
+  "siglip2_b16/video": {
+   "campaign": {
+    "shards_found": 80,
+    "shards_complete": 80,
+    "rows": 5106,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 5106,
+    "parse_ok_tag_bare": 0
+   },
+   "thresh": {
+    "shards_found": 23,
+    "shards_complete": 23,
+    "rows": 1462,
+    "parse_failed": 0,
+    "exceptions": 0,
+    "parse_ok_locked_regex": 1462,
+    "parse_ok_tag_bare": 0
+   }
+  }
+ },
+ "checks": {
+  "freeze_reproduced": {
+   "file": "bt_scores_all.csv",
+   "max_abs_point_diff": 4.813691387717256e-07,
+   "max_abs_draw_diff": 0.0
+  }
+ },
+ "seconds": 515.2869026660919
+}

@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/review2-2026-09-07/literature/B1_coefficient_table.csv",
+      "sha256": "81f0675bdd04547f40ea3685f8e46337423ddb8b840672e6bc7e899af55a24f9"
+    },
+    {
+      "path": "<robojudge>/runs/review2-2026-09-07/literature/b1_recompute.json",
+      "sha256": "0ff5c40351210649d46d96ba79aa3662faed052bc3bead8d781bf66103af420e"
+    },
+    {
+      "path": "<robojudge>/runs/review2-2026-09-07/literature/b1_recompute.py",
+      "sha256": "35e20cd88288182be2607c263bbcda1c19daf4b3bd9e2c1f0476f797febbb1fc"
+    }
+  ],
+  "config": {
+    "analysis": "c5_literature",
+    "seed": 20260802,
+    "coverage_reps": 20000,
+    "coverage_n": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "coverage_rho": [
+      0,
+      0.5,
+      0.8,
+      0.9,
+      0.95
+    ]
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-23T01:09:48Z",
+  "row_counts": {
+    "coefficients": 82,
+    "T1 policy-level interval": 36,
+    "T2 sensitivity approximation": 25,
+    "T3 no interval": 21
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "sims": 100,
+ "draws": 2000,
+ "levels": {
+  "null_0.15": 0.15,
+  "null_0.25": 0.25,
+  "target_0.50": 0.5
+ },
+ "cohorts": {
+  "matched": {
+   "n_sessions": 2498,
+   "roboreward_4b/video": {
+    "null_0.15": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.7,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": -0.12000000000000004
+    },
+    "null_0.25": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.62,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": -0.13142857142857145
+    },
+    "target_0.50": {
+     "p_view_changes_tau": 0.01,
+     "p_view_changes_pick": 0.72,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": -0.1980952380952381
+    }
+   }
+  },
+  "both_exteriors": {
+   "n_sessions": 884,
+   "roboreward_4b/video": {
+    "null_0.15": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.25,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": 0.00761904761904764
+    },
+    "null_0.25": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.47,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": 0.02000000000000002
+    },
+    "target_0.50": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.67,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": -0.05904761904761902
+    }
+   }
+  }
+ }
+}

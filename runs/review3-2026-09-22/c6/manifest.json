@@ -1,0 +1,71 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/contamination/clean_episode_ids.txt",
+      "sha256": "d2756466963b53692da27fe351bdd3549dc42812bc86bbadda730305eb9b81d1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/index/episodes.jsonl",
+      "sha256": "085ee96b0bbd6ff62593e9fd9c8920e993dae683d5cd32fe0c1771b1cd515fe0"
+    },
+    {
+      "path": "<robojudge>/runs/review2-2026-09-07/a3/a3.json",
+      "sha256": "0838cd9d01b375455c6d2e1ed7b46858a6f44bc5319a436780bff696e9adf104"
+    }
+  ],
+  "config": {
+    "analysis": "c6",
+    "seed": 20260802,
+    "n_bootstrap": 10000,
+    "ridge": 1e-06,
+    "ci_level": 0.95,
+    "policies": [
+      "pi0_droid",
+      "paligemma_fast_specialist_droid",
+      "paligemma_fast_droid",
+      "paligemma_vq_droid",
+      "paligemma_diffusion_droid",
+      "pi0_fast_droid",
+      "paligemma_binning_droid"
+    ],
+    "schemes": [
+      "session",
+      "rater",
+      "site"
+    ],
+    "aggregations": [
+      "bt",
+      "mean"
+    ],
+    "arms": [
+      "roboreward_4b/video",
+      "roboreward_8b/video",
+      "cosmos_reason2_8b/video",
+      "qwen25vl_7b/video",
+      "internvl3_8b/video",
+      "siglip2_b16/video",
+      "roboreward_4b/video#clean",
+      "roboreward_8b/video#clean",
+      "qwen25vl_72b/video",
+      "llmv_qwen35_9b/video",
+      "HUMAN partial_success"
+    ],
+    "n_draws_used": 10000,
+    "mean_score_sessions": "paired sessions (both sides scored), same set as BT-induced",
+    "bca_z0": "mid-rank",
+    "bca_jackknife": [
+      "session",
+      "rater"
+    ]
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-23T01:32:31Z",
+  "row_counts": {
+    "arms": 11,
+    "schemes": 3
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c14/c14.json",
+      "sha256": "4c5f1c6e9f1e1b5948797ea8e3a792b4c16fd4a349e46786dd63e530b667a9a2"
+    },
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c7/c7_ge600.json",
+      "sha256": "6a5c418616eb8452e65ee6bdbd92ee2856a5cc90b9a783a742e13eff558fdc91"
+    }
+  ],
+  "config": {
+    "analysis": "c14",
+    "seed": 20260802,
+    "ridge": 1e-06,
+    "dropped": "paligemma_binning_droid",
+    "n_draws": 10000
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-24T23:16:55Z",
+  "row_counts": {
+    "roboreward_4b/video": 1999,
+    "roboreward_8b/video": 1999,
+    "qwen25vl_7b/video": 1999,
+    "internvl3_8b/video": 1999,
+    "siglip2_b16/video": 1999,
+    "qwen25vl_72b/video": 1999,
+    "cosmos_reason2_8b/video": 1993,
+    "llmv_qwen35_9b/video": 1960
+  }
+}

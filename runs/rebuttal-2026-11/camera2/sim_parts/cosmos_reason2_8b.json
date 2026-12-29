@@ -1,0 +1,57 @@
+{
+ "sims": 100,
+ "draws": 2000,
+ "levels": {
+  "null_0.15": 0.15,
+  "null_0.25": 0.25,
+  "target_0.50": 0.5
+ },
+ "cohorts": {
+  "matched": {
+   "n_sessions": 2498,
+   "cosmos_reason2_8b/video": {
+    "null_0.15": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.15,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": -8.326672684688674e-18
+    },
+    "null_0.25": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.26,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": -0.05333333333333335
+    },
+    "target_0.50": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.52,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": -0.09333333333333334
+    }
+   }
+  },
+  "both_exteriors": {
+   "n_sessions": 884,
+   "cosmos_reason2_8b/video": {
+    "null_0.15": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.38,
+     "p_view_changes_agreement": 0.62,
+     "mean_point_dtau": 0.049523809523809546
+    },
+    "null_0.25": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.44,
+     "p_view_changes_agreement": 0.87,
+     "mean_point_dtau": -0.010476190476190462
+    },
+    "target_0.50": {
+     "p_view_changes_tau": 0.0,
+     "p_view_changes_pick": 0.54,
+     "p_view_changes_agreement": 1.0,
+     "mean_point_dtau": -0.043809523809523784
+    }
+   }
+  }
+ }
+}

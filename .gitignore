@@ -1,0 +1,40 @@
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+# the dataset roots (download them; see README)
+data/dump
+data/armnetbench
+# unpacked from data/*.tar.xz by scripts/unpack_data.sh
+runs/judge/full-2026-08/
+runs/judge/full-2026-08.MANIFEST.md
+runs/judge/a3-2026-08-09/
+runs/judge/appendix72b-2026-08-15/
+runs/judge/appendix72b-2026-08-15.MANIFEST.md
+runs/judge/llmv-2026-09-04/
+runs/judge/llmv-2026-09-04.MANIFEST.md
+runs/judge/llmv-rep-2026-09-04/
+runs/judge/llmv-eager-2026-09-04/
+runs/judge/llmv-k8-2026-09-18/
+runs/judge/llmv-k8a-2026-09-18/
+runs/judge/llmv-k8b-2026-09-18/
+runs/judge/llmv-k8eager-2026-09-18/
+runs/judge/llmv-rerun1-2026-09-24/
+runs/judge/llmv-rerun2-2026-09-24/
+runs/judge/noisefloor-t211/
+runs/judge/noisefloor-t291/
+runs/judge/ivlcmp64-2026-08-09/
+runs/judge/thresh-2026-09-22/
+runs/judge/thresh72b-2026-09-24/
+runs/judge/llmv-thresh-2026-09-24/
+runs/judge/ev-2026-09-22/
+runs/review/20260901/rerun_cosmos_reason2_8b_torch/
+runs/review/20260901/rerun_internvl3_8b_attention/
+runs/apijudge-2026-11/full/
+runs/apijudge-2026-11/repeat/
+runs/armnet-2026-11/judge/
+runs/camera2-2026-11/judge/
+# third-party inputs fetched by scripts/rebuttal/fetch_inputs.sh
+runs/rebuttal-2026-11/simpler/in/
+runs/rebuttal-2026-11/robolab_polaris/in/

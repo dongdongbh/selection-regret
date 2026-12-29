@@ -1,0 +1,58 @@
+{
+  "inputs": [
+    {
+      "path": "runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "runs/review3-2026-09-22/c1/c1.json",
+      "sha256": "a75ad92cbe850bdf17210bb4360cce1194a30bc77cb6211ff463ac5bbbf1ab44"
+    },
+    {
+      "path": "runs/review4-2026-09-24/c9/c9.json",
+      "sha256": "e136261c2ce457bbb037dcbf5217639113cb54525af803e3e84d68390c99c5e9"
+    },
+    {
+      "path": "runs/review5-2026-09-24/c11/_parts/double/matched-o400-i1000.pkl",
+      "sha256": "46a1c050d6556d29860de6cb876b67938477f928be1fc7d2109709496f24d877"
+    },
+    {
+      "path": "runs/review5-2026-09-24/c18/c18_parts.pkl",
+      "sha256": "8b6433bc77f988f3af7fc20b527368a130107d7889124908a9341c80339873d5"
+    }
+  ],
+  "config": {
+    "analysis": "c18",
+    "seed": 20260802,
+    "n_outer": 400,
+    "n_inner": 1000,
+    "n_single_draws": 10000,
+    "ridge": 1e-06,
+    "arms": [
+      "roboreward_4b/video",
+      "roboreward_8b/video",
+      "cosmos_reason2_8b/video",
+      "qwen25vl_7b/video",
+      "internvl3_8b/video",
+      "siglip2_b16/video",
+      "qwen25vl_72b/video",
+      "llmv_qwen35_9b/video",
+      "HUMAN partial_success"
+    ],
+    "schemes": [
+      "session",
+      "rater",
+      "site",
+      "site-equal",
+      "rater-equal",
+      "drop-dominant"
+    ],
+    "script": "scripts/review5/c18_matched.py"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-25T00:02:12Z",
+  "row_counts": {
+    "arms": 9,
+    "matched_sessions": 2498
+  }
+}

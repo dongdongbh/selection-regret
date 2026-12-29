@@ -1,0 +1,72 @@
+{
+  "roboreward_4b/video": {
+    "p_top1_agree": 0.3983,
+    "p_top1_differs": 0.6017,
+    "p_human_pi0_fast_above_pick": NaN,
+    "p_judge_keeps_its_own_top1": 0.3854,
+    "p_human_keeps_its_own_top1": 0.9402,
+    "point_pick": "pi0_fast_droid",
+    "n_draws": 10000,
+    "wrong_best_policy_wording_allowed": true
+  },
+  "roboreward_8b/video": {
+    "p_top1_agree": 0.4217,
+    "p_top1_differs": 0.5783,
+    "p_human_pi0_fast_above_pick": NaN,
+    "p_judge_keeps_its_own_top1": 0.3986,
+    "p_human_keeps_its_own_top1": 0.9402,
+    "point_pick": "pi0_fast_droid",
+    "n_draws": 10000,
+    "wrong_best_policy_wording_allowed": true
+  },
+  "cosmos_reason2_8b/video": {
+    "p_top1_agree": 0.2325,
+    "p_top1_differs": 0.7675,
+    "p_human_pi0_fast_above_pick": 0.9503,
+    "p_judge_keeps_its_own_top1": 0.6929,
+    "p_human_keeps_its_own_top1": 0.926,
+    "point_pick": "paligemma_diffusion_droid",
+    "n_draws": 10000,
+    "wrong_best_policy_wording_allowed": true
+  },
+  "qwen25vl_7b/video": {
+    "p_top1_agree": 0.3919,
+    "p_top1_differs": 0.6081,
+    "p_human_pi0_fast_above_pick": 0.9603,
+    "p_judge_keeps_its_own_top1": 0.6109,
+    "p_human_keeps_its_own_top1": 0.9402,
+    "point_pick": "paligemma_diffusion_droid",
+    "n_draws": 10000,
+    "wrong_best_policy_wording_allowed": true
+  },
+  "internvl3_8b/video": {
+    "p_top1_agree": 0.205,
+    "p_top1_differs": 0.795,
+    "p_human_pi0_fast_above_pick": 0.9603,
+    "p_judge_keeps_its_own_top1": 0.6246,
+    "p_human_keeps_its_own_top1": 0.9402,
+    "point_pick": "paligemma_diffusion_droid",
+    "n_draws": 10000,
+    "wrong_best_policy_wording_allowed": true
+  },
+  "siglip2_b16/video": {
+    "p_top1_agree": 0.0,
+    "p_top1_differs": 1.0,
+    "p_human_pi0_fast_above_pick": 1.0,
+    "p_judge_keeps_its_own_top1": 1.0,
+    "p_human_keeps_its_own_top1": 0.9402,
+    "point_pick": "paligemma_binning_droid",
+    "n_draws": 10000,
+    "wrong_best_policy_wording_allowed": true
+  },
+  "qwen25vl_72b/video": {
+    "p_top1_agree": 0.5907,
+    "p_top1_differs": 0.4093,
+    "p_human_pi0_fast_above_pick": NaN,
+    "p_judge_keeps_its_own_top1": 0.5837,
+    "p_human_keeps_its_own_top1": 0.9402,
+    "point_pick": "pi0_fast_droid",
+    "n_draws": 10000,
+    "wrong_best_policy_wording_allowed": false
+  }
+}

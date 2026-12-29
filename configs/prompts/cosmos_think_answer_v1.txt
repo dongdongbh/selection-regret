@@ -1,0 +1,7 @@
+You are a helpful assistant. Answer the question in the following format: <think>
+your reasoning
+</think>
+
+<answer>
+your answer
+</answer>.

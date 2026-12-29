@@ -1,0 +1,99 @@
+cohort,first,minus,m,point,lo,hi
+seven,roboreward_4b/video,uniform random (expected),200,-0.470983,-0.572315,-0.403931
+seven,roboreward_8b/video,uniform random (expected),200,-0.483803,-0.588192,-0.408567
+seven,cosmos_reason2_8b/video,uniform random (expected),200,-0.464880,-0.548791,-0.390613
+seven,qwen25vl_7b/video,uniform random (expected),200,-0.488509,-0.590479,-0.408451
+seven,internvl3_8b/video,uniform random (expected),200,-0.467884,-0.553392,-0.400681
+seven,siglip2_b16/video,uniform random (expected),200,1.993158,1.387158,2.406188
+seven,qwen25vl_72b/video,uniform random (expected),200,-0.502786,-0.613260,-0.432834
+seven,llmv_qwen35_9b/video,uniform random (expected),200,-0.520114,-0.637895,-0.441807
+seven,human preferences (same budget),uniform random (expected),200,-0.527471,-0.672481,-0.451033
+seven,HUMAN partial_success,uniform random (expected),200,-0.533960,-0.686039,-0.450524
+seven,"pi0_droid (fixed baseline choice, not a predeclared incumbent)",uniform random (expected),200,-0.101530,-0.218098,0.003654
+seven,roboreward_4b/video,human preferences (same budget),200,0.056488,-0.007038,0.173750
+seven,roboreward_8b/video,human preferences (same budget),200,0.043667,-0.008913,0.147753
+seven,cosmos_reason2_8b/video,human preferences (same budget),200,0.062591,0.000762,0.196957
+seven,qwen25vl_7b/video,human preferences (same budget),200,0.038962,-0.019143,0.159770
+seven,internvl3_8b/video,human preferences (same budget),200,0.059587,-0.005584,0.185526
+seven,siglip2_b16/video,human preferences (same budget),200,2.520629,1.921044,2.985335
+seven,qwen25vl_72b/video,human preferences (same budget),200,0.024684,-0.029063,0.123367
+seven,llmv_qwen35_9b/video,human preferences (same budget),200,0.007357,-0.046868,0.107219
+seven,HUMAN partial_success,human preferences (same budget),200,-0.006489,-0.033713,0.019099
+seven,"pi0_droid (fixed baseline choice, not a predeclared incumbent)",human preferences (same budget),200,0.425941,0.288873,0.610806
+seven,roboreward_4b/video,uniform random (expected),1249,-0.472848,-0.676966,-0.372766
+seven,roboreward_8b/video,uniform random (expected),1249,-0.503364,-0.712088,-0.398882
+seven,cosmos_reason2_8b/video,uniform random (expected),1249,-0.475689,-0.636499,-0.363800
+seven,qwen25vl_7b/video,uniform random (expected),1249,-0.514036,-0.690267,-0.394472
+seven,internvl3_8b/video,uniform random (expected),1249,-0.479151,-0.633800,-0.381952
+seven,siglip2_b16/video,uniform random (expected),1249,2.464537,2.207030,2.752646
+seven,qwen25vl_72b/video,uniform random (expected),1249,-0.554789,-0.739208,-0.416205
+seven,llmv_qwen35_9b/video,uniform random (expected),1249,-0.608079,-0.756425,-0.462225
+seven,human preferences (same budget),uniform random (expected),1249,-0.629270,-0.798759,-0.460997
+seven,HUMAN partial_success,uniform random (expected),1249,-0.644112,-0.798759,-0.467331
+seven,"pi0_droid (fixed baseline choice, not a predeclared incumbent)",uniform random (expected),1249,-0.101530,-0.218098,0.003654
+seven,roboreward_4b/video,human preferences (same budget),1249,0.156422,-0.016832,0.312537
+seven,roboreward_8b/video,human preferences (same budget),1249,0.125906,-0.030139,0.269371
+seven,cosmos_reason2_8b/video,human preferences (same budget),1249,0.153581,-0.032567,0.326901
+seven,qwen25vl_7b/video,human preferences (same budget),1249,0.115234,-0.047332,0.285752
+seven,internvl3_8b/video,human preferences (same budget),1249,0.150119,-0.034957,0.333234
+seven,siglip2_b16/video,human preferences (same budget),1249,3.093807,2.738495,3.481257
+seven,qwen25vl_72b/video,human preferences (same budget),1249,0.074481,-0.047079,0.219333
+seven,llmv_qwen35_9b/video,human preferences (same budget),1249,0.021191,-0.059362,0.174437
+seven,HUMAN partial_success,human preferences (same budget),1249,-0.014842,-0.046641,0.014688
+seven,"pi0_droid (fixed baseline choice, not a predeclared incumbent)",human preferences (same budget),1249,0.527740,0.324699,0.734664
+seven,llmv_qwen35_9b/video,roboreward_4b/video,1249,-0.135231,-0.275821,0.044945
+seven,llmv_qwen35_9b/video,roboreward_8b/video,1249,-0.104715,-0.240227,0.057825
+seven,llmv_qwen35_9b/video,cosmos_reason2_8b/video,1249,-0.132390,-0.294006,0.034348
+seven,llmv_qwen35_9b/video,qwen25vl_7b/video,1249,-0.094043,-0.252812,0.052127
+seven,llmv_qwen35_9b/video,internvl3_8b/video,1249,-0.128928,-0.288304,0.019876
+seven,llmv_qwen35_9b/video,siglip2_b16/video,1249,-3.072616,-3.445449,-2.739549
+seven,llmv_qwen35_9b/video,qwen25vl_72b/video,1249,-0.053290,-0.193524,0.102129
+six,roboreward_4b/video,uniform random (expected),200,-0.067014,-0.168898,-0.009200
+six,roboreward_8b/video,uniform random (expected),200,-0.076013,-0.189014,-0.012022
+six,cosmos_reason2_8b/video,uniform random (expected),200,-0.055485,-0.140738,-0.001222
+six,qwen25vl_7b/video,uniform random (expected),200,-0.079650,-0.165266,-0.014348
+six,internvl3_8b/video,uniform random (expected),200,-0.067420,-0.151965,-0.009592
+six,siglip2_b16/video,uniform random (expected),200,0.069742,-0.026223,0.171714
+six,qwen25vl_72b/video,uniform random (expected),200,-0.105625,-0.204802,-0.036503
+six,llmv_qwen35_9b/video,uniform random (expected),200,-0.113946,-0.222208,-0.040569
+six,human preferences (same budget),uniform random (expected),200,-0.128358,-0.284485,-0.052708
+six,HUMAN partial_success,uniform random (expected),200,-0.139717,-0.292161,-0.056086
+six,"pi0_droid (fixed baseline choice, not a predeclared incumbent)",uniform random (expected),200,0.315475,0.208857,0.423249
+six,roboreward_4b/video,human preferences (same budget),200,0.061344,-0.006760,0.179883
+six,roboreward_8b/video,human preferences (same budget),200,0.052345,-0.012724,0.176776
+six,cosmos_reason2_8b/video,human preferences (same budget),200,0.072873,-0.011325,0.222966
+six,qwen25vl_7b/video,human preferences (same budget),200,0.048709,-0.018112,0.191877
+six,internvl3_8b/video,human preferences (same budget),200,0.060938,-0.008171,0.209412
+six,siglip2_b16/video,human preferences (same budget),200,0.198100,0.073166,0.387717
+six,qwen25vl_72b/video,human preferences (same budget),200,0.022733,-0.030767,0.143291
+six,llmv_qwen35_9b/video,human preferences (same budget),200,0.014412,-0.043437,0.142467
+six,HUMAN partial_success,human preferences (same budget),200,-0.011359,-0.036949,0.014650
+six,"pi0_droid (fixed baseline choice, not a predeclared incumbent)",human preferences (same budget),200,0.443833,0.292489,0.659795
+six,roboreward_4b/video,uniform random (expected),977,-0.080318,-0.305364,0.032477
+six,roboreward_8b/video,uniform random (expected),977,-0.116450,-0.323782,0.003461
+six,cosmos_reason2_8b/video,uniform random (expected),977,-0.068188,-0.212117,0.022573
+six,qwen25vl_7b/video,uniform random (expected),977,-0.107725,-0.276210,0.003327
+six,internvl3_8b/video,uniform random (expected),977,-0.078614,-0.241220,0.017563
+six,siglip2_b16/video,uniform random (expected),977,0.192234,-0.042188,0.337695
+six,qwen25vl_72b/video,uniform random (expected),977,-0.159701,-0.335540,-0.012334
+six,llmv_qwen35_9b/video,uniform random (expected),977,-0.179087,-0.340265,-0.039772
+six,human preferences (same budget),uniform random (expected),977,-0.225811,-0.384572,-0.051347
+six,HUMAN partial_success,uniform random (expected),977,-0.240238,-0.384572,-0.060731
+six,"pi0_droid (fixed baseline choice, not a predeclared incumbent)",uniform random (expected),977,0.315475,0.208857,0.423249
+six,roboreward_4b/video,human preferences (same budget),977,0.145493,-0.030089,0.313218
+six,roboreward_8b/video,human preferences (same budget),977,0.109361,-0.038655,0.285873
+six,cosmos_reason2_8b/video,human preferences (same budget),977,0.157623,-0.044220,0.339710
+six,qwen25vl_7b/video,human preferences (same budget),977,0.118086,-0.048953,0.294851
+six,internvl3_8b/video,human preferences (same budget),977,0.147197,-0.044529,0.333466
+six,siglip2_b16/video,human preferences (same budget),977,0.418045,0.096941,0.642784
+six,qwen25vl_72b/video,human preferences (same budget),977,0.066110,-0.050979,0.247279
+six,llmv_qwen35_9b/video,human preferences (same budget),977,0.046724,-0.060309,0.222591
+six,HUMAN partial_success,human preferences (same budget),977,-0.014427,-0.044636,0.009391
+six,"pi0_droid (fixed baseline choice, not a predeclared incumbent)",human preferences (same budget),977,0.541286,0.311470,0.747760
+six,llmv_qwen35_9b/video,roboreward_4b/video,977,-0.098768,-0.255151,0.112679
+six,llmv_qwen35_9b/video,roboreward_8b/video,977,-0.062637,-0.202048,0.129841
+six,llmv_qwen35_9b/video,cosmos_reason2_8b/video,977,-0.110899,-0.274833,0.057066
+six,llmv_qwen35_9b/video,qwen25vl_7b/video,977,-0.071361,-0.226457,0.074699
+six,llmv_qwen35_9b/video,internvl3_8b/video,977,-0.100472,-0.275465,0.043713
+six,llmv_qwen35_9b/video,siglip2_b16/video,977,-0.371320,-0.577085,-0.054020
+six,llmv_qwen35_9b/video,qwen25vl_72b/video,977,-0.019385,-0.168956,0.139397

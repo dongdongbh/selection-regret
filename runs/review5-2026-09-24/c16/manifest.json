@@ -1,0 +1,62 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c16/c16.json",
+      "sha256": "a688d24ed5d7dc65fb64c66bc823c26f921f0643f9dc586f68c6ecd40e1ca58a"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c16/c16_regret.csv",
+      "sha256": "6ff75fca969e4544f48f0cc66d38fbb2541e07100f5c12c59c3ed3a9d45765fc"
+    },
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/index/episodes.jsonl",
+      "sha256": "085ee96b0bbd6ff62593e9fd9c8920e993dae683d5cd32fe0c1771b1cd515fe0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/contamination/clean_episode_ids.txt",
+      "sha256": "d2756466963b53692da27fe351bdd3549dc42812bc86bbadda730305eb9b81d1"
+    }
+  ],
+  "config": {
+    "analysis": "c16",
+    "seed": 20260802,
+    "ridge": 1e-06,
+    "n_splits": 2000,
+    "m_sizes": [
+      50,
+      100,
+      200,
+      400,
+      800,
+      1249
+    ],
+    "selectors": [
+      "roboreward_4b/video",
+      "roboreward_8b/video",
+      "cosmos_reason2_8b/video",
+      "qwen25vl_7b/video",
+      "internvl3_8b/video",
+      "siglip2_b16/video",
+      "qwen25vl_72b/video",
+      "llmv_qwen35_9b/video",
+      "human preferences (same budget)",
+      "HUMAN partial_success",
+      "uniform random",
+      "pi0_droid (fixed baseline choice, not a predeclared incumbent)"
+    ],
+    "tie_eps": 1e-09,
+    "split": "stratified by unordered policy pair; odd leftovers split evenly at random",
+    "selection_subset": "nested simple random subsets of the selection half"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-25T00:03:40Z",
+  "row_counts": {
+    "sessions": 2498,
+    "eval": 1249,
+    "pool": 1249
+  }
+}

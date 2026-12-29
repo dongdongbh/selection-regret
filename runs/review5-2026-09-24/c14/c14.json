@@ -1,0 +1,200 @@
+{
+ "policies": [
+  "pi0_droid",
+  "paligemma_fast_specialist_droid",
+  "paligemma_fast_droid",
+  "paligemma_vq_droid",
+  "paligemma_diffusion_droid",
+  "pi0_fast_droid"
+ ],
+ "dropped": "paligemma_binning_droid",
+ "n_sessions": 1999,
+ "n_draws": 10000,
+ "arms": {
+  "roboreward_4b/video": {
+   "n_sessions": 1999,
+   "tau": 0.6,
+   "tau_ci": [
+    -0.06666666666666667,
+    0.8666666666666667
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.4949,
+   "p_keep": 0.4906,
+   "regret_mean": 0.09508598404751233,
+   "regret_ci": [
+    0.0,
+    0.3509648051051511
+   ],
+   "judge_top1": "pi0_fast_droid",
+   "paired_human_top1": "pi0_fast_droid",
+   "paired_human_p_keep": 0.9433,
+   "judge_max_abs_theta": 0.1268028429849556,
+   "judge_draws_separated": 0
+  },
+  "roboreward_8b/video": {
+   "n_sessions": 1999,
+   "tau": 0.7333333333333333,
+   "tau_ci": [
+    0.06666666666666667,
+    0.8666666666666667
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.4963,
+   "p_keep": 0.4834,
+   "regret_mean": 0.0831569285289195,
+   "regret_ci": [
+    0.0,
+    0.31910603309809055
+   ],
+   "judge_top1": "pi0_fast_droid",
+   "paired_human_top1": "pi0_fast_droid",
+   "paired_human_p_keep": 0.9433,
+   "judge_max_abs_theta": 0.10767025020164857,
+   "judge_draws_separated": 0
+  },
+  "qwen25vl_7b/video": {
+   "n_sessions": 1999,
+   "tau": 0.7333333333333333,
+   "tau_ci": [
+    0.06666666666666667,
+    0.8666666666666667
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.4083,
+   "p_keep": 0.5344,
+   "regret_mean": 0.10080349289071351,
+   "regret_ci": [
+    0.0,
+    0.3348158998863412
+   ],
+   "judge_top1": "paligemma_diffusion_droid",
+   "paired_human_top1": "pi0_fast_droid",
+   "paired_human_p_keep": 0.9433,
+   "judge_max_abs_theta": 0.09822480618488467,
+   "judge_draws_separated": 0
+  },
+  "internvl3_8b/video": {
+   "n_sessions": 1999,
+   "tau": 0.7333333333333333,
+   "tau_ci": [
+    -0.06666666666666667,
+    0.8666666666666667
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.2508,
+   "p_keep": 0.5955,
+   "regret_mean": 0.1390985912084789,
+   "regret_ci": [
+    0.0,
+    0.36952256627099245
+   ],
+   "judge_top1": "paligemma_diffusion_droid",
+   "paired_human_top1": "pi0_fast_droid",
+   "paired_human_p_keep": 0.9433,
+   "judge_max_abs_theta": 0.11962314023835362,
+   "judge_draws_separated": 0
+  },
+  "siglip2_b16/video": {
+   "n_sessions": 1999,
+   "tau": -0.7333333333333333,
+   "tau_ci": [
+    -0.8666666666666667,
+    0.06666666666666667
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.0137,
+   "p_keep": 0.6985,
+   "regret_mean": 0.4686007523700111,
+   "regret_ci": [
+    0.09063021075748252,
+    0.727068701166911
+   ],
+   "judge_top1": "pi0_droid",
+   "paired_human_top1": "pi0_fast_droid",
+   "paired_human_p_keep": 0.9433,
+   "judge_max_abs_theta": 0.24760647823949858,
+   "judge_draws_separated": 0
+  },
+  "qwen25vl_72b/video": {
+   "n_sessions": 1999,
+   "tau": 0.6,
+   "tau_ci": [
+    0.2,
+    1.0
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.6428,
+   "p_keep": 0.6425,
+   "regret_mean": 0.05437229556336582,
+   "regret_ci": [
+    0.0,
+    0.2877376080778545
+   ],
+   "judge_top1": "pi0_fast_droid",
+   "paired_human_top1": "pi0_fast_droid",
+   "paired_human_p_keep": 0.9433,
+   "judge_max_abs_theta": 0.19089949451506036,
+   "judge_draws_separated": 0
+  },
+  "cosmos_reason2_8b/video": {
+   "n_sessions": 1993,
+   "tau": 0.6,
+   "tau_ci": [
+    -0.06666666666666667,
+    0.8666666666666667
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": false,
+   "p_agree": 0.2312,
+   "p_keep": 0.6808,
+   "regret_mean": 0.13516604077221744,
+   "regret_ci": [
+    0.0,
+    0.35352856546981387
+   ],
+   "judge_top1": "paligemma_diffusion_droid",
+   "paired_human_top1": "pi0_fast_droid",
+   "paired_human_p_keep": 0.9258,
+   "judge_max_abs_theta": 0.12042143902041184,
+   "judge_draws_separated": 0
+  },
+  "llmv_qwen35_9b/video": {
+   "n_sessions": 1960,
+   "tau": 0.7333333333333333,
+   "tau_ci": [
+    0.2,
+    1.0
+   ],
+   "n_undefined_tau_draws": 0,
+   "winner_agrees_point": true,
+   "p_agree": 0.721,
+   "p_keep": 0.728,
+   "regret_mean": 0.041764676145504054,
+   "regret_ci": [
+    0.0,
+    0.270517518025375
+   ],
+   "judge_top1": "pi0_fast_droid",
+   "paired_human_top1": "pi0_fast_droid",
+   "paired_human_p_keep": 0.9542,
+   "judge_max_abs_theta": 0.2090123426601195,
+   "judge_draws_separated": 0
+  }
+ },
+ "seven_policy_tau": {
+  "roboreward_4b/video": 0.8095238095238095,
+  "roboreward_8b/video": 0.7142857142857143,
+  "qwen25vl_7b/video": 0.7142857142857143,
+  "internvl3_8b/video": 0.7142857142857143,
+  "siglip2_b16/video": -0.7142857142857143,
+  "cosmos_reason2_8b/video": 0.6190476190476191
+ },
+ "seconds": 150.05568432807922
+}

@@ -1,0 +1,102 @@
+{
+ "threshold": "ge600",
+ "min_episodes": 600,
+ "policies": [
+  "pi0_droid",
+  "paligemma_fast_specialist_droid",
+  "paligemma_fast_droid",
+  "paligemma_vq_droid",
+  "paligemma_diffusion_droid",
+  "pi0_fast_droid",
+  "paligemma_binning_droid"
+ ],
+ "n_sessions_threshold": 2553,
+ "n_draws": 10000,
+ "arm": {
+  "n_sessions": 2506,
+  "tau": 0.8095238095238095,
+  "tau_ci": [
+   0.42857142857142855,
+   1.0
+  ],
+  "n_undefined_tau_draws": 0,
+  "winner_agrees_point": true,
+  "p_agree": 0.8265,
+  "p_keep": 0.8408,
+  "regret_mean": 0.023013671957620004,
+  "regret_ci": [
+   0.0,
+   0.2287005768830762
+  ],
+  "judge_top1": "pi0_fast_droid",
+  "paired_human_top1": "pi0_fast_droid",
+  "paired_human_p_keep": 0.9616,
+  "judge_max_abs_theta": 1.8765057518593058,
+  "judge_draws_separated": 0,
+  "tie_rate": 0.0,
+  "sessions_dropped": 47,
+  "frozen": {
+   "pick": "pi0_fast_droid",
+   "p_ref_winner_is_pick": 0.9616,
+   "regret_mean": 0.0013463368631952595,
+   "regret_ci": [
+    0.0,
+    0.016265671796126153
+   ]
+  },
+  "frozen_ge600_pick": {
+   "pick": "pi0_fast_droid",
+   "p_ref_winner_is_pick": 0.9616,
+   "regret_mean": 0.0013463368631952595,
+   "regret_ci": [
+    0.0,
+    0.016265671796126153
+   ]
+  },
+  "judge_theta": {
+   "pi0_droid": 0.1656719692133475,
+   "paligemma_fast_specialist_droid": 0.3225499396867445,
+   "paligemma_fast_droid": 0.14108337672614668,
+   "paligemma_vq_droid": 0.28463123987114414,
+   "paligemma_diffusion_droid": 0.42525210011611,
+   "pi0_fast_droid": 0.5373171262458128,
+   "paligemma_binning_droid": -1.8765057518593058
+  }
+ },
+ "score_stats": {
+  "campaign": {
+   "shards_found": 80,
+   "shards_complete": 80,
+   "rows": 5106,
+   "parse_failed": 47,
+   "exceptions": 0,
+   "parse_ok_locked_regex": 5059,
+   "parse_ok_tag_bare": 0
+  },
+  "thresh": {
+   "shards_found": 0,
+   "shards_complete": 0,
+   "rows": 0,
+   "parse_failed": 0,
+   "exceptions": 0,
+   "parse_ok_locked_regex": 0,
+   "parse_ok_tag_bare": 0
+  }
+ },
+ "checks": {
+  "c10_original_reproduced": {
+   "keys": [
+    "tau",
+    "tau_ci",
+    "p_agree",
+    "p_keep",
+    "regret_mean",
+    "regret_ci"
+   ],
+   "n_draws": 10000,
+   "tau": 0.8095238095238095,
+   "p_agree": 0.8265
+  }
+ },
+ "seconds": 25.421608448028564
+}

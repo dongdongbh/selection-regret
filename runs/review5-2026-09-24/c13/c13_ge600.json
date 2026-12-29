@@ -1,0 +1,94 @@
+{
+ "threshold": "ge600",
+ "min_episodes": 600,
+ "policies": [
+  "pi0_droid",
+  "paligemma_fast_specialist_droid",
+  "paligemma_fast_droid",
+  "paligemma_vq_droid",
+  "paligemma_diffusion_droid",
+  "pi0_fast_droid",
+  "paligemma_binning_droid"
+ ],
+ "n_sessions_threshold": 2553,
+ "n_draws": 10000,
+ "arm": {
+  "n_sessions": 2553,
+  "tau": 0.7142857142857143,
+  "tau_ci": [
+   0.42857142857142855,
+   0.9047619047619048
+  ],
+  "n_undefined_tau_draws": 0,
+  "winner_agrees_point": true,
+  "p_agree": 0.5907,
+  "p_keep": 0.5837,
+  "regret_mean": 0.06300978261770504,
+  "regret_ci": [
+   0.0,
+   0.3018655440483902
+  ],
+  "judge_top1": "pi0_fast_droid",
+  "paired_human_top1": "pi0_fast_droid",
+  "paired_human_p_keep": 0.9402,
+  "judge_max_abs_theta": 1.0764966402105618,
+  "judge_draws_separated": 0,
+  "tie_rate": 0.4806110458284371,
+  "sessions_dropped": 0,
+  "frozen": {
+   "pick": "pi0_fast_droid",
+   "p_ref_winner_is_pick": 0.9402,
+   "regret_mean": 0.0023768955492470246,
+   "regret_ci": [
+    0.0,
+    0.03538245479217211
+   ]
+  },
+  "frozen_ge600_pick": {
+   "pick": "pi0_fast_droid",
+   "p_ref_winner_is_pick": 0.9402,
+   "regret_mean": 0.0023768955492470246,
+   "regret_ci": [
+    0.0,
+    0.03538245479217211
+   ]
+  },
+  "judge_theta": {
+   "pi0_droid": 0.011288265074003987,
+   "paligemma_fast_specialist_droid": 0.17209233144423805,
+   "paligemma_fast_droid": 0.21091089150316142,
+   "paligemma_vq_droid": 0.11767480811121671,
+   "paligemma_diffusion_droid": 0.2700976919522168,
+   "pi0_fast_droid": 0.29443265212572484,
+   "paligemma_binning_droid": -1.0764966402105618
+  }
+ },
+ "score_stats": {
+  "campaign": {
+   "shards_found": 80,
+   "shards_complete": 80,
+   "rows": 5106,
+   "parse_failed": 0,
+   "exceptions": 0,
+   "parse_ok_locked_regex": 5106,
+   "parse_ok_tag_bare": 0
+  },
+  "thresh": {}
+ },
+ "checks": {
+  "c1_72b_reproduced": {
+   "keys": [
+    "tau",
+    "tau_ci",
+    "p_agree",
+    "p_keep",
+    "regret_mean",
+    "regret_ci"
+   ],
+   "n_draws": 10000,
+   "tau": 0.7142857142857143,
+   "p_agree": 0.5907
+  }
+ },
+ "seconds": 100.38134479522705
+}

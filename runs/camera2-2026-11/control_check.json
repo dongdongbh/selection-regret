@@ -1,0 +1,108 @@
+{
+ "qwen25vl_7b": {
+  "n": 64,
+  "scores_identical": 61,
+  "session_verdicts_changed": 3,
+  "n_sessions": 32,
+  "raw_output_identical": 61,
+  "parse_rate_new": 1.0,
+  "pipeline_stop": false,
+  "all_64_identical": false,
+  "new_host": "<host>",
+  "new_gpus": [
+   "NVIDIA A100 80GB PCIe"
+  ],
+  "new_torch": "2.11.0+cu128"
+ },
+ "siglip2_b16": {
+  "n": 64,
+  "scores_identical": 2,
+  "session_verdicts_changed": 0,
+  "n_sessions": 32,
+  "raw_output_identical": 64,
+  "parse_rate_new": 1.0,
+  "pipeline_stop": false,
+  "all_64_identical": false,
+  "new_host": "<host>",
+  "new_gpus": [
+   "NVIDIA A100 80GB PCIe"
+  ],
+  "new_torch": "2.11.0+cu128"
+ },
+ "internvl3_8b": {
+  "n": 64,
+  "scores_identical": 62,
+  "session_verdicts_changed": 1,
+  "n_sessions": 32,
+  "raw_output_identical": 62,
+  "parse_rate_new": 1.0,
+  "pipeline_stop": false,
+  "all_64_identical": false,
+  "new_host": "<host>",
+  "new_gpus": [
+   "NVIDIA A100 80GB PCIe"
+  ],
+  "new_torch": "2.11.0+cu128"
+ },
+ "roboreward_8b": {
+  "n": 64,
+  "scores_identical": 63,
+  "session_verdicts_changed": 1,
+  "n_sessions": 32,
+  "raw_output_identical": 63,
+  "parse_rate_new": 1.0,
+  "pipeline_stop": false,
+  "all_64_identical": false,
+  "new_host": "<host>",
+  "new_gpus": [
+   "NVIDIA A100 80GB PCIe"
+  ],
+  "new_torch": "2.11.0+cu128"
+ },
+ "roboreward_4b": {
+  "n": 64,
+  "scores_identical": 63,
+  "session_verdicts_changed": 0,
+  "n_sessions": 32,
+  "raw_output_identical": 63,
+  "parse_rate_new": 1.0,
+  "pipeline_stop": false,
+  "all_64_identical": false,
+  "new_host": "<host>",
+  "new_gpus": [
+   "NVIDIA A100 80GB PCIe"
+  ],
+  "new_torch": "2.11.0+cu128"
+ },
+ "cosmos_reason2_8b": {
+  "n": 64,
+  "scores_identical": 57,
+  "session_verdicts_changed": 6,
+  "n_sessions": 32,
+  "raw_output_identical": 14,
+  "parse_rate_new": 1.0,
+  "pipeline_stop": false,
+  "all_64_identical": false,
+  "new_host": "<host>",
+  "new_gpus": [
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "new_torch": "2.11.0+cu128"
+ },
+ "qwen25vl_72b": {
+  "n": 64,
+  "scores_identical": 63,
+  "session_verdicts_changed": 1,
+  "n_sessions": 32,
+  "raw_output_identical": 63,
+  "parse_rate_new": 1.0,
+  "pipeline_stop": false,
+  "all_64_identical": false,
+  "new_host": "<host>",
+  "new_gpus": [
+   "NVIDIA H100 80GB HBM3",
+   "NVIDIA H100 80GB HBM3"
+  ],
+  "new_torch": "2.11.0+cu128"
+ }
+}

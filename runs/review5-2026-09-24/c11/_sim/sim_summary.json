@@ -1,0 +1,145 @@
+{
+  "n_outer": 400,
+  "n_inner": 1000,
+  "n_truth": 20000,
+  "evals": {
+    "LLMv-like": {
+      "arm": "llmv_qwen35_9b/video",
+      "n_own": 2506,
+      "accuracy": 0.7162809257781325,
+      "tie_rate": 0.0,
+      "q": 0.7530546303902715
+    },
+    "RR-8B-like": {
+      "arm": "roboreward_8b/video",
+      "n_own": 2553,
+      "accuracy": 0.7504896200548374,
+      "tie_rate": 0.4038386212299256,
+      "q": 0.9340232652535199
+    }
+  },
+  "t_h": 0.14531923227575402,
+  "gaps": [
+    {
+      "gap": 0.0,
+      "n_datasets": 200,
+      "truth": {
+        "gap": 0.0,
+        "wa": [
+          0.41875,
+          0.4945
+        ],
+        "wa_se": [
+          0.003488628727955836,
+          0.003535408385975411
+        ],
+        "diff": -0.07575,
+        "diff_se": 0.00474833910027607,
+        "true_top": "paligemma_diffusion_droid"
+      },
+      "coverage_diff": 1.0,
+      "coverage_diff_se": 0.0,
+      "miss_below": 0.0,
+      "miss_above": 0.0,
+      "mean_width": 0.9172752499999998,
+      "mean_outer_mean_diff": -0.07699603749999999,
+      "coverage_each": {
+        "LLMv-like": 1.0,
+        "RR-8B-like": 1.0
+      }
+    },
+    {
+      "gap": 0.04999999999999999,
+      "n_datasets": 200,
+      "truth": {
+        "gap": 0.04999999999999999,
+        "wa": [
+          0.4462,
+          0.53945
+        ],
+        "wa_se": [
+          0.0035150954175936287,
+          0.0035246001213332535
+        ],
+        "diff": -0.09325,
+        "diff_se": 0.004703597353771187,
+        "true_top": "pi0_fast_droid"
+      },
+      "coverage_diff": 1.0,
+      "coverage_diff_se": 0.0,
+      "miss_below": 0.0,
+      "miss_above": 0.0,
+      "mean_width": 0.9036657499999997,
+      "mean_outer_mean_diff": -0.08949748749999999,
+      "coverage_each": {
+        "LLMv-like": 0.995,
+        "RR-8B-like": 1.0
+      }
+    },
+    {
+      "gap": 0.17583716498815022,
+      "n_datasets": 200,
+      "truth": {
+        "gap": 0.17583716498815022,
+        "wa": [
+          0.625,
+          0.75575
+        ],
+        "wa_se": [
+          0.003423351569266344,
+          0.0030381011138409858
+        ],
+        "diff": -0.13075,
+        "diff_se": 0.004181936908277699,
+        "true_top": "pi0_fast_droid"
+      },
+      "coverage_diff": 0.99,
+      "coverage_diff_se": 0.007035623639735147,
+      "miss_below": 0.01,
+      "miss_above": 0.0,
+      "mean_width": 0.9680936249999996,
+      "mean_outer_mean_diff": -0.11942175,
+      "coverage_each": {
+        "LLMv-like": 0.975,
+        "RR-8B-like": 0.965
+      }
+    },
+    {
+      "gap": 0.4000000000000001,
+      "n_datasets": 200,
+      "truth": {
+        "gap": 0.4000000000000001,
+        "wa": [
+          0.9219,
+          0.98315
+        ],
+        "wa_se": [
+          0.0018974191708676761,
+          0.0009101347659903662
+        ],
+        "diff": -0.06125,
+        "diff_se": 0.0020615854049054303,
+        "true_top": "pi0_fast_droid"
+      },
+      "coverage_diff": 0.96,
+      "coverage_diff_se": 0.013856406460551024,
+      "miss_below": 0.01,
+      "miss_above": 0.03,
+      "mean_width": 0.9108343749999998,
+      "mean_outer_mean_diff": -0.151180425,
+      "coverage_each": {
+        "LLMv-like": 0.835,
+        "RR-8B-like": 0.88
+      }
+    }
+  ],
+  "worker_seconds": 88409.8476691246,
+  "md": [
+    "Simulated audits: the real 2,553 sessions' policy pairs; true strengths = frozen \u03b8 with the top-two gap set as listed (0.176 is the real gap); human ties at 0.145. Evaluators follow the latent BT outcome with probability q and tie at their observed rate; q matches the observed half-credit accuracy: LLMv-like (from llmv_qwen35_9b/video) accuracy 0.716, tie rate 0.000, q = 0.753; RR-8B-like (from roboreward_8b/video) accuracy 0.750, tie rate 0.404, q = 0.934.",
+    "Truth = Monte Carlo over 20,000 fresh audits (\u00b1 = MC standard error). Interval = c11's double bootstrap at 400\u00d71000. Difference = LLMv-like \u2212 RR-8B-like.",
+    "",
+    "| top-two gap | datasets | true WA LLMv-like | true WA RR-8B-like | true \u0394 | mean estimate \u0394 | mean width | coverage of \u0394 (nominal 0.95) | miss below / above | coverage of each WA (LLMv-like / RR-8B-like) |\n|---|---|---|---|---|---|---|---|---|---|\n| 0.000 | 200 | 0.419 | 0.494 | -0.076 \u00b1 0.005 | -0.077 | 0.917 | **1.000** \u00b1 0.000 | 0.000 / 0.000 | 1.000 / 1.000 |\n| 0.050 | 200 | 0.446 | 0.539 | -0.093 \u00b1 0.005 | -0.089 | 0.904 | **1.000** \u00b1 0.000 | 0.000 / 0.000 | 0.995 / 1.000 |\n| 0.176 | 200 | 0.625 | 0.756 | -0.131 \u00b1 0.004 | -0.119 | 0.968 | **0.990** \u00b1 0.007 | 0.010 / 0.000 | 0.975 / 0.965 |\n| 0.400 | 200 | 0.922 | 0.983 | -0.061 \u00b1 0.002 | -0.151 | 0.911 | **0.960** \u00b1 0.014 | 0.010 / 0.030 | 0.835 / 0.880 |",
+    "",
+    "Worker CPU time: 88,410 s."
+  ]
+}

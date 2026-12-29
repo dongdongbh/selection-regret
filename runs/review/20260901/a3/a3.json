@@ -1,0 +1,38 @@
+{
+  "roboreward_8b/video - roboreward_4b/video": {
+    "point": -0.09523809523809523,
+    "ci": [
+      -0.28571428571428575,
+      0.380952380952381
+    ],
+    "se": 0.16488998450061393,
+    "mdd_80pct_power": 0.46195334319179643,
+    "mdd_in_tau_steps": 4.850510103513863,
+    "excludes_zero": false,
+    "n_finite_draws": 10000
+  },
+  "roboreward_8b/video - qwen25vl_7b/video": {
+    "point": 0.0,
+    "ci": [
+      -0.380952380952381,
+      0.28571428571428575
+    ],
+    "se": 0.1820408863944332,
+    "mdd_80pct_power": 0.5100030564148262,
+    "mdd_in_tau_steps": 5.355032092355676,
+    "excludes_zero": false,
+    "n_finite_draws": 10000
+  },
+  "roboreward_4b/video - qwen25vl_7b/video": {
+    "point": 0.09523809523809523,
+    "ci": [
+      -0.4761904761904762,
+      0.28571428571428575
+    ],
+    "se": 0.19830916756563707,
+    "mdd_80pct_power": 0.5555800324681766,
+    "mdd_in_tau_steps": 5.833590340915854,
+    "excludes_zero": false,
+    "n_finite_draws": 10000
+  }
+}

@@ -1,0 +1,639 @@
+{
+ "tasks": {
+  "google_robot_pick_coke_can": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-begin",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 75,
+      "rt-1-15pct": 75,
+      "rt-1-begin": 75,
+      "rt-1-converged": 75,
+      "rt-1-x": 75,
+      "rt-2-x": 75
+     },
+     "k": {
+      "octo-base": 22,
+      "rt-1-15pct": 69,
+      "rt-1-begin": 10,
+      "rt-1-converged": 64,
+      "rt-1-x": 57,
+      "rt-2-x": 68
+     },
+     "pick": "rt-1-converged",
+     "observed_best": "rt-1-15pct",
+     "observed_regret_points": 6.7,
+     "M1": {
+      "mean": 7.8,
+      "ci95": [
+       0.0,
+       17.5
+      ]
+     },
+     "M2": {
+      "mean": 6.5,
+      "ci95": [
+       -3.7,
+       16.9
+      ]
+     },
+     "p_pick_is_true_best": 0.044,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.975
+    }
+   },
+   "label": "exploratory",
+   "pearson_all": 0.975,
+   "pearson_without_rt1_begin": 0.951,
+   "pearson_simpler_printed": 0.976
+  },
+  "google_robot_move_near": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-begin",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 60,
+      "rt-1-15pct": 60,
+      "rt-1-begin": 60,
+      "rt-1-converged": 60,
+      "rt-1-x": 60,
+      "rt-2-x": 60
+     },
+     "k": {
+      "octo-base": 21,
+      "rt-1-15pct": 35,
+      "rt-1-begin": 1,
+      "rt-1-converged": 38,
+      "rt-1-x": 27,
+      "rt-2-x": 44
+     },
+     "pick": "rt-2-x",
+     "observed_best": "rt-2-x",
+     "observed_regret_points": 0.0,
+     "M1": {
+      "mean": 0.6,
+      "ci95": [
+       0.0,
+       7.3
+      ]
+     },
+     "M2": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "p_pick_is_true_best": 0.8515,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.856
+    }
+   },
+   "label": "pick is the observed real best",
+   "pearson_all": 0.856,
+   "pearson_without_rt1_begin": 0.942,
+   "pearson_simpler_printed": 0.855
+  },
+  "google_robot_open_drawer": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-begin",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 27,
+      "rt-1-15pct": 27,
+      "rt-1-begin": 2,
+      "rt-1-converged": 27,
+      "rt-1-x": 27,
+      "rt-2-x": 27
+     },
+     "k": {
+      "octo-base": 4,
+      "rt-1-15pct": 19,
+      "rt-1-begin": 0,
+      "rt-1-converged": 22,
+      "rt-1-x": 14,
+      "rt-2-x": 9
+     },
+     "pick": "rt-1-converged",
+     "observed_best": "rt-1-converged",
+     "observed_regret_points": 0.0,
+     "M1": {
+      "mean": 1.1,
+      "ci95": [
+       0.0,
+       11.7
+      ]
+     },
+     "M2": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "p_pick_is_true_best": 0.8247,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.983
+    },
+    "S1": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-begin",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 27,
+      "rt-1-15pct": 27,
+      "rt-1-begin": 1,
+      "rt-1-converged": 27,
+      "rt-1-x": 27,
+      "rt-2-x": 27
+     },
+     "k": {
+      "octo-base": 4,
+      "rt-1-15pct": 19,
+      "rt-1-begin": 0,
+      "rt-1-converged": 22,
+      "rt-1-x": 14,
+      "rt-2-x": 9
+     },
+     "pick": "rt-1-converged",
+     "observed_best": "rt-1-converged",
+     "observed_regret_points": 0.0,
+     "M1": {
+      "mean": 1.4,
+      "ci95": [
+       0.0,
+       14.2
+      ]
+     },
+     "M2": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "p_pick_is_true_best": 0.7947,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.983
+    },
+    "S2": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 27,
+      "rt-1-15pct": 27,
+      "rt-1-converged": 27,
+      "rt-1-x": 27,
+      "rt-2-x": 27
+     },
+     "k": {
+      "octo-base": 4,
+      "rt-1-15pct": 19,
+      "rt-1-converged": 22,
+      "rt-1-x": 14,
+      "rt-2-x": 9
+     },
+     "pick": "rt-1-converged",
+     "observed_best": "rt-1-converged",
+     "observed_regret_points": 0.0,
+     "M1": {
+      "mean": 1.1,
+      "ci95": [
+       0.0,
+       11.3
+      ]
+     },
+     "M2": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "p_pick_is_true_best": 0.8242,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.996
+    }
+   },
+   "label": "pick is the observed real best",
+   "pearson_all": 0.983,
+   "pearson_without_rt1_begin": 0.996,
+   "pearson_simpler_printed": 0.983
+  },
+  "google_robot_close_drawer": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-begin",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 27,
+      "rt-1-15pct": 27,
+      "rt-1-begin": 2,
+      "rt-1-converged": 27,
+      "rt-1-x": 27,
+      "rt-2-x": 27
+     },
+     "k": {
+      "octo-base": 14,
+      "rt-1-15pct": 24,
+      "rt-1-begin": 0,
+      "rt-1-converged": 25,
+      "rt-1-x": 20,
+      "rt-2-x": 17
+     },
+     "pick": "rt-1-x",
+     "observed_best": "rt-1-converged",
+     "observed_regret_points": 18.5,
+     "M1": {
+      "mean": 19.5,
+      "ci95": [
+       2.4,
+       38.0
+      ]
+     },
+     "M2": {
+      "mean": 17.8,
+      "ci95": [
+       -1.0,
+       37.2
+      ]
+     },
+     "p_pick_is_true_best": 0.0107,
+     "M1_lower_above_0": true,
+     "M2_lower_above_0": false,
+     "pearson": 0.771
+    },
+    "S1": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-begin",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 27,
+      "rt-1-15pct": 27,
+      "rt-1-begin": 1,
+      "rt-1-converged": 27,
+      "rt-1-x": 27,
+      "rt-2-x": 27
+     },
+     "k": {
+      "octo-base": 14,
+      "rt-1-15pct": 24,
+      "rt-1-begin": 0,
+      "rt-1-converged": 25,
+      "rt-1-x": 20,
+      "rt-2-x": 17
+     },
+     "pick": "rt-1-x",
+     "observed_best": "rt-1-converged",
+     "observed_regret_points": 18.5,
+     "M1": {
+      "mean": 19.7,
+      "ci95": [
+       2.9,
+       38.6
+      ]
+     },
+     "M2": {
+      "mean": 17.8,
+      "ci95": [
+       -1.0,
+       37.7
+      ]
+     },
+     "p_pick_is_true_best": 0.0099,
+     "M1_lower_above_0": true,
+     "M2_lower_above_0": false,
+     "pearson": 0.771
+    },
+    "S2": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 27,
+      "rt-1-15pct": 27,
+      "rt-1-converged": 27,
+      "rt-1-x": 27,
+      "rt-2-x": 27
+     },
+     "k": {
+      "octo-base": 14,
+      "rt-1-15pct": 24,
+      "rt-1-converged": 25,
+      "rt-1-x": 20,
+      "rt-2-x": 17
+     },
+     "pick": "rt-1-x",
+     "observed_best": "rt-1-converged",
+     "observed_regret_points": 18.5,
+     "M1": {
+      "mean": 19.6,
+      "ci95": [
+       2.7,
+       38.0
+      ]
+     },
+     "M2": {
+      "mean": 17.9,
+      "ci95": [
+       -0.7,
+       37.3
+      ]
+     },
+     "p_pick_is_true_best": 0.0108,
+     "M1_lower_above_0": true,
+     "M2_lower_above_0": false,
+     "pearson": 0.723
+    }
+   },
+   "label": "exploratory",
+   "pearson_all": 0.771,
+   "pearson_without_rt1_begin": 0.723,
+   "pearson_simpler_printed": 0.768
+  },
+  "google_robot_place_apple_in_closed_top_drawer": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "rt-1-15pct",
+      "rt-1-begin",
+      "rt-1-converged",
+      "rt-1-x",
+      "rt-2-x"
+     ],
+     "n": {
+      "octo-base": 27,
+      "rt-1-15pct": 27,
+      "rt-1-begin": 27,
+      "rt-1-converged": 27,
+      "rt-1-x": 27,
+      "rt-2-x": 27
+     },
+     "k": {
+      "octo-base": 0,
+      "rt-1-15pct": 5,
+      "rt-1-begin": 0,
+      "rt-1-converged": 5,
+      "rt-1-x": 11,
+      "rt-2-x": 2
+     },
+     "pick": "rt-1-x",
+     "observed_best": "rt-1-x",
+     "observed_regret_points": 0.0,
+     "M1": {
+      "mean": 0.3,
+      "ci95": [
+       0.0,
+       5.2
+      ]
+     },
+     "M2": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "p_pick_is_true_best": 0.9352,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.969
+    }
+   },
+   "label": "pick is the observed real best",
+   "pearson_all": 0.969,
+   "pearson_without_rt1_begin": 0.962,
+   "pearson_simpler_printed": 0.969
+  },
+  "widowx_spoon_on_towel": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "octo-small",
+      "rt-1-x"
+     ],
+     "n": {
+      "octo-base": 24,
+      "octo-small": 24,
+      "rt-1-x": 24
+     },
+     "k": {
+      "octo-base": 8,
+      "octo-small": 10,
+      "rt-1-x": 0
+     },
+     "pick": "octo-small",
+     "observed_best": "octo-small",
+     "observed_regret_points": 0.0,
+     "M1": {
+      "mean": 2.3,
+      "ci95": [
+       0.0,
+       18.1
+      ]
+     },
+     "M2": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "p_pick_is_true_best": 0.7228,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.827
+    }
+   },
+   "label": "pick is the observed real best"
+  },
+  "widowx_carrot_on_plate": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "octo-small",
+      "rt-1-x"
+     ],
+     "n": {
+      "octo-base": 24,
+      "octo-small": 24,
+      "rt-1-x": 24
+     },
+     "k": {
+      "octo-base": 6,
+      "octo-small": 2,
+      "rt-1-x": 0
+     },
+     "pick": "octo-small",
+     "observed_best": "octo-base",
+     "observed_regret_points": 16.7,
+     "M1": {
+      "mean": 16.2,
+      "ci95": [
+       0.0,
+       36.4
+      ]
+     },
+     "M2": {
+      "mean": 15.9,
+      "ci95": [
+       -3.9,
+       36.4
+      ]
+     },
+     "p_pick_is_true_best": 0.0565,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.571
+    }
+   },
+   "label": "exploratory"
+  },
+  "widowx_stack_cube": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "octo-small",
+      "rt-1-x"
+     ],
+     "n": {
+      "octo-base": 24,
+      "octo-small": 24,
+      "rt-1-x": 24
+     },
+     "k": {
+      "octo-base": 0,
+      "octo-small": 3,
+      "rt-1-x": 0
+     },
+     "pick": "octo-small",
+     "observed_best": "octo-small",
+     "observed_regret_points": 0.0,
+     "M1": {
+      "mean": 0.2,
+      "ci95": [
+       0.0,
+       2.5
+      ]
+     },
+     "M2": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "p_pick_is_true_best": 0.9466,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 1.0
+    }
+   },
+   "label": "pick is the observed real best"
+  },
+  "widowx_put_eggplant_in_basket": {
+   "settings": {
+    "primary": {
+     "policies": [
+      "octo-base",
+      "octo-small",
+      "rt-1-x"
+     ],
+     "n": {
+      "octo-base": 24,
+      "octo-small": 24,
+      "rt-1-x": 24
+     },
+     "k": {
+      "octo-base": 6,
+      "octo-small": 10,
+      "rt-1-x": 0
+     },
+     "pick": "octo-small",
+     "observed_best": "octo-small",
+     "observed_regret_points": 0.0,
+     "M1": {
+      "mean": 0.7,
+      "ci95": [
+       0.0,
+       9.8
+      ]
+     },
+     "M2": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "p_pick_is_true_best": 0.891,
+     "M1_lower_above_0": false,
+     "M2_lower_above_0": false,
+     "pearson": 0.989
+    }
+   },
+   "label": "pick is the observed real best"
+  }
+ },
+ "source_file": "in/metrics.py",
+ "source_sha256": "ee8596be6997d41295bf5b25f90c9b5b3ba47ef2bd92296b8c45e7ffc5606dc6",
+ "rules": "rules_v3.md",
+ "seed": 20260802,
+ "draws": 10000,
+ "computed_at": "2026-11-08 21:44:03"
+}

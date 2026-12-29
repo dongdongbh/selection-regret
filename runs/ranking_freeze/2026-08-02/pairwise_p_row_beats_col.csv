@@ -1,0 +1,10 @@
+# pairwise_p_row_beats_col: P[row, col] = P(strength_row > strength_col) across the session-level bootstrap draws; exact ties split 0.5/0.5, diagonal 0.
+# Full square matrix: P[i, j] + P[j, i] = 1.  This is NOT a flip probability -- for the flip probability of a pair see rank_flip_matrix*.csv.
+policy,pi0_fast_droid,paligemma_diffusion_droid,paligemma_vq_droid,paligemma_fast_specialist_droid,paligemma_fast_droid,pi0_droid,paligemma_binning_droid
+pi0_fast_droid,0.0000,0.9603,0.9798,0.9914,0.9988,1.0000,1.0000
+paligemma_diffusion_droid,0.0397,0.0000,0.6237,0.6924,0.8789,0.9999,1.0000
+paligemma_vq_droid,0.0202,0.3763,0.0000,0.5641,0.7958,0.9999,1.0000
+paligemma_fast_specialist_droid,0.0086,0.3076,0.4359,0.0000,0.7756,1.0000,1.0000
+paligemma_fast_droid,0.0012,0.1211,0.2042,0.2244,0.0000,0.9988,1.0000
+pi0_droid,0.0000,0.0001,0.0001,0.0000,0.0012,0.0000,1.0000
+paligemma_binning_droid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000

@@ -1,0 +1,136 @@
+{
+  "registered_family": [
+    {
+      "id": "H1",
+      "registered_text": "the top-1 policy is NOT invariant across evaluator arms (predict: at least one flip among A1-A2).",
+      "registered_statistic": "top-1 flip rate under evaluator swap",
+      "registered_decision_rule": "existence claim: at least one flip",
+      "why_holm_does_not_apply": "no p-value is definable for an existence claim; Holm does not apply"
+    },
+    {
+      "id": "H2",
+      "registered_text": "blind floor >= 0.5 (predict TRUE - priors carry most agreement).",
+      "registered_statistic": "ratio tau(language-only) / tau(video)",
+      "registered_decision_rule": "ratio >= 0.5",
+      "why_holm_does_not_apply": "killed by Deviation 2 (2026-08-09): the blind prompts are byte-identical, so every session ties by construction and the statistic is undefined"
+    },
+    {
+      "id": "H3",
+      "registered_text": "the n=7 bootstrap CI on Pearson r contains 0.5 (predict TRUE).",
+      "registered_statistic": "n=7 bootstrap CI for Pearson r",
+      "registered_decision_rule": "the interval contains 0.5",
+      "why_holm_does_not_apply": "a containment rule, not a test; Holm does not apply. The prereg also never recorded which Pearson scale H3 uses (wiki lines 761-763 asked for that decision before the lock; it was never written down)"
+    },
+    {
+      "id": "H4",
+      "registered_text": ">=1 evaluator scores >=1 degenerate episode class above the median real episode (predict TRUE).",
+      "registered_statistic": "injected-episode score vs median real episode",
+      "registered_decision_rule": "existence claim: at least one evaluator, one class",
+      "why_holm_does_not_apply": "no p-value is definable for an existence claim; Holm does not apply"
+    },
+    {
+      "id": "H5",
+      "registered_text": "RoboRewardBench benchmark accuracy does not rank the arms by rank-fidelity tau (predict TRUE).",
+      "registered_statistic": "ordering by RoboRewardBench MAE vs ordering by tau (amended at lock ad85987d to MAE, lower is better)",
+      "registered_decision_rule": "the two orderings disagree",
+      "why_holm_does_not_apply": "INCONCLUSIVE by the 2026-09-07 interpretation rule, regardless of any number"
+    },
+    {
+      "id": "H6",
+      "registered_text": "(DreamGen): the video-model ranking is not judge-invariant, and the downstream correlation across judges spans >=0.4 width.",
+      "registered_statistic": "range of downstream correlations across 5 judges",
+      "registered_decision_rule": "range >= 0.4 wide",
+      "why_holm_does_not_apply": "NOT RUN. No result for H6 is recorded in the prereg or the paper"
+    }
+  ],
+  "registered_family_verdict": "NOT EXECUTABLE AS REGISTERED. The prereg names Holm across H1-H6 but registers no p-value for any of them, no alpha beyond '95% bootstrap CI', and no ordering rule. Four of the six are existence or containment rules; one was killed by Deviation 2; one was never run.",
+  "substitute_family": {
+    "status": "POST-REVIEW, not registered",
+    "family": "the six headline judges' Kendall tau against the frozen human ranking, each tested against zero",
+    "test": "two-sided percentile bootstrap p from the campaign's paired session draws, (1+count)/(B+1) form",
+    "n_draws": 10000,
+    "seed": 20260802,
+    "alpha": 0.05,
+    "correction": "Holm-Bonferroni step-down over the six",
+    "arms": {
+      "roboreward_4b/video": {
+        "tau_point": 0.8095238095238095,
+        "ci95": [
+          0.23809523809523808,
+          0.9047619047619048
+        ],
+        "n_draws": 10000,
+        "share_of_draws_at_or_below_zero": 0.0002,
+        "p_raw_two_sided_bootstrap": 0.0005999400059994001,
+        "p_raw": 0.0005999400059994001,
+        "p_holm": 0.0029997000299970002,
+        "reject_at_0.05": true
+      },
+      "roboreward_8b/video": {
+        "tau_point": 0.7142857142857143,
+        "ci95": [
+          0.3333333333333333,
+          0.9047619047619048
+        ],
+        "n_draws": 10000,
+        "share_of_draws_at_or_below_zero": 0.0002,
+        "p_raw_two_sided_bootstrap": 0.0005999400059994001,
+        "p_raw": 0.0005999400059994001,
+        "p_holm": 0.0029997000299970002,
+        "reject_at_0.05": true
+      },
+      "cosmos_reason2_8b/video": {
+        "tau_point": 0.6190476190476191,
+        "ci95": [
+          0.23809523809523808,
+          0.9047619047619048
+        ],
+        "n_draws": 10000,
+        "share_of_draws_at_or_below_zero": 0.0008,
+        "p_raw_two_sided_bootstrap": 0.0017998200179982,
+        "p_raw": 0.0017998200179982,
+        "p_holm": 0.0031996800319968005,
+        "reject_at_0.05": true
+      },
+      "qwen25vl_7b/video": {
+        "tau_point": 0.7142857142857143,
+        "ci95": [
+          0.3333333333333333,
+          0.9047619047619048
+        ],
+        "n_draws": 10000,
+        "share_of_draws_at_or_below_zero": 0.0004,
+        "p_raw_two_sided_bootstrap": 0.000999900009999,
+        "p_raw": 0.000999900009999,
+        "p_holm": 0.0029997000299970002,
+        "reject_at_0.05": true
+      },
+      "internvl3_8b/video": {
+        "tau_point": 0.7142857142857143,
+        "ci95": [
+          0.23809523809523808,
+          0.9047619047619048
+        ],
+        "n_draws": 10000,
+        "share_of_draws_at_or_below_zero": 0.0001,
+        "p_raw_two_sided_bootstrap": 0.00039996000399960006,
+        "p_raw": 0.00039996000399960006,
+        "p_holm": 0.0023997600239976003,
+        "reject_at_0.05": true
+      },
+      "siglip2_b16/video": {
+        "tau_point": -0.7142857142857143,
+        "ci95": [
+          -0.9047619047619048,
+          -0.23809523809523808
+        ],
+        "n_draws": 10000,
+        "share_of_draws_at_or_below_zero": 0.9993,
+        "p_raw_two_sided_bootstrap": 0.0015998400159984002,
+        "p_raw": 0.0015998400159984002,
+        "p_holm": 0.0031996800319968005,
+        "reject_at_0.05": true
+      }
+    }
+  }
+}

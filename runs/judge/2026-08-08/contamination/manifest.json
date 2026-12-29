@@ -1,0 +1,29 @@
+{
+  "inputs": [
+    {
+      "path": "teetone/RoboReward:train/metadata.jsonl",
+      "sha256": "f0a21f02dce886446c28a92e5203c49de068bacd81df9011fbd824e567ab2312"
+    },
+    {
+      "path": "teetone/RoboReward:val/metadata.jsonl",
+      "sha256": "73710f1ad522050b46e0b7f6e0ca35d6e7c0c61221b20f3f239b2dee878fdaec"
+    },
+    {
+      "path": "teetone/RoboReward:test/metadata.jsonl",
+      "sha256": "3901cea9a7981d2e2d9fde4225a4b2ff0ebf2f4af69fc96972a2cfbe557db0cd"
+    }
+  ],
+  "config": {
+    "command": "judge contamination",
+    "index": "runs/judge/2026-08-08/index",
+    "dataset": "teetone/RoboReward",
+    "matched_on": "robo_arena/<session-uuid>_<SLOT>_<view>.mp4"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-08-08T23:23:23Z",
+  "row_counts": {
+    "audit_episodes": 5106,
+    "overlapping_episodes": 1322,
+    "clean_episodes": 3784
+  }
+}

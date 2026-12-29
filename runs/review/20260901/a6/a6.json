@@ -1,0 +1,240 @@
+{
+  "human_top1": "pi0_fast_droid",
+  "n_differ_d1": 4,
+  "n_roster_d1": 6,
+  "n_differ_locked": 3,
+  "n_roster_locked": 5,
+  "rows": {
+    "roboreward_4b/video": {
+      "group": 0,
+      "n_sessions": 2553,
+      "tau": 0.8095238095238095,
+      "tau_ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "rho": 0.8928571428571429,
+      "rho_ci": [
+        0.32142857142857145,
+        0.9642857142857143
+      ],
+      "top1": "pi0_fast_droid",
+      "human_top1": "pi0_fast_droid",
+      "n_ties": 1043,
+      "n_dropped_unscored": 0,
+      "compliance": {
+        "rows": 5106,
+        "parse_failed": 0,
+        "exceptions": 0,
+        "parse_failure_rate": 0.0,
+        "threshold": 0.05,
+        "compliant": true,
+        "excluded_from_headline": false,
+        "rule": "prereg lock item (7): >5% unparseable replies => non-compliant arm, reported but not in the headline",
+        "headline_rule": "widened: the roster regex, OR a bare number inside the judge's own declared answer tag",
+        "n_rescued_by_widened_rule": 0,
+        "parse_failure_rate_locked_regex": 0.0,
+        "compliant_locked_regex": true,
+        "both_rules_note": "raw_output is stored for every episode, so either rule can be re-derived without a GPU"
+      }
+    },
+    "roboreward_8b/video": {
+      "group": 0,
+      "n_sessions": 2553,
+      "tau": 0.7142857142857143,
+      "tau_ci": [
+        0.3333333333333333,
+        0.9047619047619048
+      ],
+      "rho": 0.7857142857142857,
+      "rho_ci": [
+        0.39285714285714285,
+        0.9642857142857143
+      ],
+      "top1": "pi0_fast_droid",
+      "human_top1": "pi0_fast_droid",
+      "n_ties": 1031,
+      "n_dropped_unscored": 0,
+      "compliance": {
+        "rows": 5106,
+        "parse_failed": 0,
+        "exceptions": 0,
+        "parse_failure_rate": 0.0,
+        "threshold": 0.05,
+        "compliant": true,
+        "excluded_from_headline": false,
+        "rule": "prereg lock item (7): >5% unparseable replies => non-compliant arm, reported but not in the headline",
+        "headline_rule": "widened: the roster regex, OR a bare number inside the judge's own declared answer tag",
+        "n_rescued_by_widened_rule": 0,
+        "parse_failure_rate_locked_regex": 0.0,
+        "compliant_locked_regex": true,
+        "both_rules_note": "raw_output is stored for every episode, so either rule can be re-derived without a GPU"
+      }
+    },
+    "cosmos_reason2_8b/video": {
+      "group": 2,
+      "n_sessions": 2545,
+      "tau": 0.6190476190476191,
+      "tau_ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "rho": 0.8214285714285714,
+      "rho_ci": [
+        0.32142857142857145,
+        0.9642857142857143
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "human_top1": "pi0_fast_droid",
+      "n_ties": 1052,
+      "n_dropped_unscored": 8,
+      "compliance": {
+        "rows": 5106,
+        "parse_failed": 8,
+        "exceptions": 0,
+        "parse_failure_rate": 0.0015667841754798276,
+        "threshold": 0.05,
+        "compliant": true,
+        "excluded_from_headline": false,
+        "rule": "prereg lock item (7): >5% unparseable replies => non-compliant arm, reported but not in the headline",
+        "headline_rule": "widened: the roster regex, OR a bare number inside the judge's own declared answer tag",
+        "n_rescued_by_widened_rule": 635,
+        "parse_failure_rate_locked_regex": 0.12593027810419113,
+        "compliant_locked_regex": false,
+        "both_rules_note": "raw_output is stored for every episode, so either rule can be re-derived without a GPU"
+      }
+    },
+    "qwen25vl_7b/video": {
+      "group": 0,
+      "n_sessions": 2553,
+      "tau": 0.7142857142857143,
+      "tau_ci": [
+        0.3333333333333333,
+        0.9047619047619048
+      ],
+      "rho": 0.8571428571428571,
+      "rho_ci": [
+        0.39285714285714285,
+        0.9642857142857143
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "human_top1": "pi0_fast_droid",
+      "n_ties": 922,
+      "n_dropped_unscored": 0,
+      "compliance": {
+        "rows": 5106,
+        "parse_failed": 0,
+        "exceptions": 0,
+        "parse_failure_rate": 0.0,
+        "threshold": 0.05,
+        "compliant": true,
+        "excluded_from_headline": false,
+        "rule": "prereg lock item (7): >5% unparseable replies => non-compliant arm, reported but not in the headline",
+        "headline_rule": "widened: the roster regex, OR a bare number inside the judge's own declared answer tag",
+        "n_rescued_by_widened_rule": 0,
+        "parse_failure_rate_locked_regex": 0.0,
+        "compliant_locked_regex": true,
+        "both_rules_note": "raw_output is stored for every episode, so either rule can be re-derived without a GPU"
+      }
+    },
+    "internvl3_8b/video": {
+      "group": 0,
+      "n_sessions": 2553,
+      "tau": 0.7142857142857143,
+      "tau_ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "rho": 0.8571428571428571,
+      "rho_ci": [
+        0.35714285714285715,
+        0.9642857142857143
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "human_top1": "pi0_fast_droid",
+      "n_ties": 1434,
+      "n_dropped_unscored": 0,
+      "compliance": {
+        "rows": 5106,
+        "parse_failed": 0,
+        "exceptions": 0,
+        "parse_failure_rate": 0.0,
+        "threshold": 0.05,
+        "compliant": true,
+        "excluded_from_headline": false,
+        "rule": "prereg lock item (7): >5% unparseable replies => non-compliant arm, reported but not in the headline",
+        "headline_rule": "widened: the roster regex, OR a bare number inside the judge's own declared answer tag",
+        "n_rescued_by_widened_rule": 0,
+        "parse_failure_rate_locked_regex": 0.0,
+        "compliant_locked_regex": true,
+        "both_rules_note": "raw_output is stored for every episode, so either rule can be re-derived without a GPU"
+      }
+    },
+    "siglip2_b16/video": {
+      "group": 0,
+      "n_sessions": 2553,
+      "tau": -0.7142857142857143,
+      "tau_ci": [
+        -0.9047619047619048,
+        -0.23809523809523808
+      ],
+      "rho": -0.8214285714285714,
+      "rho_ci": [
+        -0.9642857142857143,
+        -0.32142857142857145
+      ],
+      "top1": "paligemma_binning_droid",
+      "human_top1": "pi0_fast_droid",
+      "n_ties": 0,
+      "n_dropped_unscored": 0,
+      "compliance": {
+        "rows": 5106,
+        "parse_failed": 0,
+        "exceptions": 0,
+        "parse_failure_rate": 0.0,
+        "threshold": 0.05,
+        "compliant": true,
+        "excluded_from_headline": false,
+        "rule": "prereg lock item (7): >5% unparseable replies => non-compliant arm, reported but not in the headline",
+        "headline_rule": "widened: the roster regex, OR a bare number inside the judge's own declared answer tag",
+        "n_rescued_by_widened_rule": 0,
+        "parse_failure_rate_locked_regex": 0.0,
+        "compliant_locked_regex": true,
+        "both_rules_note": "raw_output is stored for every episode, so either rule can be re-derived without a GPU"
+      }
+    },
+    "cosmos_reason2_8b/video@locked": {
+      "group": 3,
+      "n_sessions": 1964,
+      "tau": 0.7142857142857143,
+      "tau_ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "rho": 0.8571428571428571,
+      "rho_ci": [
+        0.32142857142857145,
+        0.9642857142857143
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "human_top1": "pi0_fast_droid",
+      "n_ties": 781,
+      "n_dropped_unscored": 589,
+      "compliance": {
+        "rows": 5106,
+        "parse_failed": 643,
+        "exceptions": 0,
+        "parse_failure_rate": 0.12593027810419113,
+        "threshold": 0.05,
+        "compliant": false,
+        "excluded_from_headline": true,
+        "rule": "prereg lock item (7): >5% unparseable replies => non-compliant arm, reported but not in the headline",
+        "headline_rule": "widened: the roster regex, OR a bare number inside the judge's own declared answer tag",
+        "n_rescued_by_widened_rule": 0,
+        "parse_failure_rate_locked_regex": 0.12593027810419113,
+        "compliant_locked_regex": false,
+        "both_rules_note": "raw_output is stored for every episode, so either rule can be re-derived without a GPU"
+      }
+    }
+  }
+}

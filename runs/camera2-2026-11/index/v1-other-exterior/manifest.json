@@ -1,0 +1,67 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/index/episodes.jsonl",
+      "sha256": "085ee96b0bbd6ff62593e9fd9c8920e993dae683d5cd32fe0c1771b1cd515fe0"
+    }
+  ],
+  "config": {
+    "command": "scripts/camera2/make_index.py",
+    "variant": "v1-other-exterior",
+    "view_priority": [
+      "left",
+      "right",
+      "wrist"
+    ],
+    "paper_view_priority": [
+      "right",
+      "left",
+      "wrist"
+    ],
+    "only_episodes_whose_view_changes": true,
+    "shard_size": 64,
+    "roster_sha256": "01afededf4a9d9345a5d8708041f6f36f69f219b21ce9c6e99edc72df2b0c0ba",
+    "paper_index_digest": "29a7d60600f09d8f0673bc95ab62a74f8a28107409936ef3109c08cb97488dd3"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-11-07T23:01:06Z",
+  "row_counts": {
+    "episodes": 1826,
+    "episodes_with_a_different_video": 1826,
+    "n_shards": 29,
+    "index_digest": "dbae2f660d3e6f4430307071006c1ff141c5d7a96f347aed42dde0d1e036cb74",
+    "views_in_index": {
+      "left": 1826
+    },
+    "build_index_stats": {
+      "sessions_in_table": 3284,
+      "sessions_kept": 2553,
+      "sessions_dropped_not_primary": 731,
+      "episodes": 5106,
+      "episodes_per_policy": {
+        "pi0_droid": 898,
+        "paligemma_fast_droid": 851,
+        "paligemma_fast_specialist_droid": 847,
+        "paligemma_vq_droid": 660,
+        "paligemma_diffusion_droid": 654,
+        "pi0_fast_droid": 642,
+        "paligemma_binning_droid": 554
+      },
+      "view_chosen": {
+        "left": 2471,
+        "right": 2635
+      },
+      "views_available": {
+        "left,right,wrist": 1826,
+        "left,wrist": 645,
+        "right,wrist": 2635
+      },
+      "episodes_without_any_view": 0,
+      "episodes_missing_instruction": 2
+    }
+  }
+}

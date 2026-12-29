@@ -1,0 +1,734 @@
+{
+  "arms": {
+    "RoboReward-4B": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 592,
+        "human=A|judge=TIE": 401,
+        "human=A|judge=B": 108,
+        "human=TIE|judge=A": 64,
+        "human=TIE|judge=TIE": 241,
+        "human=TIE|judge=B": 66,
+        "human=B|judge=A": 107,
+        "human=B|judge=TIE": 401,
+        "human=B|judge=B": 573
+      },
+      "non_tie_rate": 0.591461026243635,
+      "non_tie_bootstrap_ci": [
+        0.571876224050137,
+        0.6106541323932628
+      ],
+      "non_tie_wilson_ci": [
+        0.5722695631447973,
+        0.6103776629430483
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.7332549941245593,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.7207207207207207,
+        0.745985115550333
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 1380,
+      "accuracy_both_commit": 0.8442028985507246,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.8244600319744205,
+        0.8633098898028702
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.8241158546423492,
+        0.8623789702847687
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        0.543823638485059,
+        0.6122338117685686
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.7202490518526338,
+        0.7841534957422347
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.826789849120102,
+        0.9132557791303784
+      ]
+    },
+    "RoboReward-8B": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 600,
+        "human=A|judge=TIE": 409,
+        "human=A|judge=B": 92,
+        "human=TIE|judge=A": 62,
+        "human=TIE|judge=TIE": 245,
+        "human=TIE|judge=B": 64,
+        "human=B|judge=A": 89,
+        "human=B|judge=TIE": 377,
+        "human=B|judge=B": 615
+      },
+      "non_tie_rate": 0.5961613787700745,
+      "non_tie_bootstrap_ci": [
+        0.5769682726204466,
+        0.6157461809635723
+      ],
+      "non_tie_wilson_ci": [
+        0.5769976020394257,
+        0.6150362052606432
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.7504896200548374,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.7383470426948687,
+        0.7626321974148061
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 1396,
+      "accuracy_both_commit": 0.8703438395415473,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.8528324876006995,
+        0.888172493857217
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.8517007278782347,
+        0.8869543487267262
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        0.571425757064055,
+        0.6269113765903497
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.7305907756210176,
+        0.8174321157525852
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.8422455701953657,
+        0.9395602381813069
+      ]
+    },
+    "Cosmos-Reason2-8B": {
+      "n_sessions": 2545,
+      "cells": {
+        "human=A|judge=A": 505,
+        "human=A|judge=TIE": 428,
+        "human=A|judge=B": 165,
+        "human=TIE|judge=A": 85,
+        "human=TIE|judge=TIE": 193,
+        "human=TIE|judge=B": 91,
+        "human=B|judge=A": 166,
+        "human=B|judge=TIE": 431,
+        "human=B|judge=B": 481
+      },
+      "non_tie_rate": 0.5866404715127701,
+      "non_tie_bootstrap_ci": [
+        0.5673870333988212,
+        0.6055009823182711
+      ],
+      "non_tie_wilson_ci": [
+        0.5673921414102515,
+        0.6056276431172817
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.6666011787819254,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.6528487229862475,
+        0.6797642436149313
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 1317,
+      "accuracy_both_commit": 0.7486712224753227,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.7247142894632485,
+        0.771689497716895
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.7245436359393955,
+        0.7713523670410174
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        0.5484247267383118,
+        0.6
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.6419138849248966,
+        0.6868910364145658
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.698688923639797,
+        0.7753107318714255
+      ]
+    },
+    "Qwen2.5-VL-7B": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 583,
+        "human=A|judge=TIE": 359,
+        "human=A|judge=B": 159,
+        "human=TIE|judge=A": 100,
+        "human=TIE|judge=TIE": 192,
+        "human=TIE|judge=B": 79,
+        "human=B|judge=A": 138,
+        "human=B|judge=TIE": 371,
+        "human=B|judge=B": 572
+      },
+      "non_tie_rate": 0.6388562475518997,
+      "non_tie_bootstrap_ci": [
+        0.6200548374461418,
+        0.6576576576576577
+      ],
+      "non_tie_wilson_ci": [
+        0.6200282524639658,
+        0.6572670008471315
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.7056404230317274,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.6925137093615354,
+        0.7189629847238542
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 1452,
+      "accuracy_both_commit": 0.7954545454545454,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.7746478873239436,
+        0.8160286876523045
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.7739400965840614,
+        0.8154097909339267
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        0.6138690283880417,
+        0.6840643958951852
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.6758927247052681,
+        0.7210389668640197
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.7442902555809234,
+        0.8122678901687324
+      ]
+    },
+    "InternVL3-8B": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 390,
+        "human=A|judge=TIE": 586,
+        "human=A|judge=B": 125,
+        "human=TIE|judge=A": 53,
+        "human=TIE|judge=TIE": 247,
+        "human=TIE|judge=B": 71,
+        "human=B|judge=A": 113,
+        "human=B|judge=TIE": 601,
+        "human=B|judge=B": 367
+      },
+      "non_tie_rate": 0.4383078730904818,
+      "non_tie_bootstrap_ci": [
+        0.4191147669408539,
+        0.4575009792401097
+      ],
+      "non_tie_wilson_ci": [
+        0.41916787047778126,
+        0.45763325111178765
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.6500195848021935,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.6378770074422249,
+        0.6625538582060321
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 995,
+      "accuracy_both_commit": 0.7608040201005025,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.7340859568186395,
+        0.7870470644039733
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.7333266546053658,
+        0.7862753256856503
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        0.4221608671853005,
+        0.4884553368001268
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.6353981572468651,
+        0.6958342774420946
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.7413302390998593,
+        0.8152763109468261
+      ]
+    },
+    "SigLIP2-B/16": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 484,
+        "human=A|judge=TIE": 0,
+        "human=A|judge=B": 617,
+        "human=TIE|judge=A": 176,
+        "human=TIE|judge=TIE": 0,
+        "human=TIE|judge=B": 195,
+        "human=B|judge=A": 648,
+        "human=B|judge=TIE": 0,
+        "human=B|judge=B": 433
+      },
+      "non_tie_rate": 1.0,
+      "non_tie_bootstrap_ci": [
+        1.0,
+        1.0
+      ],
+      "non_tie_wilson_ci": [
+        0.9984975764502558,
+        0.9999999999999999
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.4318448883666275,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.4144144144144144,
+        0.44966705836271054
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 2182,
+      "accuracy_both_commit": 0.42025664527956,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.3999085870876919,
+        0.44106980961015413
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.39970376712462824,
+        0.4410898098314275
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        1.0,
+        1.0
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.4142845274612913,
+        0.46920476218827784
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.3997601191945793,
+        0.46109334439246497
+      ]
+    },
+    "Qwen2.5-VL-72B": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 515,
+        "human=A|judge=TIE": 491,
+        "human=A|judge=B": 95,
+        "human=TIE|judge=A": 69,
+        "human=TIE|judge=TIE": 248,
+        "human=TIE|judge=B": 54,
+        "human=B|judge=A": 91,
+        "human=B|judge=TIE": 488,
+        "human=B|judge=B": 502
+      },
+      "non_tie_rate": 0.5193889541715628,
+      "non_tie_bootstrap_ci": [
+        0.49980415197806505,
+        0.5385820603211907
+      ],
+      "non_tie_wilson_ci": [
+        0.4999938244831224,
+        0.5387258230172989
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.7113200156678418,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.699177438307873,
+        0.7234625930278105
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 1203,
+      "accuracy_both_commit": 0.8453865336658354,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.8249153359319334,
+        0.8655256723716381
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.8238601624820876,
+        0.8647141269792966
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        0.5017954612346327,
+        0.5666134467165502
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.6948108545150198,
+        0.7306257108006341
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.7999854651162791,
+        0.8606622513858849
+      ]
+    },
+    "InternVL3-8B, shuffled": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 384,
+        "human=A|judge=TIE": 606,
+        "human=A|judge=B": 111,
+        "human=TIE|judge=A": 60,
+        "human=TIE|judge=TIE": 256,
+        "human=TIE|judge=B": 55,
+        "human=B|judge=A": 102,
+        "human=B|judge=TIE": 629,
+        "human=B|judge=B": 350
+      },
+      "non_tie_rate": 0.41598119858989424,
+      "non_tie_bootstrap_ci": [
+        0.3971797884841363,
+        0.4351743047395221
+      ],
+      "non_tie_wilson_ci": [
+        0.3970020391556589,
+        0.4352128216758492
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.6521739130434783,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.6400313356835096,
+        0.664316490403447
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 947,
+      "accuracy_both_commit": 0.7750791974656811,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.7479338842975206,
+        0.8010935067313856
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.7474057643171167,
+        0.8005299563719915
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        0.40023931138978924,
+        0.4585235464960153
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.6424933055102199,
+        0.6850003175275191
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.7440935885071039,
+        0.8217430545374578
+      ]
+    },
+    "InternVL3-8B, first frame": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 88,
+        "human=A|judge=TIE": 918,
+        "human=A|judge=B": 95,
+        "human=TIE|judge=A": 33,
+        "human=TIE|judge=TIE": 309,
+        "human=TIE|judge=B": 29,
+        "human=B|judge=A": 68,
+        "human=B|judge=TIE": 939,
+        "human=B|judge=B": 74
+      },
+      "non_tie_rate": 0.15158636897767333,
+      "non_tie_bootstrap_ci": [
+        0.13748531139835488,
+        0.16568742655699178
+      ],
+      "non_tie_wilson_ci": [
+        0.13819949177857938,
+        0.16602017586536683
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.5603211907559734,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.5509204857030944,
+        0.5697218958088524
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 325,
+      "accuracy_both_commit": 0.49846153846153846,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.44376852203647416,
+        0.5551950612479004
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.44443858466384834,
+        0.5525204362467564
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        0.1263148557053247,
+        0.21033958402048852
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.5483480218436813,
+        0.5912608946921966
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.41226076555023927,
+        0.5433070866141733
+      ]
+    },
+    "SigLIP2-B/16, shuffled": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 484,
+        "human=A|judge=TIE": 0,
+        "human=A|judge=B": 617,
+        "human=TIE|judge=A": 176,
+        "human=TIE|judge=TIE": 0,
+        "human=TIE|judge=B": 195,
+        "human=B|judge=A": 648,
+        "human=B|judge=TIE": 0,
+        "human=B|judge=B": 433
+      },
+      "non_tie_rate": 1.0,
+      "non_tie_bootstrap_ci": [
+        1.0,
+        1.0
+      ],
+      "non_tie_wilson_ci": [
+        0.9984975764502558,
+        0.9999999999999999
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.4318448883666275,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.4144144144144144,
+        0.44966705836271054
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 2182,
+      "accuracy_both_commit": 0.42025664527956,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.3999085870876919,
+        0.44106980961015413
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.39970376712462824,
+        0.4410898098314275
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        1.0,
+        1.0
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.4142845274612913,
+        0.46920476218827784
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.3997601191945793,
+        0.46109334439246497
+      ]
+    },
+    "SigLIP2-B/16, first frame": {
+      "n_sessions": 2553,
+      "cells": {
+        "human=A|judge=A": 540,
+        "human=A|judge=TIE": 0,
+        "human=A|judge=B": 561,
+        "human=TIE|judge=A": 179,
+        "human=TIE|judge=TIE": 0,
+        "human=TIE|judge=B": 192,
+        "human=B|judge=A": 530,
+        "human=B|judge=TIE": 0,
+        "human=B|judge=B": 551
+      },
+      "non_tie_rate": 1.0,
+      "non_tie_bootstrap_ci": [
+        1.0,
+        1.0
+      ],
+      "non_tie_wilson_ci": [
+        0.9984975764502558,
+        0.9999999999999999
+      ],
+      "non_tie_wilson_valid": true,
+      "accuracy_ties_half": 0.5,
+      "accuracy_ties_half_bootstrap_ci": [
+        0.481981981981982,
+        0.517626321974148
+      ],
+      "accuracy_ties_half_wilson_valid": false,
+      "n_both_commit": 2182,
+      "accuracy_both_commit": 0.5,
+      "accuracy_both_commit_bootstrap_ci": [
+        0.4789835369407093,
+        0.5206234619916738
+      ],
+      "accuracy_both_commit_wilson_ci": [
+        0.47903915599496893,
+        0.5209608440050311
+      ],
+      "accuracy_both_commit_wilson_valid": true,
+      "credit_values_seen": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "credit_values_seen_both_commit": [
+        0.0,
+        1.0
+      ],
+      "non_tie_rater_ci": [
+        1.0,
+        1.0
+      ],
+      "accuracy_ties_half_rater_ci": [
+        0.48708307375281545,
+        0.5174269615911831
+      ],
+      "accuracy_both_commit_rater_ci": [
+        0.48383008845372144,
+        0.5188987149935568
+      ]
+    }
+  },
+  "gate_pass": true,
+  "paper_values": {
+    "RoboReward-4B": [
+      0.591,
+      0.733,
+      0.844
+    ],
+    "RoboReward-8B": [
+      0.596,
+      0.75,
+      0.87
+    ],
+    "Cosmos-Reason2-8B": [
+      0.587,
+      0.667,
+      0.749
+    ],
+    "Qwen2.5-VL-7B": [
+      0.639,
+      0.706,
+      0.795
+    ],
+    "InternVL3-8B": [
+      0.438,
+      0.65,
+      0.761
+    ],
+    "SigLIP2-B/16": [
+      1.0,
+      0.432,
+      0.42
+    ],
+    "Qwen2.5-VL-72B": [
+      0.519,
+      0.711,
+      0.845
+    ]
+  },
+  "human_label_counts": {
+    "TIE": 371,
+    "A": 1101,
+    "B": 1081
+  },
+  "wilson_valid": {
+    "non_tie_rate": true,
+    "accuracy_ties_half": false,
+    "accuracy_both_commit": true
+  }
+}

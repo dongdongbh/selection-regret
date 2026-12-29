@@ -1,0 +1,143 @@
+{
+  "decision_rule": "gain only if CI of (ensemble tau - best judge tau) excludes zero AND top-1 flip rate does not rise above the best judge's",
+  "best_judge": "roboreward_4b",
+  "arms": {
+    "uniform6": {
+      "tau": 0.6190476190476191,
+      "ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "delta_vs_best": 0.0,
+      "delta_point": -0.19047619047619047,
+      "delta_ci": [
+        -0.28571428571428575,
+        0.380952380952381
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "top1_differs_point": 1,
+      "p_top1_differs": 0.7563,
+      "verdict": "NULL"
+    },
+    "uniform5": {
+      "tau": 0.7142857142857143,
+      "ci": [
+        0.3333333333333333,
+        0.9047619047619048
+      ],
+      "delta_vs_best": 0.09523809523809523,
+      "delta_point": -0.09523809523809523,
+      "delta_ci": [
+        -0.2857142857142857,
+        0.380952380952381
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "top1_differs_point": 1,
+      "p_top1_differs": 0.6883,
+      "verdict": "NULL"
+    },
+    "roboreward_4b": {
+      "tau": 0.8095238095238095,
+      "ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "delta_vs_best": 0.0,
+      "delta_point": 0.0,
+      "delta_ci": [
+        0.0,
+        0.0
+      ],
+      "top1": "pi0_fast_droid",
+      "top1_differs_point": 0,
+      "p_top1_differs": 0.6017,
+      "verdict": ""
+    },
+    "roboreward_8b": {
+      "tau": 0.7142857142857143,
+      "ci": [
+        0.3333333333333333,
+        0.9047619047619048
+      ],
+      "delta_vs_best": 0.0,
+      "delta_point": -0.09523809523809523,
+      "delta_ci": [
+        -0.28571428571428575,
+        0.380952380952381
+      ],
+      "top1": "pi0_fast_droid",
+      "top1_differs_point": 0,
+      "p_top1_differs": 0.5783,
+      "verdict": ""
+    },
+    "cosmos_reason2_8b": {
+      "tau": 0.6190476190476191,
+      "ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "delta_vs_best": 0.0,
+      "delta_point": -0.19047619047619047,
+      "delta_ci": [
+        -0.380952380952381,
+        0.380952380952381
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "top1_differs_point": 1,
+      "p_top1_differs": 0.7675,
+      "verdict": ""
+    },
+    "qwen25vl_7b": {
+      "tau": 0.7142857142857143,
+      "ci": [
+        0.3333333333333333,
+        0.9047619047619048
+      ],
+      "delta_vs_best": 0.09523809523809523,
+      "delta_point": -0.09523809523809523,
+      "delta_ci": [
+        -0.28571428571428575,
+        0.4761904761904762
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "top1_differs_point": 1,
+      "p_top1_differs": 0.6081,
+      "verdict": ""
+    },
+    "internvl3_8b": {
+      "tau": 0.7142857142857143,
+      "ci": [
+        0.23809523809523808,
+        0.9047619047619048
+      ],
+      "delta_vs_best": 0.0,
+      "delta_point": -0.09523809523809523,
+      "delta_ci": [
+        -0.380952380952381,
+        0.380952380952381
+      ],
+      "top1": "paligemma_diffusion_droid",
+      "top1_differs_point": 1,
+      "p_top1_differs": 0.795,
+      "verdict": ""
+    },
+    "siglip2_b16": {
+      "tau": -0.7142857142857143,
+      "ci": [
+        -0.9047619047619048,
+        -0.23809523809523808
+      ],
+      "delta_vs_best": -1.1428571428571428,
+      "delta_point": -1.5238095238095237,
+      "delta_ci": [
+        -1.619047619047619,
+        -0.6666666666666666
+      ],
+      "top1": "paligemma_binning_droid",
+      "top1_differs_point": 1,
+      "p_top1_differs": 1.0,
+      "verdict": ""
+    }
+  },
+  "human_top1_point": "pi0_fast_droid"
+}

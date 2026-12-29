@@ -1,0 +1,367 @@
+{
+  "shard_size": 64,
+  "n_shards": 40,
+  "index_digest": "7c0362437494fcb6460244f6f039645836e00479c56474e984e2b45d94494b93",
+  "shards": [
+    {
+      "k": 0,
+      "name": "shard-00000",
+      "start": 0,
+      "stop": 64,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/block_stack/act/eval_debug_task_cell_1_11h37m_26-jun-2026/ep000000",
+      "last_episode_id": "armnetbench/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000003"
+    },
+    {
+      "k": 1,
+      "name": "shard-00001",
+      "start": 64,
+      "stop": 128,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/block_stack/grootn1.7/eval_debug_task_cell_1_08h11m_29-jun-2026/ep000004",
+      "last_episode_id": "armnetbench/block_stack/pi0.5/eval_debug_task_cell_1_12h11m_29-jun-2026/ep000007"
+    },
+    {
+      "k": 2,
+      "name": "shard-00002",
+      "start": 128,
+      "stop": 192,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/block_stack/pi0.5/eval_debug_task_cell_1_12h11m_29-jun-2026/ep000008",
+      "last_episode_id": "armnetbench/block_stack/smolvla/eval_debug_task_cell_1_10h21m_26-jun-2026/ep000011"
+    },
+    {
+      "k": 3,
+      "name": "shard-00003",
+      "start": 192,
+      "stop": 256,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/block_stack/smolvla/eval_debug_task_cell_1_10h21m_26-jun-2026/ep000012",
+      "last_episode_id": "armnetbench/cable_clip/diffusion/eval_debug_task_cell_3_17h14m_18-jun-2026/ep000000"
+    },
+    {
+      "k": 4,
+      "name": "shard-00004",
+      "start": 256,
+      "stop": 320,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/cable_clip/diffusion/eval_debug_task_cell_3_17h14m_18-jun-2026/ep000001",
+      "last_episode_id": "armnetbench/cable_clip/molmoact2/eval_cable_clip_14h44m_08-jul-2026/ep000019"
+    },
+    {
+      "k": 5,
+      "name": "shard-00005",
+      "start": 320,
+      "stop": 384,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/cable_clip/molmoact2/eval_cable_clip_14h44m_08-jul-2026/ep000020",
+      "last_episode_id": "armnetbench/cable_clip/pi0/eval_debug_task_cell_3_11h02m_29-jun-2026/ep000013"
+    },
+    {
+      "k": 6,
+      "name": "shard-00006",
+      "start": 384,
+      "stop": 448,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/cable_clip/pi0/eval_debug_task_cell_3_11h02m_29-jun-2026/ep000014",
+      "last_episode_id": "armnetbench/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026/ep000027"
+    },
+    {
+      "k": 7,
+      "name": "shard-00007",
+      "start": 448,
+      "stop": 512,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/cable_unclip/act/eval_debug_task_cell_3_15h36m_26-jun-2026/ep000028",
+      "last_episode_id": "armnetbench/cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026/ep000001"
+    },
+    {
+      "k": 8,
+      "name": "shard-00008",
+      "start": 512,
+      "stop": 576,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/cable_unclip/molmoact2/eval_cable_unclip_15h42m_08-jul-2026/ep000002",
+      "last_episode_id": "armnetbench/cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026/ep000005"
+    },
+    {
+      "k": 9,
+      "name": "shard-00009",
+      "start": 576,
+      "stop": 640,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/cable_unclip/pi0/eval_debug_task_cell_3_07h53m_30-jun-2026/ep000006",
+      "last_episode_id": "armnetbench/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026/ep000009"
+    },
+    {
+      "k": 10,
+      "name": "shard-00010",
+      "start": 640,
+      "stop": 704,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/eye_drops_to_basket/act/eval_debug_task_cell_3_11h36m_26-jun-2026/ep000010",
+      "last_episode_id": "armnetbench/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026/ep000013"
+    },
+    {
+      "k": 11,
+      "name": "shard-00011",
+      "start": 704,
+      "stop": 768,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/eye_drops_to_basket/grootn1.7/eval_debug_task_cell_3_16h17m_27-jun-2026/ep000014",
+      "last_episode_id": "armnetbench/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026/ep000002"
+    },
+    {
+      "k": 12,
+      "name": "shard-00012",
+      "start": 768,
+      "stop": 832,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/eye_drops_to_basket/pi0.5/eval_debug_task_cell_3_15h28m_29-jun-2026/ep000003",
+      "last_episode_id": "armnetbench/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026/ep000021"
+    },
+    {
+      "k": 13,
+      "name": "shard-00013",
+      "start": 832,
+      "stop": 896,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/eye_drops_to_basket/smolvla/eval_debug_task_cell_3_09h27m_26-jun-2026/ep000022",
+      "last_episode_id": "armnetbench/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000025"
+    },
+    {
+      "k": 14,
+      "name": "shard-00014",
+      "start": 896,
+      "stop": 960,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/eye_drops_to_shelf/diffusion/eval_debug_task_cell_3_08h49m_25-jun-2026/ep000026",
+      "last_episode_id": "armnetbench/eye_drops_to_shelf/molmoact2/eval_eye_drops_to_shelf_13h01m_08-jul-2026/ep000017"
+    },
+    {
+      "k": 15,
+      "name": "shard-00015",
+      "start": 960,
+      "stop": 1024,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/eye_drops_to_shelf/pi0.5/eval_debug_task_cell_3_14h36m_29-jun-2026/ep000000",
+      "last_episode_id": "armnetbench/eye_drops_to_shelf/smolvla/eval_debug_task_cell_3_14h46m_26-jun-2026/ep000004"
+    },
+    {
+      "k": 16,
+      "name": "shard-00016",
+      "start": 1024,
+      "stop": 1088,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/eye_drops_to_shelf/smolvla/eval_debug_task_cell_3_14h46m_26-jun-2026/ep000005",
+      "last_episode_id": "armnetbench/fold_tea_towel/diffusion/eval_debug_task_cell_8_08h48m_25-jun-2026/ep000008"
+    },
+    {
+      "k": 17,
+      "name": "shard-00017",
+      "start": 1088,
+      "stop": 1152,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/fold_tea_towel/diffusion/eval_debug_task_cell_8_08h48m_25-jun-2026/ep000009",
+      "last_episode_id": "armnetbench/fold_tea_towel/molmoact2/eval_fold_tea_towel_13h52m_08-jul-2026/ep000012"
+    },
+    {
+      "k": 18,
+      "name": "shard-00018",
+      "start": 1152,
+      "stop": 1216,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/fold_tea_towel/molmoact2/eval_fold_tea_towel_13h52m_08-jul-2026/ep000013",
+      "last_episode_id": "armnetbench/fold_tea_towel/pi0/eval_debug_task_cell_8_12h19m_29-jun-2026/ep000016"
+    },
+    {
+      "k": 19,
+      "name": "shard-00019",
+      "start": 1216,
+      "stop": 1280,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/fold_tea_towel/pi0/eval_debug_task_cell_8_12h19m_29-jun-2026/ep000017",
+      "last_episode_id": "armnetbench/insert_candle/act/eval_debug_task_cell_8_12h07m_26-jun-2026/ep000020"
+    },
+    {
+      "k": 20,
+      "name": "shard-00020",
+      "start": 1280,
+      "stop": 1344,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/insert_candle/act/eval_debug_task_cell_8_12h07m_26-jun-2026/ep000021",
+      "last_episode_id": "armnetbench/insert_candle/grootn1.7/eval_debug_task_cell_8_13h45m_27-jun-2026/ep000024"
+    },
+    {
+      "k": 21,
+      "name": "shard-00021",
+      "start": 1344,
+      "stop": 1408,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/insert_candle/grootn1.7/eval_debug_task_cell_8_13h45m_27-jun-2026/ep000025",
+      "last_episode_id": "armnetbench/insert_candle/pi0.5/eval_debug_task_cell_8_10h40m_29-jun-2026/ep000028"
+    },
+    {
+      "k": 22,
+      "name": "shard-00022",
+      "start": 1408,
+      "stop": 1472,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/insert_candle/pi0.5/eval_debug_task_cell_8_10h40m_29-jun-2026/ep000029",
+      "last_episode_id": "armnetbench/open_lamp_door/act/eval_debug_task_cell_8_09h16m_30-jun-2026/ep000002"
+    },
+    {
+      "k": 23,
+      "name": "shard-00023",
+      "start": 1472,
+      "stop": 1536,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/open_lamp_door/act/eval_debug_task_cell_8_09h16m_30-jun-2026/ep000003",
+      "last_episode_id": "armnetbench/open_lamp_door/grootn1.7/eval_debug_task_cell_8_13h19m_27-jun-2026/ep000006"
+    },
+    {
+      "k": 24,
+      "name": "shard-00024",
+      "start": 1536,
+      "stop": 1600,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/open_lamp_door/grootn1.7/eval_debug_task_cell_8_13h19m_27-jun-2026/ep000007",
+      "last_episode_id": "armnetbench/open_lamp_door/pi0.5/eval_debug_task_cell_8_08h19m_30-jun-2026/ep000010"
+    },
+    {
+      "k": 25,
+      "name": "shard-00025",
+      "start": 1600,
+      "stop": 1664,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/open_lamp_door/pi0.5/eval_debug_task_cell_8_08h19m_30-jun-2026/ep000011",
+      "last_episode_id": "armnetbench/open_lamp_door/smolvla/eval_debug_task_cell_8_10h50m_24-jun-2026/ep000014"
+    },
+    {
+      "k": 26,
+      "name": "shard-00026",
+      "start": 1664,
+      "stop": 1728,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/open_lamp_door/smolvla/eval_debug_task_cell_8_10h50m_24-jun-2026/ep000015",
+      "last_episode_id": "armnetbench/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026/ep000003"
+    },
+    {
+      "k": 27,
+      "name": "shard-00027",
+      "start": 1728,
+      "stop": 1792,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/ring_insert/diffusion/eval_debug_task_cell_1_09h36m_24-jun-2026/ep000004",
+      "last_episode_id": "armnetbench/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026/ep000022"
+    },
+    {
+      "k": 28,
+      "name": "shard-00028",
+      "start": 1792,
+      "stop": 1856,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/ring_insert/molmoact2/eval_ring_insert_15h18m_08-jul-2026/ep000023",
+      "last_episode_id": "armnetbench/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026/ep000011"
+    },
+    {
+      "k": 29,
+      "name": "shard-00029",
+      "start": 1856,
+      "stop": 1920,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/ring_insert/pi0/eval_debug_task_cell_1_09h09m_30-jun-2026/ep000012",
+      "last_episode_id": "armnetbench/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000000"
+    },
+    {
+      "k": 30,
+      "name": "shard-00030",
+      "start": 1920,
+      "stop": 1984,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/tool_insert/diffusion/eval_debug_task_cell_1_08h49m_25-jun-2026/ep000001",
+      "last_episode_id": "armnetbench/tool_insert/molmoact2/eval_tool_insert_13h21m_08-jul-2026/ep000004"
+    },
+    {
+      "k": 31,
+      "name": "shard-00031",
+      "start": 1984,
+      "stop": 2048,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/tool_insert/molmoact2/eval_tool_insert_13h21m_08-jul-2026/ep000005",
+      "last_episode_id": "armnetbench/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000008"
+    },
+    {
+      "k": 32,
+      "name": "shard-00032",
+      "start": 2048,
+      "stop": 2112,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/tool_insert/pi0/eval_debug_task_cell_1_14h26m_29-jun-2026/ep000009",
+      "last_episode_id": "armnetbench/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026/ep000012"
+    },
+    {
+      "k": 33,
+      "name": "shard-00033",
+      "start": 2112,
+      "stop": 2176,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/tool_removal/act/eval_debug_task_cell_1_15h48m_26-jun-2026/ep000013",
+      "last_episode_id": "armnetbench/tool_removal/grootn1.7/eval_debug_task_cell_1_13h20m_27-jun-2026/ep000016"
+    },
+    {
+      "k": 34,
+      "name": "shard-00034",
+      "start": 2176,
+      "stop": 2240,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/tool_removal/grootn1.7/eval_debug_task_cell_1_13h20m_27-jun-2026/ep000017",
+      "last_episode_id": "armnetbench/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026/ep000005"
+    },
+    {
+      "k": 35,
+      "name": "shard-00035",
+      "start": 2240,
+      "stop": 2304,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/tool_removal/pi0.5/eval_debug_task_cell_1_08h09m_30-jun-2026/ep000006",
+      "last_episode_id": "armnetbench/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000024"
+    },
+    {
+      "k": 36,
+      "name": "shard-00036",
+      "start": 2304,
+      "stop": 2368,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/tool_removal/smolvla/eval_debug_task_cell_1_09h27m_26-jun-2026/ep000025",
+      "last_episode_id": "armnetbench/transfer_cube/diffusion/eval_debug_task_cell_8_15h13m_25-jun-2026/ep000013"
+    },
+    {
+      "k": 37,
+      "name": "shard-00037",
+      "start": 2368,
+      "stop": 2432,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/transfer_cube/diffusion/eval_debug_task_cell_8_15h13m_25-jun-2026/ep000014",
+      "last_episode_id": "armnetbench/transfer_cube/pi0.5/eval_debug_task_cell_8_15h02m_29-jun-2026/ep000002"
+    },
+    {
+      "k": 38,
+      "name": "shard-00038",
+      "start": 2432,
+      "stop": 2496,
+      "n_episodes": 64,
+      "first_episode_id": "armnetbench/transfer_cube/pi0.5/eval_debug_task_cell_8_15h02m_29-jun-2026/ep000003",
+      "last_episode_id": "armnetbench/transfer_cube/smolvla/eval_debug_task_cell_8_09h26m_26-jun-2026/ep000007"
+    },
+    {
+      "k": 39,
+      "name": "shard-00039",
+      "start": 2496,
+      "stop": 2518,
+      "n_episodes": 22,
+      "first_episode_id": "armnetbench/transfer_cube/smolvla/eval_debug_task_cell_8_09h26m_26-jun-2026/ep000008",
+      "last_episode_id": "armnetbench/transfer_cube/smolvla/eval_debug_task_cell_8_09h41m_26-jun-2026/ep000012"
+    }
+  ]
+}

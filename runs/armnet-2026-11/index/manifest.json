@@ -1,0 +1,116 @@
+{
+  "inputs": [
+    {
+      "path": "so101/train-00000-of-00001.parquet",
+      "sha256": "0c249334caef8506ee4d15b5ea4d7b52ecc6afa7662010eadeff5d88d0dfc320"
+    },
+    {
+      "path": "bimanual_so101/train-00000-of-00001.parquet",
+      "sha256": "e147be28c0b6a06ffe54ff3f4bbe37135f749c545cbb26516d4702da3c0fd6b0"
+    }
+  ],
+  "config": {
+    "command": "robojudge.datasets.armnet index",
+    "dataset_repo": "armnet/armnetbench_v01_robometer",
+    "dataset_revision": "087b1d4f42a4e2df4ca79a191a943a4f756865e7",
+    "dataset_root": "<data>/armnetbench_v01",
+    "view": "top",
+    "shard_size": 64,
+    "episode_definition": "one policy rollout of the ArmnetBench v0.1 benchmark (teleoperated demos and extra runs excluded)",
+    "extra_runs_rule": {
+      "cable_clip/act": [
+        [
+          "eval_debug_task_cell_3_14h57m_18-jun-2026",
+          null,
+          null
+        ],
+        [
+          "eval_debug_task_cell_3_15h30m_18-jun-2026",
+          null,
+          null
+        ]
+      ],
+      "eye_drops_to_shelf/act": [
+        [
+          "eval_debug_task_cell_3_09h39m_25-jun-2026",
+          null,
+          null
+        ]
+      ],
+      "fold_tea_towel/act": [
+        [
+          "eval_debug_task_cell_8_09h39m_25-jun-2026",
+          null,
+          null
+        ]
+      ],
+      "tool_insert/act": [
+        [
+          "eval_debug_task_cell_1_09h40m_25-jun-2026",
+          null,
+          null
+        ]
+      ],
+      "eye_drops_to_shelf/smolvla": [
+        [
+          "eval_debug_task_cell_3_14h07m_24-jun-2026",
+          null,
+          null
+        ]
+      ],
+      "fold_tea_towel/smolvla": [
+        [
+          "eval_debug_task_cell_8_14h38m_24-jun-2026",
+          null,
+          null
+        ]
+      ],
+      "tool_insert/smolvla": [
+        [
+          "eval_debug_task_cell_1_14h07m_24-jun-2026",
+          null,
+          null
+        ]
+      ],
+      "ring_insert/smolvla": [
+        [
+          "eval_debug_task_cell_1_10h35m_24-jun-2026",
+          15,
+          29
+        ]
+      ],
+      "block_stack/smolvla": [
+        [
+          "eval_debug_task_cell_1_10h00m_26-jun-2026",
+          null,
+          null
+        ]
+      ],
+      "*/molmoact2": "source startswith eval_debug_task_cell_"
+    }
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-11-07T23:05:28Z",
+  "row_counts": {
+    "rows": 11154,
+    "episodes_in_release": 3718,
+    "teleoperated": 600,
+    "extra_runs": 600,
+    "benchmark": 2518,
+    "view_chosen": {
+      "top": 2518
+    },
+    "episodes_per_policy": {
+      "act": 360,
+      "diffusion": 360,
+      "grootn1.7": 360,
+      "molmoact2": 360,
+      "pi0": 359,
+      "pi0.5": 359,
+      "smolvla": 360
+    },
+    "tasks": 12,
+    "n_shards": 40,
+    "index_digest": "7c0362437494fcb6460244f6f039645836e00479c56474e984e2b45d94494b93"
+  }
+}

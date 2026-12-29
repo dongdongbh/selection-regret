@@ -1,0 +1,252 @@
+{
+ "source": "<robojudge>/runs/review3-2026-09-22/c5/c5_coefficient_table.csv",
+ "rows": 82,
+ "rule": "zero-compatible = Fisher-z 95% interval contains 0, or two-sided exact permutation p > 0.05 (the paper's protocol)",
+ "all_36": {
+  "label": "all nine papers",
+  "policy_level": 36,
+  "zero_compatible": 25,
+  "excludes_zero": 11,
+  "fisher_intervals": 25,
+  "fisher_intervals_contain_zero": 15,
+  "permutation_tests": 11,
+  "permutation_p_gt_0_05": 10,
+  "median_interval_width": 1.064,
+  "papers": [
+   "PolaRiS",
+   "RoboWorld",
+   "SimRealRecipe",
+   "WorldEval"
+  ]
+ },
+ "abstract_wording_check": {
+  "abstract_says": "25 have a 95% interval that includes zero",
+  "true_split": "15 of 25 intervals contain zero, plus 10 of 11 permutation tests with p > 0.05 = 25 of 36"
+ },
+ "dominant_study": "SimRealRecipe",
+ "without_dominant": {
+  "label": "without SimRealRecipe",
+  "policy_level": 14,
+  "zero_compatible": 5,
+  "excludes_zero": 9,
+  "fisher_intervals": 14,
+  "fisher_intervals_contain_zero": 5,
+  "permutation_tests": 0,
+  "permutation_p_gt_0_05": 0,
+  "median_interval_width": 0.648,
+  "papers": [
+   "PolaRiS",
+   "RoboWorld",
+   "WorldEval"
+  ]
+ },
+ "without_dominant_all_classes": {
+  "coefficients": 48,
+  "policy_level": 14,
+  "approximation": 17,
+  "no_interval": 17,
+  "policy_level_excludes_zero": 9
+ },
+ "leave_one_out_each": {
+  "PolaRiS": {
+   "label": "without PolaRiS",
+   "policy_level": 35,
+   "zero_compatible": 25,
+   "excludes_zero": 10,
+   "fisher_intervals": 24,
+   "fisher_intervals_contain_zero": 15,
+   "permutation_tests": 11,
+   "permutation_p_gt_0_05": 10,
+   "median_interval_width": 1.077,
+   "papers": [
+    "RoboWorld",
+    "SimRealRecipe",
+    "WorldEval"
+   ]
+  },
+  "RoboWorld": {
+   "label": "without RoboWorld",
+   "policy_level": 29,
+   "zero_compatible": 25,
+   "excludes_zero": 4,
+   "fisher_intervals": 18,
+   "fisher_intervals_contain_zero": 15,
+   "permutation_tests": 11,
+   "permutation_p_gt_0_05": 10,
+   "median_interval_width": 1.438,
+   "papers": [
+    "PolaRiS",
+    "SimRealRecipe",
+    "WorldEval"
+   ]
+  },
+  "SimRealRecipe": {
+   "label": "without SimRealRecipe",
+   "policy_level": 14,
+   "zero_compatible": 5,
+   "excludes_zero": 9,
+   "fisher_intervals": 14,
+   "fisher_intervals_contain_zero": 5,
+   "permutation_tests": 0,
+   "permutation_p_gt_0_05": 0,
+   "median_interval_width": 0.648,
+   "papers": [
+    "PolaRiS",
+    "RoboWorld",
+    "WorldEval"
+   ]
+  },
+  "WorldEval": {
+   "label": "without WorldEval",
+   "policy_level": 30,
+   "zero_compatible": 20,
+   "excludes_zero": 10,
+   "fisher_intervals": 19,
+   "fisher_intervals_contain_zero": 10,
+   "permutation_tests": 11,
+   "permutation_p_gt_0_05": 10,
+   "median_interval_width": 0.993,
+   "papers": [
+    "PolaRiS",
+    "RoboWorld",
+    "SimRealRecipe"
+   ]
+  }
+ },
+ "per_paper": {
+  "GigaWorld-1": {
+   "coefficients": 1,
+   "policy_level": 0,
+   "approximation": 0,
+   "no_interval": 1,
+   "policy_level_zero_compatible": 0,
+   "policy_level_excludes_zero": 0,
+   "policy_level_by_test": {},
+   "has_any_policy_level": false,
+   "has_any_significant_policy_level": false
+  },
+  "PiL-World": {
+   "coefficients": 1,
+   "policy_level": 0,
+   "approximation": 0,
+   "no_interval": 1,
+   "policy_level_zero_compatible": 0,
+   "policy_level_excludes_zero": 0,
+   "policy_level_by_test": {},
+   "has_any_policy_level": false,
+   "has_any_significant_policy_level": false
+  },
+  "PolaRiS": {
+   "coefficients": 2,
+   "policy_level": 1,
+   "approximation": 1,
+   "no_interval": 0,
+   "policy_level_zero_compatible": 0,
+   "policy_level_excludes_zero": 1,
+   "policy_level_by_test": {
+    "interval": 1
+   },
+   "has_any_policy_level": true,
+   "has_any_significant_policy_level": true
+  },
+  "RoboWorld": {
+   "coefficients": 7,
+   "policy_level": 7,
+   "approximation": 0,
+   "no_interval": 0,
+   "policy_level_zero_compatible": 0,
+   "policy_level_excludes_zero": 7,
+   "policy_level_by_test": {
+    "interval": 7
+   },
+   "has_any_policy_level": true,
+   "has_any_significant_policy_level": true
+  },
+  "SC3-Eval": {
+   "coefficients": 21,
+   "policy_level": 0,
+   "approximation": 13,
+   "no_interval": 8,
+   "policy_level_zero_compatible": 0,
+   "policy_level_excludes_zero": 0,
+   "policy_level_by_test": {},
+   "has_any_policy_level": false,
+   "has_any_significant_policy_level": false
+  },
+  "SimRealRecipe": {
+   "coefficients": 34,
+   "policy_level": 22,
+   "approximation": 8,
+   "no_interval": 4,
+   "policy_level_zero_compatible": 20,
+   "policy_level_excludes_zero": 2,
+   "policy_level_by_test": {
+    "permutation": 11,
+    "interval": 11
+   },
+   "has_any_policy_level": true,
+   "has_any_significant_policy_level": true
+  },
+  "WorldEval": {
+   "coefficients": 11,
+   "policy_level": 6,
+   "approximation": 2,
+   "no_interval": 3,
+   "policy_level_zero_compatible": 5,
+   "policy_level_excludes_zero": 1,
+   "policy_level_by_test": {
+    "interval": 6
+   },
+   "has_any_policy_level": true,
+   "has_any_significant_policy_level": true
+  },
+  "WorldGym": {
+   "coefficients": 1,
+   "policy_level": 0,
+   "approximation": 1,
+   "no_interval": 0,
+   "policy_level_zero_compatible": 0,
+   "policy_level_excludes_zero": 0,
+   "policy_level_by_test": {},
+   "has_any_policy_level": false,
+   "has_any_significant_policy_level": false
+  },
+  "dWorldEval": {
+   "coefficients": 4,
+   "policy_level": 0,
+   "approximation": 0,
+   "no_interval": 4,
+   "policy_level_zero_compatible": 0,
+   "policy_level_excludes_zero": 0,
+   "policy_level_by_test": {},
+   "has_any_policy_level": false,
+   "has_any_significant_policy_level": false
+  }
+ },
+ "equal_paper_weight": {
+  "papers": 9,
+  "no_policy_level_coefficient": [
+   "GigaWorld-1",
+   "PiL-World",
+   "SC3-Eval",
+   "WorldGym",
+   "dWorldEval"
+  ],
+  "no_significant_policy_level": [
+   "GigaWorld-1",
+   "PiL-World",
+   "SC3-Eval",
+   "WorldGym",
+   "dWorldEval"
+  ],
+  "all_policy_level_significant": [
+   "PolaRiS",
+   "RoboWorld"
+  ],
+  "mixed": [
+   "SimRealRecipe",
+   "WorldEval"
+  ]
+ },
+ "computed_at": "2026-11-07 17:08:35"
+}

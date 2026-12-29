@@ -1,0 +1,812 @@
+{
+  "seed": 20260802,
+  "n_bootstrap": 10000,
+  "aggregate_recount": {
+    "paper_as_printed": {
+      "coefficients": 82,
+      "admit_an_interval": 74,
+      "compatible_with_zero": 40,
+      "median_interval_width": 1.031,
+      "median_n_eff": 5.0,
+      "reclassified_as_not_a_correlation": 0,
+      "sample_sizes_corrected": 0
+    },
+    "corrected": {
+      "coefficients": 82,
+      "admit_an_interval": 51,
+      "compatible_with_zero": 33,
+      "median_interval_width": 1.343,
+      "median_n_eff": 5.0,
+      "reclassified_as_not_a_correlation": 16,
+      "sample_sizes_corrected": 18
+    },
+    "changed_rows": [
+      {
+        "label": "WorldEval vs real, task average (HEADLINE)",
+        "r": 0.942,
+        "n_old": 4,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of 3 per-task Pearson r",
+        "old_interval": "[-0.202, +0.999] (width 1.200)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "Real-to-Sim baseline, task average",
+        "r": 0.411,
+        "n_old": 4,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of 3 per-task Pearson r",
+        "old_interval": "[-0.909, +0.984] (width 1.893)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "SC3-Eval InD offline",
+        "r": 0.959,
+        "n_old": 7,
+        "n_new": 4,
+        "old_interval": "[+0.741, +0.994] (width 0.253)",
+        "new_interval": "[-0.027, +0.999] (width 1.026)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "SC3-Eval InD online",
+        "r": 0.984,
+        "n_old": 7,
+        "n_new": 4,
+        "old_interval": "[+0.892, +0.998] (width 0.106)",
+        "new_interval": "[+0.422, +1.000] (width 0.578)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "SC3-Eval OOD offline",
+        "r": 0.962,
+        "n_old": 7,
+        "n_new": 3,
+        "old_interval": "[+0.758, +0.995] (width 0.236)",
+        "new_interval": "UNDEFINED (n<4)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "SC3-Eval OOD online",
+        "r": 0.87,
+        "n_old": 7,
+        "n_new": 3,
+        "old_interval": "[+0.339, +0.981] (width 0.641)",
+        "new_interval": "UNDEFINED (n<4)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "Ctrl-World baseline InD offline",
+        "r": 0.878,
+        "n_old": 7,
+        "n_new": 4,
+        "old_interval": "[+0.369, +0.982] (width 0.613)",
+        "new_interval": "[-0.532, +0.997] (width 1.529)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "Ctrl-World baseline InD online",
+        "r": 0.871,
+        "n_old": 7,
+        "n_new": 4,
+        "old_interval": "[+0.343, +0.981] (width 0.638)",
+        "new_interval": "[-0.553, +0.997] (width 1.550)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "Ctrl-World baseline OOD offline",
+        "r": 0.821,
+        "n_old": 7,
+        "n_new": 3,
+        "old_interval": "[+0.178, +0.973] (width 0.795)",
+        "new_interval": "UNDEFINED (n<4)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "Ctrl-World baseline OOD online",
+        "r": 0.832,
+        "n_old": 7,
+        "n_new": 3,
+        "old_interval": "[+0.211, +0.974] (width 0.763)",
+        "new_interval": "UNDEFINED (n<4)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "IRASim baseline InD offline",
+        "r": 0.773,
+        "n_old": 7,
+        "n_new": 4,
+        "old_interval": "[+0.048, +0.965] (width 0.917)",
+        "new_interval": "[-0.732, +0.995] (width 1.727)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "IRASim baseline InD online",
+        "r": 0.73,
+        "n_old": 7,
+        "n_new": 4,
+        "old_interval": "[-0.051, +0.957] (width 1.008)",
+        "new_interval": "[-0.774, +0.994] (width 1.768)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "IRASim baseline OOD offline",
+        "r": 0.7,
+        "n_old": 7,
+        "n_new": 3,
+        "old_interval": "[-0.112, +0.951] (width 1.064)",
+        "new_interval": "UNDEFINED (n<4)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "IRASim baseline OOD online",
+        "r": 0.663,
+        "n_old": 7,
+        "n_new": 3,
+        "old_interval": "[-0.180, +0.944] (width 1.124)",
+        "new_interval": "UNDEFINED (n<4)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "Cosmos-Predict 2.5 InD offline",
+        "r": 0.807,
+        "n_old": 7,
+        "n_new": 4,
+        "old_interval": "[+0.138, +0.970] (width 0.833)",
+        "new_interval": "[-0.687, +0.996] (width 1.682)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "Cosmos-Predict 2.5 InD online",
+        "r": 0.897,
+        "n_old": 7,
+        "n_new": 4,
+        "old_interval": "[+0.444, +0.985] (width 0.541)",
+        "new_interval": "[-0.465, +0.998] (width 1.463)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "Cosmos-Predict 2.5 OOD offline",
+        "r": 0.808,
+        "n_old": 7,
+        "n_new": 3,
+        "old_interval": "[+0.140, +0.971] (width 0.830)",
+        "new_interval": "UNDEFINED (n<4)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "Cosmos-Predict 2.5 OOD online",
+        "r": 0.871,
+        "n_old": 7,
+        "n_new": 3,
+        "old_interval": "[+0.343, +0.981] (width 0.638)",
+        "new_interval": "UNDEFINED (n<4)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "PolaRiS real-to-sim, average over environments (HEADLINE 0.9)",
+        "r": 0.9,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of 6 per-environment Pearson r",
+        "old_interval": "[+0.086, +0.993] (width 0.907)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "PolaRiS vs RoboArena scores (HEADLINE 0.98)",
+        "r": 0.98,
+        "n_old": 5,
+        "n_new": 4,
+        "old_interval": "[+0.722, +0.999] (width 0.277)",
+        "new_interval": "[+0.325, +1.000] (width 0.674)",
+        "verdict": "sample size corrected"
+      },
+      {
+        "label": "VLA-Arena Avg (Spearman rho)",
+        "r": 0.575,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of the per-dimension correlations in the same column",
+        "old_interval": "[-0.672, +0.972] (width 1.644)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "VLA-Arena Avg (Pearson r)",
+        "r": 0.725,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of the per-dimension correlations in the same column",
+        "old_interval": "[-0.436, +0.980] (width 1.417)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "SIMPLER Avg (Spearman rho)",
+        "r": 0.4,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of the per-dimension correlations in the same column",
+        "old_interval": "[-0.780, +0.956] (width 1.736)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "SIMPLER Avg (Pearson r)",
+        "r": 0.402,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of the per-dimension correlations in the same column",
+        "old_interval": "[-0.744, +0.948] (width 1.692)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "REALM Avg (Spearman rho)",
+        "r": 0.7,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of the per-dimension correlations in the same column",
+        "old_interval": "[-0.538, +0.981] (width 1.520)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "REALM Avg (Pearson r)",
+        "r": 0.785,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of the per-dimension correlations in the same column",
+        "old_interval": "[-0.316, +0.985] (width 1.301)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "policy-ranking rho BEFORE post-training (HEADLINE 0.700)",
+        "r": 0.7,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 equals REALM Avg. rho, a mean of 4 per-dimension Spearman rho",
+        "old_interval": "[-0.538, +0.981] (width 1.520)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "policy-ranking rho AFTER post-training (HEADLINE 0.875)",
+        "r": 0.875,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 mean of 4 per-dimension Spearman rho after fine-tuning",
+        "old_interval": "[-0.115, +0.993] (width 1.107)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "sensitivity rho before post-training",
+        "r": 0.924,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 unit of analysis never stated",
+        "old_interval": "[+0.146, +0.996] (width 0.850)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "sensitivity rho after post-training",
+        "r": 0.955,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 unit of analysis never stated",
+        "old_interval": "[+0.394, +0.998] (width 0.603)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "sensitivity r before post-training",
+        "r": 0.875,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 unit of analysis never stated",
+        "old_interval": "[-0.032, +0.992] (width 1.024)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "sensitivity r after post-training",
+        "r": 0.97,
+        "n_old": 5,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 unit of analysis never stated",
+        "old_interval": "[+0.608, +0.998] (width 0.390)",
+        "new_interval": "sensitivity approximation only"
+      },
+      {
+        "label": "submitted metric vs human score",
+        "r": 0.7574,
+        "n_old": null,
+        "verdict": "NOT AN ORDINARY CORRELATION \u2014 VLM-vs-human agreement over 5,000+ videos, not a policy-ranking correlation",
+        "old_interval": "UNDEFINED (n<4)",
+        "new_interval": "sensitivity approximation only"
+      }
+    ]
+  },
+  "worldgym": {
+    "r_recomputed_51_points": 0.7847863229087225,
+    "r_published": 0.78,
+    "mean_success_real_pct": {
+      "RT-1-X": 18.53,
+      "Octo": 20.0,
+      "OpenVLA": 70.59
+    },
+    "mean_success_worldgym_pct": {
+      "RT-1-X": 15.59,
+      "Octo": 23.82,
+      "OpenVLA": 67.35
+    },
+    "published_means_real_pct": {
+      "RT-1-X": 18.5,
+      "Octo": 20.0,
+      "OpenVLA": 70.6
+    },
+    "published_means_worldgym_pct": {
+      "RT-1-X": 15.5,
+      "Octo": 23.82,
+      "OpenVLA": 67.4
+    },
+    "task_cluster_bootstrap": {
+      "n_clusters": 17,
+      "draws": 10000,
+      "median": 0.7915167568089172,
+      "ci95": [
+        0.681040166693021,
+        0.8696437435875328
+      ]
+    },
+    "policy_cluster_bootstrap_UNUSABLE": {
+      "n_clusters": 3,
+      "draws": 10000,
+      "ci95": [
+        0.4419465169077668,
+        0.8210120903923749
+      ],
+      "note": "3 clusters; reported only to show it is unusable"
+    },
+    "naive_fisher_n51_INVALID": {
+      "lo": 0.6497204942353433,
+      "hi": 0.8718181396928717,
+      "width": 0.22209764545752841,
+      "degenerate": false
+    },
+    "fisher_at_policy_n3": "UNDEFINED (n<4)",
+    "per_policy_over_17_tasks": {
+      "RT-1-X": {
+        "r": 0.5157856461400077,
+        "n": 17,
+        "fisher": {
+          "lo": 0.04672428125347536,
+          "hi": 0.7984795976773789,
+          "width": 0.7517553164239035,
+          "degenerate": false
+        }
+      },
+      "Octo": {
+        "r": 0.4667932198094668,
+        "n": 17,
+        "fisher": {
+          "lo": -0.017858255068325946,
+          "hi": 0.7738219612814038,
+          "width": 0.7916802163497297,
+          "degenerate": false
+        }
+      },
+      "OpenVLA": {
+        "r": 0.4419465169077669,
+        "n": 17,
+        "fisher": {
+          "lo": -0.04913559742209445,
+          "hi": 0.7609506859815584,
+          "width": 0.8100862834036529,
+          "degenerate": false
+        }
+      }
+    }
+  },
+  "simrealrecipe_spearman": {
+    "cells": {
+      "VLA-Arena / Vision": {
+        "published_rho": 0.0,
+        "recomputed_rho": 0.0,
+        "matches": true,
+        "exact_permutation_p_two_sided": 1.0,
+        "bonett_wright_fisher_n5": "[-0.899, +0.899] (width 1.799)"
+      },
+      "VLA-Arena / Layout": {
+        "published_rho": 0.8,
+        "recomputed_rho": 0.8,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.1333,
+        "bonett_wright_fisher_n5": "[-0.354, +0.988] (width 1.343)"
+      },
+      "VLA-Arena / Language": {
+        "published_rho": 1.0,
+        "recomputed_rho": 1.0,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.0167,
+        "bonett_wright_fisher_n5": "DEGENERATE (|r|=1)"
+      },
+      "VLA-Arena / Behavior": {
+        "published_rho": 0.5,
+        "recomputed_rho": 0.5,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.45,
+        "bonett_wright_fisher_n5": "[-0.726, +0.965] (width 1.691)"
+      },
+      "SIMPLER / Vision": {
+        "published_rho": 0.7,
+        "recomputed_rho": 0.7,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.2333,
+        "bonett_wright_fisher_n5": "[-0.538, +0.981] (width 1.520)"
+      },
+      "SIMPLER / Layout": {
+        "published_rho": 0.3,
+        "recomputed_rho": 0.3,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.6833,
+        "bonett_wright_fisher_n5": "[-0.821, +0.945] (width 1.765)"
+      },
+      "SIMPLER / Language": {
+        "published_rho": 0.2,
+        "recomputed_rho": 0.2,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.7833,
+        "bonett_wright_fisher_n5": "[-0.853, +0.932] (width 1.785)"
+      },
+      "REALM / Vision": {
+        "published_rho": 0.6,
+        "recomputed_rho": 0.6,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.35,
+        "bonett_wright_fisher_n5": "[-0.650, +0.974] (width 1.624)"
+      },
+      "REALM / Layout": {
+        "published_rho": 0.9,
+        "recomputed_rho": 0.9,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.0833,
+        "bonett_wright_fisher_n5": "[+0.003, +0.994] (width 0.991)"
+      },
+      "REALM / Language": {
+        "published_rho": 0.6,
+        "recomputed_rho": 0.6,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.35,
+        "bonett_wright_fisher_n5": "[-0.650, +0.974] (width 1.624)"
+      },
+      "REALM / Behavior": {
+        "published_rho": 0.7,
+        "recomputed_rho": 0.7,
+        "matches": true,
+        "exact_permutation_p_two_sided": 0.2333,
+        "bonett_wright_fisher_n5": "[-0.538, +0.981] (width 1.520)"
+      }
+    },
+    "attainable_rho_values_at_n5": [
+      -1.0,
+      -0.9,
+      -0.8,
+      -0.7,
+      -0.6,
+      -0.5,
+      -0.4,
+      -0.3,
+      -0.2,
+      -0.1,
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "rho_resolution_at_n5": 0.05
+  },
+  "simrealrecipe_sensitivity": {
+    "REALM_vs_real_pearson_over_4_dims": 0.9603,
+    "REALM_vs_real_spearman_over_4_dims": 1.0,
+    "published_Table4_Original_sens_rho": 0.924,
+    "published_Table4_Original_sens_r": 0.875,
+    "verdict": "does NOT reproduce from Table 3; the unit behind Sens. rho/r is unstated"
+  },
+  "worldeval": {
+    "headline_0942_is": "the unweighted mean of the three per-task Pearson r (0.958+0.887+0.980)/3 = 0.94167 -> printed 0.942",
+    "arithmetic_check": 0.94167,
+    "paper_current_interval_for_0942": "[-0.202, +0.999] (width 1.200)",
+    "valid_per_task_intervals": {
+      "Place Cup": {
+        "r": 0.958,
+        "n": 4,
+        "fisher": "[-0.039, +0.999] (width 1.038)"
+      },
+      "Strike Block": {
+        "r": 0.887,
+        "n": 4,
+        "fisher": "[-0.502, +0.998] (width 1.500)"
+      },
+      "Handover Block": {
+        "r": 0.98,
+        "n": 4,
+        "fisher": "[+0.325, +1.000] (width 0.674)"
+      }
+    },
+    "valid_per_task_intervals_real_to_sim": {
+      "Place Cup": {
+        "r": 0.328,
+        "n": 4,
+        "fisher": "[-0.925, +0.980] (width 1.905)"
+      },
+      "Strike Block": {
+        "r": 0.442,
+        "n": 4,
+        "fisher": "[-0.902, +0.985] (width 1.887)"
+      },
+      "Handover Block": {
+        "r": 0.465,
+        "n": 4,
+        "fisher": "[-0.897, +0.986] (width 1.883)"
+      }
+    },
+    "headline_sensitivity": {
+      "label": "WorldEval task-average 0.942",
+      "k_coefficients": 3,
+      "n_each": 4,
+      "mean_of_r": 0.9417,
+      "back_transformed_mean_z": 0.9541,
+      "sensitivity_ci95": [
+        0.6315,
+        0.9951
+      ],
+      "assumption": "the k task correlations are independent \u2014 FALSE, they share the same policies; this interval is too narrow"
+    },
+    "r2s_sensitivity": {
+      "label": "WorldEval real-to-sim average 0.411",
+      "k_coefficients": 3,
+      "n_each": 4,
+      "mean_of_r": 0.4117,
+      "back_transformed_mean_z": 0.4134,
+      "sensitivity_ci95": [
+        -0.5992,
+        0.9172
+      ],
+      "assumption": "the k task correlations are independent \u2014 FALSE, they share the same policies; this interval is too narrow"
+    }
+  },
+  "polaris": {
+    "policies_named_in_paper": [
+      "pi0",
+      "pi0-FAST",
+      "PaliGemma-binning",
+      "pi0.5"
+    ],
+    "n_policies": 4,
+    "audit_table_said": 5,
+    "headline_0_90_is": "an average Pearson r over 6 paired environments, each computed on 4 policies (lines 76-79, 393-394, 429-431)",
+    "worst_case_env_r_printed": 0.81,
+    "valid_interval_for_one_env_at_n4": "[-0.682, +0.996] (width 1.678)",
+    "paper_current_interval_for_0_90_at_n5": "[+0.086, +0.993] (width 0.907)",
+    "corrected_single_coefficient_at_n4": "[-0.452, +0.998] (width 1.450)",
+    "headline_sensitivity_if_6_envs_independent": {
+      "label": "PolaRiS average-over-6-environments 0.9 (all 6 set to 0.90 because the per-environment values are not printed)",
+      "k_coefficients": 6,
+      "n_each": 4,
+      "mean_of_r": 0.9,
+      "back_transformed_mean_z": 0.9,
+      "sensitivity_ci95": [
+        0.5863,
+        0.979
+      ],
+      "assumption": "the k task correlations are independent \u2014 FALSE, they share the same policies; this interval is too narrow"
+    },
+    "roboarena_r_0_98": {
+      "n": 4,
+      "fisher": "[+0.325, +1.000] (width 0.674)",
+      "paper_current_at_n5": "[+0.722, +0.999] (width 0.277)"
+    }
+  },
+  "sc3eval": {
+    "table1_split_cells": {
+      "Ctrl-World / InD offline": {
+        "r": 0.878,
+        "points_the_paper_correlates": 12,
+        "independent_checkpoints": 4,
+        "paper_current_interval_at_n7": "[+0.369, +0.982] (width 0.613)",
+        "corrected_interval_at_checkpoint_n": "[-0.532, +0.997] (width 1.529)",
+        "pseudoreplicated_interval_at_n_points": "[+0.613, +0.965] (width 0.352)"
+      },
+      "Ctrl-World / InD online": {
+        "r": 0.871,
+        "points_the_paper_correlates": 12,
+        "independent_checkpoints": 4,
+        "paper_current_interval_at_n7": "[+0.343, +0.981] (width 0.638)",
+        "corrected_interval_at_checkpoint_n": "[-0.553, +0.997] (width 1.550)",
+        "pseudoreplicated_interval_at_n_points": "[+0.594, +0.963] (width 0.369)"
+      },
+      "Ctrl-World / OOD offline": {
+        "r": 0.821,
+        "points_the_paper_correlates": 9,
+        "independent_checkpoints": 3,
+        "paper_current_interval_at_n7": "[+0.178, +0.973] (width 0.795)",
+        "corrected_interval_at_checkpoint_n": "UNDEFINED (n<4)",
+        "pseudoreplicated_interval_at_n_points": "[+0.345, +0.961] (width 0.616)"
+      },
+      "Ctrl-World / OOD online": {
+        "r": 0.832,
+        "points_the_paper_correlates": 9,
+        "independent_checkpoints": 3,
+        "paper_current_interval_at_n7": "[+0.211, +0.974] (width 0.763)",
+        "corrected_interval_at_checkpoint_n": "UNDEFINED (n<4)",
+        "pseudoreplicated_interval_at_n_points": "[+0.375, +0.964] (width 0.588)"
+      },
+      "IRASim / InD offline": {
+        "r": 0.773,
+        "points_the_paper_correlates": 12,
+        "independent_checkpoints": 4,
+        "paper_current_interval_at_n7": "[+0.048, +0.965] (width 0.917)",
+        "corrected_interval_at_checkpoint_n": "[-0.732, +0.995] (width 1.727)",
+        "pseudoreplicated_interval_at_n_points": "[+0.358, +0.933] (width 0.575)"
+      },
+      "IRASim / InD online": {
+        "r": 0.73,
+        "points_the_paper_correlates": 12,
+        "independent_checkpoints": 4,
+        "paper_current_interval_at_n7": "[-0.051, +0.957] (width 1.008)",
+        "corrected_interval_at_checkpoint_n": "[-0.774, +0.994] (width 1.768)",
+        "pseudoreplicated_interval_at_n_points": "[+0.269, +0.919] (width 0.650)"
+      },
+      "IRASim / OOD offline": {
+        "r": 0.7,
+        "points_the_paper_correlates": 9,
+        "independent_checkpoints": 3,
+        "paper_current_interval_at_n7": "[-0.112, +0.951] (width 1.064)",
+        "corrected_interval_at_checkpoint_n": "UNDEFINED (n<4)",
+        "pseudoreplicated_interval_at_n_points": "[+0.067, +0.931] (width 0.864)"
+      },
+      "IRASim / OOD online": {
+        "r": 0.663,
+        "points_the_paper_correlates": 9,
+        "independent_checkpoints": 3,
+        "paper_current_interval_at_n7": "[-0.180, +0.944] (width 1.124)",
+        "corrected_interval_at_checkpoint_n": "UNDEFINED (n<4)",
+        "pseudoreplicated_interval_at_n_points": "[-0.002, +0.921] (width 0.923)"
+      },
+      "Cosmos-Predict 2.5 / InD offline": {
+        "r": 0.807,
+        "points_the_paper_correlates": 12,
+        "independent_checkpoints": 4,
+        "paper_current_interval_at_n7": "[+0.138, +0.970] (width 0.833)",
+        "corrected_interval_at_checkpoint_n": "[-0.687, +0.996] (width 1.682)",
+        "pseudoreplicated_interval_at_n_points": "[+0.434, +0.944] (width 0.510)"
+      },
+      "Cosmos-Predict 2.5 / InD online": {
+        "r": 0.897,
+        "points_the_paper_correlates": 12,
+        "independent_checkpoints": 4,
+        "paper_current_interval_at_n7": "[+0.444, +0.985] (width 0.541)",
+        "corrected_interval_at_checkpoint_n": "[-0.465, +0.998] (width 1.463)",
+        "pseudoreplicated_interval_at_n_points": "[+0.666, +0.971] (width 0.305)"
+      },
+      "Cosmos-Predict 2.5 / OOD offline": {
+        "r": 0.808,
+        "points_the_paper_correlates": 9,
+        "independent_checkpoints": 3,
+        "paper_current_interval_at_n7": "[+0.140, +0.971] (width 0.830)",
+        "corrected_interval_at_checkpoint_n": "UNDEFINED (n<4)",
+        "pseudoreplicated_interval_at_n_points": "[+0.310, +0.958] (width 0.648)"
+      },
+      "Cosmos-Predict 2.5 / OOD online": {
+        "r": 0.871,
+        "points_the_paper_correlates": 9,
+        "independent_checkpoints": 3,
+        "paper_current_interval_at_n7": "[+0.343, +0.981] (width 0.638)",
+        "corrected_interval_at_checkpoint_n": "UNDEFINED (n<4)",
+        "pseudoreplicated_interval_at_n_points": "[+0.491, +0.973] (width 0.482)"
+      },
+      "SC3-Eval (Ours) / InD offline": {
+        "r": 0.959,
+        "points_the_paper_correlates": 12,
+        "independent_checkpoints": 4,
+        "paper_current_interval_at_n7": "[+0.741, +0.994] (width 0.253)",
+        "corrected_interval_at_checkpoint_n": "[-0.027, +0.999] (width 1.026)",
+        "pseudoreplicated_interval_at_n_points": "[+0.856, +0.989] (width 0.132)"
+      },
+      "SC3-Eval (Ours) / InD online": {
+        "r": 0.984,
+        "points_the_paper_correlates": 12,
+        "independent_checkpoints": 4,
+        "paper_current_interval_at_n7": "[+0.892, +0.998] (width 0.106)",
+        "corrected_interval_at_checkpoint_n": "[+0.422, +1.000] (width 0.578)",
+        "pseudoreplicated_interval_at_n_points": "[+0.942, +0.996] (width 0.053)"
+      },
+      "SC3-Eval (Ours) / OOD offline": {
+        "r": 0.962,
+        "points_the_paper_correlates": 9,
+        "independent_checkpoints": 3,
+        "paper_current_interval_at_n7": "[+0.758, +0.995] (width 0.236)",
+        "corrected_interval_at_checkpoint_n": "UNDEFINED (n<4)",
+        "pseudoreplicated_interval_at_n_points": "[+0.825, +0.992] (width 0.167)"
+      },
+      "SC3-Eval (Ours) / OOD online": {
+        "r": 0.87,
+        "points_the_paper_correlates": 9,
+        "independent_checkpoints": 3,
+        "paper_current_interval_at_n7": "[+0.339, +0.981] (width 0.641)",
+        "corrected_interval_at_checkpoint_n": "UNDEFINED (n<4)",
+        "pseudoreplicated_interval_at_n_points": "[+0.488, +0.972] (width 0.485)"
+      }
+    },
+    "table2_pooled_ablations": {
+      "Full model": {
+        "r": 0.929,
+        "points": 21,
+        "independent_checkpoints": 7,
+        "interval_at_checkpoint_n7": "[+0.586, +0.990] (width 0.404)",
+        "pseudoreplicated_interval_at_n21": "[+0.830, +0.971] (width 0.141)"
+      },
+      "w/o inverse dynamics": {
+        "r": 0.842,
+        "points": 21,
+        "independent_checkpoints": 7,
+        "interval_at_checkpoint_n7": "[+0.243, +0.976] (width 0.733)",
+        "pseudoreplicated_interval_at_n21": "[+0.645, +0.934] (width 0.290)"
+      },
+      "w/o cross-view inpainting": {
+        "r": 0.802,
+        "points": 21,
+        "independent_checkpoints": 7,
+        "interval_at_checkpoint_n7": "[+0.124, +0.970] (width 0.846)",
+        "pseudoreplicated_interval_at_n21": "[+0.566, +0.916] (width 0.350)"
+      },
+      "w/o early termination": {
+        "r": 0.871,
+        "points": 21,
+        "independent_checkpoints": 7,
+        "interval_at_checkpoint_n7": "[+0.343, +0.981] (width 0.638)",
+        "pseudoreplicated_interval_at_n21": "[+0.704, +0.947] (width 0.243)"
+      },
+      "w/o horizon decoupling": {
+        "r": 0.807,
+        "points": 21,
+        "independent_checkpoints": 7,
+        "interval_at_checkpoint_n7": "[+0.138, +0.970] (width 0.833)",
+        "pseudoreplicated_interval_at_n21": "[+0.576, +0.919] (width 0.343)"
+      }
+    },
+    "split_average_check": 0.927,
+    "note": "Table 1 cells are computed within a split (caption lines 313-314). InD has 4 checkpoints, OOD has 3. n=7 is wrong for all 16 of them. Only Table 2's pooled rows span all 7 checkpoints."
+  },
+  "dependent_comparisons": {
+    "SC3 0.929 (n=7) vs RoboWorld 0.989 (n=8)": {
+      "paper_prints_p": 0.158,
+      "recomputed": {
+        "z": -1.4128,
+        "p": 0.1577
+      },
+      "dependence": "INDEPENDENT \u2014 different papers, different policy sets, no shared outcome variable. The independence assumption holds.",
+      "why_still_approximate": "SC3's 0.929 is a pooled 21-point coefficient over 7 checkpoints of ONE architecture, not an ordinary r on 7 policies; n=7 is a substitution, not the n of the printed statistic.",
+      "verdict": "sensitivity approximation (n substituted, not dependence)"
+    },
+    "WorldEval 0.942 vs its own real-to-sim 0.411 (both n=4)": {
+      "paper_prints_p": 0.351,
+      "recomputed": {
+        "z": 0.9325,
+        "p": 0.3511
+      },
+      "dependence": "DEPENDENT \u2014 the two coefficients share the same real-world success rates on the same 4 policies and the same 3 tasks. The correct test is for two correlations sharing one variable (Steiger/Meng), which needs r(WorldEval score, Real-to-Sim score). That correlation is NOT published.",
+      "extra_problem": "both numbers are averages of three per-task r, not correlations, so the test has no valid estimand either way",
+      "verdict": "sensitivity approximation ONLY"
+    },
+    "SimRealRecipe REALM avg r 0.785 vs SIMPLER avg r 0.402 (n=5)": {
+      "recomputed": {
+        "z": 0.6322,
+        "p": 0.5272
+      },
+      "dependence": "DEPENDENT \u2014 same 5 policies, same real-world outcomes. Also both are MEANS of per-dimension correlations, not correlations.",
+      "verdict": "sensitivity approximation ONLY"
+    },
+    "SimRealRecipe rho after 0.875 vs before 0.700 (n=5)": {
+      "recomputed": {
+        "z": 0.4867,
+        "p": 0.6265
+      },
+      "dependence": "DEPENDENT \u2014 same policies, same simulator, same real outcomes; the two coefficients differ only by a fine-tuning step.",
+      "verdict": "sensitivity approximation ONLY"
+    },
+    "SimRealRecipe sensitivity r after 0.970 vs before 0.875 (n=5)": {
+      "recomputed": {
+        "z": 0.7383,
+        "p": 0.4604
+      },
+      "dependence": "DEPENDENT, and the unit of analysis behind these two is never stated (see simreal_sensitivity).",
+      "verdict": "not reconstructible"
+    }
+  }
+}

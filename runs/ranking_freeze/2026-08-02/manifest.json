@@ -1,0 +1,479 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/parse/dev/manifest.json",
+      "sha256": "63fcd5416912ce7104ac22f471aa47546e45f37d750df9de2ca1f262aca98221"
+    }
+  ],
+  "config": {
+    "command": "rank",
+    "sessions": "runs/parse/dev/sessions.parquet",
+    "min_episodes": 600,
+    "n_bootstrap": 10000,
+    "seed": 20260802,
+    "ridge": 1e-06,
+    "ci_level": 0.95,
+    "tie_handling": "TIE contributes 0.5 wins to each side",
+    "identifiability": "mean log-strength = 0",
+    "bootstrap_unit": "session (resampled with replacement)",
+    "episode_definition": "one policy slot (A..G) in a session's metadata.yaml",
+    "primary_set_rule": "episodes >= 600",
+    "separation_threshold": 5.0,
+    "grad_tol": 1e-05,
+    "ci_estimand_primary": "BT MLE (ridge=1e-06 numerical only; 0/10000 resamples separated)",
+    "ci_estimand_all": "penalized-BT (Gaussian prior, ridge=1e-06) MAP; 343/10000 bootstrap resamples separated (max|theta| > 5), where the penalty sets the magnitude -- NOT an MLE interval",
+    "forced_overwrite": true,
+    "ridge_sensitivity_run": true
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-08-02T21:01:05Z",
+  "row_counts": {
+    "n_sessions_table": 3284,
+    "n_policies_all": 15,
+    "n_policies_primary": 7,
+    "primary_policies": {
+      "pi0_droid": 1431,
+      "paligemma_fast_specialist_droid": 1392,
+      "paligemma_fast_droid": 1387,
+      "paligemma_vq_droid": 1198,
+      "paligemma_diffusion_droid": 1171,
+      "pi0_fast_droid": 1168,
+      "paligemma_binning_droid": 1068
+    },
+    "all_policies": {
+      "pi0_droid": 1431,
+      "paligemma_fast_specialist_droid": 1392,
+      "paligemma_fast_droid": 1387,
+      "paligemma_vq_droid": 1198,
+      "paligemma_diffusion_droid": 1171,
+      "pi0_fast_droid": 1168,
+      "paligemma_binning_droid": 1068,
+      "pi05_droid": 564,
+      "dam": 60,
+      "dreaming_zebra": 58,
+      "floppy_bagel_525k_temp1p0": 33,
+      "floppy_bagel_420k": 29,
+      "floppy_bagel_285k_temp1p0": 12,
+      "floppy_bagel_90k_temp1p0": 10,
+      "floppy_bagel_195k_temp1p0": 8
+    },
+    "n_sessions_primary_comparisons": 2553,
+    "n_sessions_all_comparisons": 3284
+  },
+  "results": {
+    "primary": {
+      "policies": [
+        "pi0_droid",
+        "paligemma_fast_specialist_droid",
+        "paligemma_fast_droid",
+        "paligemma_vq_droid",
+        "paligemma_diffusion_droid",
+        "pi0_fast_droid",
+        "paligemma_binning_droid"
+      ],
+      "bt_log_strength": [
+        0.11348559849160585,
+        0.42681914115992803,
+        0.3653552479467291,
+        0.44303078772537713,
+        0.4723072887056355,
+        0.6481444536937857,
+        -2.4691425177230615
+      ],
+      "ci_lo": [
+        -0.004941644154733607,
+        0.3121307397998816,
+        0.25181456248906664,
+        0.3094860850062953,
+        0.3452139554003337,
+        0.5142716975786831,
+        -2.7848623104583066
+      ],
+      "ci_hi": [
+        0.23069740434357644,
+        0.5461078261737234,
+        0.4856642796611057,
+        0.5810806364566677,
+        0.6061118214918703,
+        0.7903545396189804,
+        -2.215631132052319
+      ],
+      "ci_estimand": "BT MLE (ridge=1e-06 numerical only; 0/10000 resamples separated)",
+      "ci_estimand_token": "BT-MLE(ridge=1e-06)",
+      "max_abs_dev_vs_ridge0": 1.4988006791227804e-07,
+      "bootstrap_diagnostics": {
+        "threshold": 5.0,
+        "n_draws": 10000,
+        "n_draws_above_threshold": 0,
+        "frac_draws_above_threshold": 0.0,
+        "max_abs_theta": 3.1243562266194504,
+        "max_abs_theta_p50": 2.4731837750412873,
+        "max_abs_theta_p99": 2.849093049510902,
+        "n_draws_not_converged": 319,
+        "frac_draws_converged": 0.9681,
+        "n_draws_not_converged_and_separated": 0,
+        "grad_max_over_draws": 1.4791346192265348e-05,
+        "grad_max_p99": 3.611333704480036e-06,
+        "grad_tol": 1e-05
+      }
+    },
+    "all": {
+      "policies": [
+        "pi0_droid",
+        "paligemma_fast_specialist_droid",
+        "paligemma_fast_droid",
+        "paligemma_vq_droid",
+        "paligemma_diffusion_droid",
+        "pi0_fast_droid",
+        "paligemma_binning_droid",
+        "pi05_droid",
+        "dam",
+        "dreaming_zebra",
+        "floppy_bagel_525k_temp1p0",
+        "floppy_bagel_420k",
+        "floppy_bagel_285k_temp1p0",
+        "floppy_bagel_90k_temp1p0",
+        "floppy_bagel_195k_temp1p0"
+      ],
+      "bt_log_strength": [
+        -0.12372496660814448,
+        0.15616259509597769,
+        0.13700790631148355,
+        0.2229101058299684,
+        0.20563951863086122,
+        0.4039607427419613,
+        -2.7606412187682268,
+        0.517315877900643,
+        0.02432582243228921,
+        1.005009742686684,
+        0.24180337732801532,
+        -0.050987945609342014,
+        -0.12569460099350754,
+        -0.19735561576991548,
+        0.3442686587912525
+      ],
+      "ci_lo": [
+        -0.4443699029163452,
+        -0.15462302836480477,
+        -0.18403003339112092,
+        -0.10050787505340382,
+        -0.11601865713171641,
+        0.06619664604525222,
+        -3.2740630085858746,
+        0.18838096709194546,
+        -0.5665793384248191,
+        0.40995924055408284,
+        -0.5085303768446563,
+        -0.8342018753802731,
+        -1.325133834102992,
+        -2.656587618717665,
+        -1.346116834233256
+      ],
+      "ci_hi": [
+        0.19107833133877478,
+        0.46120364348957626,
+        0.4458478315771442,
+        0.5430537516371108,
+        0.5281193095416215,
+        0.7250879025397857,
+        -2.348495080167034,
+        0.851203592321874,
+        0.6137787414636336,
+        1.6953169453481276,
+        0.9849617905194179,
+        0.7094828407869638,
+        0.9144738010776783,
+        1.2972917419009498,
+        2.4974775502370288
+      ],
+      "ci_estimand": "penalized-BT (Gaussian prior, ridge=1e-06) MAP; 343/10000 bootstrap resamples separated (max|theta| > 5), where the penalty sets the magnitude -- NOT an MLE interval",
+      "ci_estimand_token": "penalized-BT-MAP(ridge=1e-06)",
+      "max_abs_dev_vs_ridge0": 7.60237881786141e-07,
+      "bootstrap_diagnostics": {
+        "threshold": 5.0,
+        "n_draws": 10000,
+        "n_draws_above_threshold": 343,
+        "frac_draws_above_threshold": 0.0343,
+        "max_abs_theta": 18.230675672181302,
+        "max_abs_theta_p50": 2.7806152493074228,
+        "max_abs_theta_p99": 11.80062256766569,
+        "n_draws_not_converged": 545,
+        "frac_draws_converged": 0.9455,
+        "n_draws_not_converged_and_separated": 18,
+        "grad_max_over_draws": 3.2721542999051634e-05,
+        "grad_max_p99": 1.178125342150002e-05,
+        "grad_tol": 1e-05
+      }
+    }
+  },
+  "matrix_semantics": {
+    "rank_flip_matrix.csv": "rank_flip_matrix: F[row, col] = P(the row policy is OUTRANKED BY the column policy) in a session-level bootstrap draw. Rows and columns are in point-ranking order, best first, so the defined cells are the UPPER triangle: F is written only where the row policy is ranked ABOVE the column policy in the frozen point ranking. Every other cell (diagonal and the whole lower triangle) is NaN: below the diagonal the value would be the complement 1 - F[col, row], and printing it invites reading a flip probability in the wrong direction. Exact ties within a draw split 0.5/0.5.  P(row beats col) for every ordered pair is in pairwise_p_row_beats_col*.csv.",
+    "pairwise_p_row_beats_col.csv": "pairwise_p_row_beats_col: P[row, col] = P(strength_row > strength_col) across the session-level bootstrap draws; exact ties split 0.5/0.5, diagonal 0. Full square matrix: P[i, j] + P[j, i] = 1.  This is NOT a flip probability -- for the flip probability of a pair see rank_flip_matrix*.csv."
+  },
+  "ridge_sensitivity": {
+    "all": {
+      "ridges": [
+        1e-05,
+        1e-07
+      ],
+      "n_draws": 2000,
+      "seed": 20260802,
+      "ci_level": 0.95,
+      "policies": [
+        "pi0_droid",
+        "paligemma_fast_specialist_droid",
+        "paligemma_fast_droid",
+        "paligemma_vq_droid",
+        "paligemma_diffusion_droid",
+        "pi0_fast_droid",
+        "paligemma_binning_droid",
+        "pi05_droid",
+        "dam",
+        "dreaming_zebra",
+        "floppy_bagel_525k_temp1p0",
+        "floppy_bagel_420k",
+        "floppy_bagel_285k_temp1p0",
+        "floppy_bagel_90k_temp1p0",
+        "floppy_bagel_195k_temp1p0"
+      ],
+      "max_ci_endpoint_movement": 0.10576125441797046,
+      "max_ci_endpoint_movement_policy": "paligemma_binning_droid",
+      "max_lo_movement": 0.10576125441797046,
+      "max_hi_movement": 0.02880444490788936,
+      "per_policy_max_movement": {
+        "pi0_droid": 0.005885463152858761,
+        "paligemma_fast_specialist_droid": 2.366634397843459e-06,
+        "paligemma_fast_droid": 2.829122573544396e-06,
+        "paligemma_vq_droid": 2.3127198366251767e-06,
+        "paligemma_diffusion_droid": 5.399033822572896e-06,
+        "pi0_fast_droid": 3.4380625306695833e-06,
+        "paligemma_binning_droid": 0.10576125441797046,
+        "pi05_droid": 0.015781810285624365,
+        "dam": 0.05278973006336418,
+        "dreaming_zebra": 0.03816317682425191,
+        "floppy_bagel_525k_temp1p0": 0.045287301467273944,
+        "floppy_bagel_420k": 0.07602482828039281,
+        "floppy_bagel_285k_temp1p0": 0.035469584717600755,
+        "floppy_bagel_90k_temp1p0": 0.006469377667148057,
+        "floppy_bagel_195k_temp1p0": 0.00010367124078580758
+      },
+      "per_ridge": {
+        "1e-05": {
+          "ci_lo": [
+            -0.44851055253817135,
+            -0.14310358726177752,
+            -0.19877957727253692,
+            -0.09249164990293847,
+            -0.1114566766055945,
+            0.0643478655452192,
+            -3.248780397741412,
+            0.1675913533422642,
+            -0.5486542087305215,
+            0.4142276970280548,
+            -0.45730202007833237,
+            -0.824736423570235,
+            -1.3069040379565644,
+            -2.4268094112773024,
+            -1.4863390077474081
+          ],
+          "ci_hi": [
+            0.16768092415078117,
+            0.4456401653423886,
+            0.42844354289520387,
+            0.5268403546177586,
+            0.511626331062646,
+            0.6976662900668584,
+            -2.367328490861827,
+            0.8160969686104032,
+            0.5555743395344439,
+            1.6371136400256467,
+            0.923742927577697,
+            0.6380392044522938,
+            0.828172800380146,
+            1.349727198926018,
+            2.5500414212311315
+          ],
+          "point": [
+            -0.12372484717825888,
+            0.15616270469613716,
+            0.13700801629063705,
+            0.22291020538954595,
+            0.20563959035867413,
+            0.40396080315239,
+            -2.7606395210764907,
+            0.5173158976480444,
+            0.024325910645787107,
+            1.0050083720358534,
+            0.24180285142793267,
+            -0.05098769941704107,
+            -0.12569394452246963,
+            -0.19735411079864484,
+            0.34426577134790354
+          ],
+          "n_draws_separated": 62,
+          "n_draws_not_converged": 103,
+          "max_abs_theta": 11.831141209527237
+        },
+        "1e-07": {
+          "ci_lo": [
+            -0.4543960156910301,
+            -0.14310595389617536,
+            -0.19878209949400175,
+            -0.0924939626227751,
+            -0.11146014855252834,
+            0.0643468787654258,
+            -3.3545416521593823,
+            0.15180954305663982,
+            -0.6014439387938857,
+            0.3760645202038029,
+            -0.5025893215456063,
+            -0.9007612518506278,
+            -1.3423736226741652,
+            -2.4268885354160203,
+            -1.4863640372713376
+          ],
+          "ci_hi": [
+            0.16768954248231985,
+            0.445642227552321,
+            0.4284463720177774,
+            0.5268410233974227,
+            0.5116317300964686,
+            0.6976697281293891,
+            -2.358717096672558,
+            0.816099827090263,
+            0.5630859479956699,
+            1.661974225616067,
+            0.9525473724855864,
+            0.6580924381304127,
+            0.8439862647391886,
+            1.356196576593166,
+            2.5501450924719173
+          ],
+          "point": [
+            -0.12372496245381642,
+            0.15616261841511989,
+            0.13700791753764766,
+            0.22291009161823525,
+            0.20563953986237216,
+            0.4039607647827072,
+            -2.760641429432493,
+            0.5173159002425941,
+            0.02432580759930549,
+            1.0050099533109258,
+            0.24180349764830486,
+            -0.05098796701828696,
+            -0.1256948227339777,
+            -0.19735579775700254,
+            0.3442688883783636
+          ],
+          "n_draws_separated": 62,
+          "n_draws_not_converged": 110,
+          "max_abs_theta": 16.125210750855395
+        }
+      },
+      "note": "bootstrap re-run at ridge 1e-05 vs 1e-07 (2000 draws each, same seed/resamples); the movement is the penalty's contribution to the interval endpoints"
+    },
+    "primary": {
+      "ridges": [
+        1e-05,
+        1e-07
+      ],
+      "n_draws": 2000,
+      "seed": 20260802,
+      "ci_level": 0.95,
+      "policies": [
+        "pi0_droid",
+        "paligemma_fast_specialist_droid",
+        "paligemma_fast_droid",
+        "paligemma_vq_droid",
+        "paligemma_diffusion_droid",
+        "pi0_fast_droid",
+        "paligemma_binning_droid"
+      ],
+      "max_ci_endpoint_movement": 2.6037007558876724e-06,
+      "max_ci_endpoint_movement_policy": "paligemma_binning_droid",
+      "max_lo_movement": 2.6037007558876724e-06,
+      "max_hi_movement": 1.0129871728103979e-06,
+      "per_policy_max_movement": {
+        "pi0_droid": 3.400320247870514e-07,
+        "paligemma_fast_specialist_droid": 4.0555531277686185e-07,
+        "paligemma_fast_droid": 3.574626434854622e-07,
+        "paligemma_vq_droid": 2.2201321558945608e-07,
+        "paligemma_diffusion_droid": 2.9304929494156085e-07,
+        "pi0_fast_droid": 3.376611392713613e-07,
+        "paligemma_binning_droid": 2.6037007558876724e-06
+      },
+      "per_ridge": {
+        "1e-05": {
+          "ci_lo": [
+            -0.005220205465120157,
+            0.3108013590018341,
+            0.2551262249949145,
+            0.30659664050031044,
+            0.3502704646668206,
+            0.5120513742406878,
+            -2.802252510801915
+          ],
+          "ci_hi": [
+            0.23007925954275232,
+            0.5407511398784062,
+            0.48220662084044635,
+            0.5856288647552762,
+            0.6064681499934761,
+            0.7870179406108917,
+            -2.2098920121023444
+          ],
+          "point": [
+            0.11348540989886186,
+            0.4268189211702927,
+            0.36535503536441843,
+            0.44303056684818143,
+            0.47230704475823626,
+            0.6481441907846303,
+            -2.4691411688246205
+          ],
+          "n_draws_separated": 0,
+          "n_draws_not_converged": 45,
+          "max_abs_theta": 3.0981739972533595
+        },
+        "1e-07": {
+          "ci_lo": [
+            -0.005220093341368312,
+            0.3108015652451656,
+            0.25512639911898777,
+            0.3065967879853371,
+            0.3502706337282877,
+            0.512051635732255,
+            -2.802255114502671
+          ],
+          "ci_hi": [
+            0.2300795995747771,
+            0.540751545433719,
+            0.48220697830308984,
+            0.5856290867684918,
+            0.606468443042771,
+            0.787018278272031,
+            -2.2098930250895172
+          ],
+          "point": [
+            0.11348561735262418,
+            0.42681916315939006,
+            0.36535526920551425,
+            0.4430308098087653,
+            0.4723073131007053,
+            0.6481444799881215,
+            -2.4691426526151203
+          ],
+          "n_draws_separated": 0,
+          "n_draws_not_converged": 58,
+          "max_abs_theta": 3.098177608462021
+        }
+      },
+      "note": "bootstrap re-run at ridge 1e-05 vs 1e-07 (2000 draws each, same seed/resamples); the movement is the penalty's contribution to the interval endpoints"
+    }
+  }
+}

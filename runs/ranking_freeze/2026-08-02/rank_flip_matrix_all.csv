@@ -1,0 +1,20 @@
+# rank_flip_matrix: F[row, col] = P(the row policy is OUTRANKED BY the column policy) in a session-level bootstrap draw.
+# Rows and columns are in point-ranking order, best first, so the defined cells are the UPPER triangle: F is written only where the row policy is ranked ABOVE the column policy in the frozen point ranking.
+# Every other cell (diagonal and the whole lower triangle) is NaN: below the diagonal the value would be the complement 1 - F[col, row], and printing it invites reading a flip probability in the wrong direction.
+# Exact ties within a draw split 0.5/0.5.  P(row beats col) for every ordered pair is in pairwise_p_row_beats_col*.csv.
+policy,dreaming_zebra,pi05_droid,pi0_fast_droid,floppy_bagel_195k_temp1p0,floppy_bagel_525k_temp1p0,paligemma_vq_droid,paligemma_diffusion_droid,paligemma_fast_specialist_droid,paligemma_fast_droid,dam,floppy_bagel_420k,pi0_droid,floppy_bagel_285k_temp1p0,floppy_bagel_90k_temp1p0,paligemma_binning_droid
+dreaming_zebra,NaN,0.0388,0.0139,0.2333,0.0410,0.0020,0.0024,0.0013,0.0010,0.0042,0.0098,0.0000,0.0300,0.0725,0.0000
+pi05_droid,NaN,NaN,0.1400,0.4360,0.2258,0.0020,0.0012,0.0000,0.0000,0.0309,0.0614,0.0000,0.1080,0.1726,0.0000
+pi0_fast_droid,NaN,NaN,NaN,0.4973,0.3238,0.0277,0.0165,0.0022,0.0022,0.0688,0.1055,0.0000,0.1494,0.2081,0.0000
+floppy_bagel_195k_temp1p0,NaN,NaN,NaN,NaN,0.4292,0.4151,0.4060,0.3845,0.3701,0.3254,0.3001,0.2515,0.2766,0.2942,0.0077
+floppy_bagel_525k_temp1p0,NaN,NaN,NaN,NaN,NaN,0.4775,0.4567,0.3997,0.3856,0.3079,0.2750,0.1559,0.2403,0.2858,0.0000
+paligemma_vq_droid,NaN,NaN,NaN,NaN,NaN,NaN,0.4280,0.2238,0.1735,0.2166,0.2278,0.0001,0.2427,0.2819,0.0000
+paligemma_diffusion_droid,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.2748,0.2171,0.2356,0.2422,0.0003,0.2525,0.2884,0.0000
+paligemma_fast_specialist_droid,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.4087,0.2953,0.2856,0.0002,0.2821,0.3119,0.0000
+paligemma_fast_droid,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.3231,0.3053,0.0007,0.2938,0.3185,0.0000
+dam,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.4373,0.2816,0.3744,0.3764,0.0000
+floppy_bagel_420k,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.4196,0.4296,0.4188,0.0000
+pi0_droid,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.4692,0.4454,0.0000
+floppy_bagel_285k_temp1p0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.4522,0.0016
+floppy_bagel_90k_temp1p0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.0248
+paligemma_binning_droid,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN

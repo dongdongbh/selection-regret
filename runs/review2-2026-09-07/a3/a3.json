@@ -1,0 +1,2883 @@
+{
+  "configs": {
+    "session (campaign unit)": {
+      "human": {
+        "n_sessions": 2553,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9402,
+        "p_first_beats_second_point": 0.5438463766419074,
+        "p_first_beats_second_ci": [
+          0.4946877737932184,
+          0.5910944789562177
+        ],
+        "theta": [
+          0.11348559849160585,
+          0.42681914115992803,
+          0.3653552479467291,
+          0.44303078772537713,
+          0.4723072887056355,
+          0.6481444536937857,
+          -2.4691425177230615
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2553,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.3983,
+          "p_judge_keeps_own_top1": 0.3854,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.4217,
+          "p_judge_keeps_own_top1": 0.3986,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3919,
+          "p_judge_keeps_own_top1": 0.6109,
+          "human_theta_gap_winner_minus_pick": 0.17583716498815022,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9603,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.205,
+          "p_judge_keeps_own_top1": 0.6246,
+          "human_theta_gap_winner_minus_pick": 0.17583716498815022,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9603,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2553,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.1172869714168474,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1839,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6825,
+          "p_judge_keeps_own_top1": 0.6817,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1839,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6916,
+          "p_judge_keeps_own_top1": 0.6908,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2545,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2325,
+          "p_judge_keeps_own_top1": 0.6929,
+          "human_theta_gap_winner_minus_pick": 0.16485971991189935,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9503,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "session (campaign unit)",
+      "inference_target": "these raters, these sites, these tasks; a fresh random sample of comparison sessions drawn from the same pool. It assumes one session carries no information about the next, which is false whenever two sessions share a rater.",
+      "n_sessions_available": 2553
+    },
+    "rater": {
+      "human": {
+        "n_sessions": 2553,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.6859,
+        "p_first_beats_second_point": 0.5438463766419074,
+        "p_first_beats_second_ci": [
+          0.45725060142014096,
+          0.5903854061090898
+        ],
+        "theta": [
+          0.11348559849160585,
+          0.42681914115992803,
+          0.3653552479467291,
+          0.44303078772537713,
+          0.4723072887056355,
+          0.6481444536937857,
+          -2.4691425177230615
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2553,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.5189,
+          "p_judge_keeps_own_top1": 0.418,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.4847,
+          "p_judge_keeps_own_top1": 0.4333,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2469,
+          "p_judge_keeps_own_top1": 0.6232,
+          "human_theta_gap_winner_minus_pick": 0.17583716498815022,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8751,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2307,
+          "p_judge_keeps_own_top1": 0.6545,
+          "human_theta_gap_winner_minus_pick": 0.17583716498815022,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8751,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2553,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.8095238095238095,
+            -0.047619047619047616
+          ],
+          "tau_width": 0.7619047619047619,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0017,
+          "p_judge_keeps_own_top1": 0.9893,
+          "human_theta_gap_winner_minus_pick": 3.1172869714168474,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1839,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.7894,
+          "p_judge_keeps_own_top1": 0.673,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1839,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.14285714285714285,
+            0.9047619047619048
+          ],
+          "tau_width": 0.7619047619047619,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.7005,
+          "p_judge_keeps_own_top1": 0.6785,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2545,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.047619047619047616,
+            0.9047619047619048
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1098,
+          "p_judge_keeps_own_top1": 0.8388,
+          "human_theta_gap_winner_minus_pick": 0.16485971991189935,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8671,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "rater",
+      "inference_target": "a fresh sample of raters from the same population of raters, each bringing all of their own sessions. This is the target for any claim meant to hold for people other than the 44 who did the labelling.",
+      "n_sessions_available": 2553
+    },
+    "site": {
+      "human": {
+        "n_sessions": 2553,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.6822,
+        "p_first_beats_second_point": 0.5438463766419074,
+        "p_first_beats_second_ci": [
+          0.465324764951801,
+          0.5886619118850758
+        ],
+        "theta": [
+          0.11348559849160585,
+          0.42681914115992803,
+          0.3653552479467291,
+          0.44303078772537713,
+          0.4723072887056355,
+          0.6481444536937857,
+          -2.4691425177230615
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2553,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.5669,
+          "p_judge_keeps_own_top1": 0.4392,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.5239,
+          "p_judge_keeps_own_top1": 0.5068,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2619,
+          "p_judge_keeps_own_top1": 0.593,
+          "human_theta_gap_winner_minus_pick": 0.17583716498815022,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8967,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2553,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2712,
+          "p_judge_keeps_own_top1": 0.6251,
+          "human_theta_gap_winner_minus_pick": 0.17583716498815022,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8967,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2553,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.8095238095238095,
+            0.047619047619047616
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0013,
+          "p_judge_keeps_own_top1": 0.99,
+          "human_theta_gap_winner_minus_pick": 3.1172869714168474,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1839,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.8067,
+          "p_judge_keeps_own_top1": 0.6595,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0001,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1839,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.14285714285714285,
+            0.9047619047619048
+          ],
+          "tau_width": 0.7619047619047619,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.657,
+          "p_judge_keeps_own_top1": 0.6988,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0001,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2545,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.14285714285714285,
+            0.9047619047619048
+          ],
+          "tau_width": 0.7619047619047619,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1123,
+          "p_judge_keeps_own_top1": 0.8052,
+          "human_theta_gap_winner_minus_pick": 0.16485971991189935,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8909,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "site",
+      "inference_target": "a fresh sample of evaluation sites, each bringing all of its sessions. This is the target for any claim meant to hold at a laboratory that did not take part. With 12 sites, one holding over half the data, it is the coarsest unit this dataset can carry.",
+      "n_sessions_available": 2553
+    },
+    "leave-out site: site_04 (\u22121370 sessions)": {
+      "human": {
+        "n_sessions": 1183,
+        "top1": "paligemma_vq_droid",
+        "p_keeps_own_top1": 0.5117,
+        "p_first_beats_second_point": 0.5212242548404291,
+        "p_first_beats_second_ci": [
+          0.45450085991175004,
+          0.5872278463932511
+        ],
+        "theta": [
+          0.1611176213546293,
+          0.43458245547383884,
+          0.2145834931334833,
+          0.4714158317362864,
+          0.2942789577594678,
+          0.37922702362005634,
+          -1.955205383077762
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 1183,
+          "tau": 0.42857142857142855,
+          "tau_ci": [
+            0.14285714285714285,
+            0.8095238095238095
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_fast_specialist_droid",
+          "p_top1_agree": 0.2794,
+          "p_judge_keeps_own_top1": 0.6008,
+          "human_theta_gap_winner_minus_pick": 0.03683337626244754,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.6143,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 1183,
+          "tau": 0.42857142857142855,
+          "tau_ci": [
+            0.047619047619047616,
+            0.8095238095238095
+          ],
+          "tau_width": 0.7619047619047619,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_fast_specialist_droid",
+          "p_top1_agree": 0.2985,
+          "p_judge_keeps_own_top1": 0.6005,
+          "human_theta_gap_winner_minus_pick": 0.03683337626244754,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.6143,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 1183,
+          "tau": 0.42857142857142855,
+          "tau_ci": [
+            0.047619047619047616,
+            0.9047619047619048
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2054,
+          "p_judge_keeps_own_top1": 0.3982,
+          "human_theta_gap_winner_minus_pick": 0.1771368739768186,
+          "human_rank_of_pick": 4,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9155,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 1183,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_vq_droid",
+          "p_top1_agree": 0.4141,
+          "p_judge_keeps_own_top1": 0.4574,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 1183,
+          "tau": -0.3333333333333333,
+          "tau_ci": [
+            -0.7142857142857143,
+            0.14285714285714285
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0008,
+          "p_judge_keeps_own_top1": 0.9942,
+          "human_theta_gap_winner_minus_pick": 2.4266212148140482,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 481,
+          "tau": 0.3333333333333333,
+          "tau_ci": [
+            -0.047619047619047616,
+            0.8095238095238095
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "paligemma_fast_specialist_droid",
+          "p_top1_agree": 0.2586,
+          "p_judge_keeps_own_top1": 0.3757,
+          "human_theta_gap_winner_minus_pick": 0.09718212178110774,
+          "human_rank_of_pick": 3,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.6824,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 481,
+          "tau": 0.14285714285714285,
+          "tau_ci": [
+            -0.047619047619047616,
+            0.8095238095238095
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "pi0_droid",
+          "p_top1_agree": 0.1646,
+          "p_judge_keeps_own_top1": 0.5498,
+          "human_theta_gap_winner_minus_pick": 0.21109310107974205,
+          "human_rank_of_pick": 4,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8608,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 1179,
+          "tau": 0.42857142857142855,
+          "tau_ci": [
+            -0.047619047619047616,
+            0.8095238095238095
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1089,
+          "p_judge_keeps_own_top1": 0.7382,
+          "human_theta_gap_winner_minus_pick": 0.17706220900712527,
+          "human_rank_of_pick": 4,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9116,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 1183
+    },
+    "leave-out site: site_01 (\u2212394 sessions)": {
+      "human": {
+        "n_sessions": 2159,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9772,
+        "p_first_beats_second_point": 0.5597954199572612,
+        "p_first_beats_second_ci": [
+          0.5067672094830142,
+          0.6124941732787955
+        ],
+        "theta": [
+          0.11472940041993461,
+          0.42690286393862076,
+          0.40203046638869316,
+          0.4756884058571289,
+          0.4992206573226076,
+          0.739552479303776,
+          -2.6581242732307606
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2159,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6409,
+          "p_judge_keeps_own_top1": 0.6426,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2159,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.42857142857142855,
+            0.9047619047619048
+          ],
+          "tau_width": 0.4761904761904762,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.845,
+          "p_judge_keeps_own_top1": 0.8528,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2159,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.42857142857142855,
+            1.0
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.5871,
+          "p_judge_keeps_own_top1": 0.587,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2159,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3114,
+          "p_judge_keeps_own_top1": 0.4891,
+          "human_theta_gap_winner_minus_pick": 0.24033182198116837,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9864,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2159,
+          "tau": -0.6190476190476191,
+          "tau_ci": [
+            -0.8095238095238095,
+            -0.14285714285714285
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.3976767525345366,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1646,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.7353,
+          "p_judge_keeps_own_top1": 0.734,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1646,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.796,
+          "p_judge_keeps_own_top1": 0.796,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2152,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.14285714285714285,
+            0.9047619047619048
+          ],
+          "tau_width": 0.7619047619047619,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1559,
+          "p_judge_keeps_own_top1": 0.6834,
+          "human_theta_gap_winner_minus_pick": 0.2276235753608653,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9819,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2159
+    },
+    "leave-out site: site_11 (\u2212318 sessions)": {
+      "human": {
+        "n_sessions": 2235,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.8891,
+        "p_first_beats_second_point": 0.5340274986744646,
+        "p_first_beats_second_ci": [
+          0.4827341882251953,
+          0.5848312401153701
+        ],
+        "theta": [
+          0.07285209717789295,
+          0.40443242539468693,
+          0.3905611123251003,
+          0.4259537172437695,
+          0.5223827036366272,
+          0.6587034145625861,
+          -2.474885470340663
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2235,
+          "tau": 0.5238095238095238,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3818,
+          "p_judge_keeps_own_top1": 0.4286,
+          "human_theta_gap_winner_minus_pick": 0.13632071092595888,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8993,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2235,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3458,
+          "p_judge_keeps_own_top1": 0.4442,
+          "human_theta_gap_winner_minus_pick": 0.13632071092595888,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8993,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2235,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2624,
+          "p_judge_keeps_own_top1": 0.7938,
+          "human_theta_gap_winner_minus_pick": 0.13632071092595888,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8993,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2235,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2017,
+          "p_judge_keeps_own_top1": 0.7226,
+          "human_theta_gap_winner_minus_pick": 0.13632071092595888,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8993,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2235,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.133588884903249,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1617,
+          "tau": 0.9047619047619048,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6041,
+          "p_judge_keeps_own_top1": 0.5994,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1617,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.5095,
+          "p_judge_keeps_own_top1": 0.4903,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2228,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3046,
+          "p_judge_keeps_own_top1": 0.7029,
+          "human_theta_gap_winner_minus_pick": 0.12389445205236727,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8805,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2235
+    },
+    "leave-out site: site_07 (\u2212114 sessions)": {
+      "human": {
+        "n_sessions": 2439,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9678,
+        "p_first_beats_second_point": 0.5529089896364402,
+        "p_first_beats_second_ci": [
+          0.5027148813296047,
+          0.6027169413933041
+        ],
+        "theta": [
+          0.12839028669682873,
+          0.4409028492806183,
+          0.3657735398833555,
+          0.43376643690646116,
+          0.46045858117836047,
+          0.6728898169615747,
+          -2.5021815109071985
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2439,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.5184,
+          "p_judge_keeps_own_top1": 0.5139,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2439,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.5363,
+          "p_judge_keeps_own_top1": 0.5299,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2439,
+          "tau": 0.9047619047619048,
+          "tau_ci": [
+            0.3333333333333333,
+            1.0
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.5882,
+          "p_judge_keeps_own_top1": 0.5897,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2439,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2893,
+          "p_judge_keeps_own_top1": 0.4621,
+          "human_theta_gap_winner_minus_pick": 0.2124312357832142,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.98,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2439,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.8095238095238095,
+            -0.14285714285714285
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.175071327868773,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1826,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.7242,
+          "p_judge_keeps_own_top1": 0.724,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1826,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.7421,
+          "p_judge_keeps_own_top1": 0.7425,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2431,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3648,
+          "p_judge_keeps_own_top1": 0.422,
+          "human_theta_gap_winner_minus_pick": 0.20113493926467618,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9775,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2439
+    },
+    "leave-out site: site_08 (\u2212101 sessions)": {
+      "human": {
+        "n_sessions": 2452,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.967,
+        "p_first_beats_second_point": 0.5495912080973252,
+        "p_first_beats_second_ci": [
+          0.5006412185029938,
+          0.59870236336537
+        ],
+        "theta": [
+          0.09726338039765911,
+          0.42241384030207274,
+          0.37834979145032227,
+          0.40463832447186326,
+          0.46396832667109844,
+          0.6629874736944121,
+          -2.4296211369874277
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2452,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.3674,
+          "p_judge_keeps_own_top1": 0.3563,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2452,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3167,
+          "p_judge_keeps_own_top1": 0.3855,
+          "human_theta_gap_winner_minus_pick": 0.1990191470233137,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9764,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2452,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2697,
+          "p_judge_keeps_own_top1": 0.7331,
+          "human_theta_gap_winner_minus_pick": 0.1990191470233137,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9764,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2452,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1555,
+          "p_judge_keeps_own_top1": 0.673,
+          "human_theta_gap_winner_minus_pick": 0.1990191470233137,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9764,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2452,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.0926086106818396,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1833,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6937,
+          "p_judge_keeps_own_top1": 0.6926,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1833,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6671,
+          "p_judge_keeps_own_top1": 0.666,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2444,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.184,
+          "p_judge_keeps_own_top1": 0.7342,
+          "human_theta_gap_winner_minus_pick": 0.18753115660438796,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.965,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2452
+    },
+    "leave-out site: site_12 (\u2212100 sessions)": {
+      "human": {
+        "n_sessions": 2453,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9081,
+        "p_first_beats_second_point": 0.5405619429199792,
+        "p_first_beats_second_ci": [
+          0.49129708074933964,
+          0.5895518520167052
+        ],
+        "theta": [
+          0.11851468745846776,
+          0.42068734266230834,
+          0.34879739076647165,
+          0.46157483830207907,
+          0.4675587080888959,
+          0.6301638139391196,
+          -2.447296781217342
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2453,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.4079,
+          "p_judge_keeps_own_top1": 0.3955,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2453,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3788,
+          "p_judge_keeps_own_top1": 0.4311,
+          "human_theta_gap_winner_minus_pick": 0.1626051058502237,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9493,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2453,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.4143,
+          "p_judge_keeps_own_top1": 0.577,
+          "human_theta_gap_winner_minus_pick": 0.1626051058502237,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9493,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2453,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.14285714285714285,
+            0.9047619047619048
+          ],
+          "tau_width": 0.7619047619047619,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.162,
+          "p_judge_keeps_own_top1": 0.6355,
+          "human_theta_gap_winner_minus_pick": 0.1626051058502237,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9493,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2453,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.0774605951564618,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1837,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6855,
+          "p_judge_keeps_own_top1": 0.6844,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1837,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.7086,
+          "p_judge_keeps_own_top1": 0.7069,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2445,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2689,
+          "p_judge_keeps_own_top1": 0.6919,
+          "human_theta_gap_winner_minus_pick": 0.15107182469772412,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.93,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2453
+    },
+    "leave-out site: site_10 (\u221291 sessions)": {
+      "human": {
+        "n_sessions": 2462,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9111,
+        "p_first_beats_second_point": 0.5363724156206929,
+        "p_first_beats_second_ci": [
+          0.4877750798514439,
+          0.5856330911298041
+        ],
+        "theta": [
+          0.1418916442294216,
+          0.4656526276507168,
+          0.38649819334448665,
+          0.4450216325470827,
+          0.5192495330125008,
+          0.664996647998072,
+          -2.6233102787822804
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2462,
+          "tau": 0.9047619047619048,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.3953,
+          "p_judge_keeps_own_top1": 0.3672,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2462,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3877,
+          "p_judge_keeps_own_top1": 0.3787,
+          "human_theta_gap_winner_minus_pick": 0.14574711498557125,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9296,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2462,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.335,
+          "p_judge_keeps_own_top1": 0.6849,
+          "human_theta_gap_winner_minus_pick": 0.14574711498557125,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9296,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2462,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1882,
+          "p_judge_keeps_own_top1": 0.6215,
+          "human_theta_gap_winner_minus_pick": 0.14574711498557125,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9296,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2462,
+          "tau": -0.8095238095238095,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.2883069267803524,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1836,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6841,
+          "p_judge_keeps_own_top1": 0.6848,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1836,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.687,
+          "p_judge_keeps_own_top1": 0.686,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2456,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2755,
+          "p_judge_keeps_own_top1": 0.648,
+          "human_theta_gap_winner_minus_pick": 0.13699232350084245,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9145,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2462
+    },
+    "leave-out site: site_09 (\u221223 sessions)": {
+      "human": {
+        "n_sessions": 2530,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9448,
+        "p_first_beats_second_point": 0.544224602404088,
+        "p_first_beats_second_ci": [
+          0.49579492871509445,
+          0.592725883769473
+        ],
+        "theta": [
+          0.11954645990748462,
+          0.4275276169258165,
+          0.380423133025435,
+          0.453096948969899,
+          0.48292112212048427,
+          0.660283016794102,
+          -2.5237982977432214
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2530,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.4075,
+          "p_judge_keeps_own_top1": 0.3931,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2530,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.4029,
+          "p_judge_keeps_own_top1": 0.4051,
+          "human_theta_gap_winner_minus_pick": 0.17736189467361768,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9638,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2530,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3675,
+          "p_judge_keeps_own_top1": 0.6309,
+          "human_theta_gap_winner_minus_pick": 0.17736189467361768,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9638,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2530,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1829,
+          "p_judge_keeps_own_top1": 0.6711,
+          "human_theta_gap_winner_minus_pick": 0.17736189467361768,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9638,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2530,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.1840813145373232,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1839,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6825,
+          "p_judge_keeps_own_top1": 0.6817,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1839,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6916,
+          "p_judge_keeps_own_top1": 0.6908,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2522,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.214,
+          "p_judge_keeps_own_top1": 0.7127,
+          "human_theta_gap_winner_minus_pick": 0.1662157172656284,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9539,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2530
+    },
+    "leave-out site: site_06 (\u221217 sessions)": {
+      "human": {
+        "n_sessions": 2536,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9569,
+        "p_first_beats_second_point": 0.546720801071508,
+        "p_first_beats_second_ci": [
+          0.4986459157047225,
+          0.5944058285333365
+        ],
+        "theta": [
+          0.10735771959717104,
+          0.42381610334142883,
+          0.36448566473853006,
+          0.44216311437454586,
+          0.47237044704710457,
+          0.659800431841546,
+          -2.469993480940326
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2536,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.4332,
+          "p_judge_keeps_own_top1": 0.4243,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2536,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3917,
+          "p_judge_keeps_own_top1": 0.4187,
+          "human_theta_gap_winner_minus_pick": 0.18742998479444145,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9717,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2536,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.4116,
+          "p_judge_keeps_own_top1": 0.5867,
+          "human_theta_gap_winner_minus_pick": 0.18742998479444145,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9717,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2536,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2075,
+          "p_judge_keeps_own_top1": 0.6315,
+          "human_theta_gap_winner_minus_pick": 0.18742998479444145,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9717,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2536,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.1297939127818717,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1822,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.7166,
+          "p_judge_keeps_own_top1": 0.7174,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1822,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6434,
+          "p_judge_keeps_own_top1": 0.6413,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2528,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2636,
+          "p_judge_keeps_own_top1": 0.6683,
+          "human_theta_gap_winner_minus_pick": 0.17635171989022286,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9581,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2536
+    },
+    "leave-out site: site_05 (\u221212 sessions)": {
+      "human": {
+        "n_sessions": 2541,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9465,
+        "p_first_beats_second_point": 0.5442450975300193,
+        "p_first_beats_second_ci": [
+          0.4961639402257592,
+          0.5933605963532089
+        ],
+        "theta": [
+          0.1088546490576454,
+          0.43191156514244305,
+          0.37272987539521746,
+          0.43435583299913516,
+          0.47214293657844686,
+          0.6495874584697642,
+          -2.469582317642652
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2541,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.3942,
+          "p_judge_keeps_own_top1": 0.3741,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2541,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3925,
+          "p_judge_keeps_own_top1": 0.3941,
+          "human_theta_gap_winner_minus_pick": 0.17744452189131732,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9617,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2541,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3274,
+          "p_judge_keeps_own_top1": 0.6787,
+          "human_theta_gap_winner_minus_pick": 0.17744452189131732,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9617,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2541,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1604,
+          "p_judge_keeps_own_top1": 0.6595,
+          "human_theta_gap_winner_minus_pick": 0.17744452189131732,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9617,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2541,
+          "tau": -0.6190476190476191,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.1191697761124164,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1827,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6545,
+          "p_judge_keeps_own_top1": 0.652,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1827,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6391,
+          "p_judge_keeps_own_top1": 0.6364,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2533,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1982,
+          "p_judge_keeps_own_top1": 0.7104,
+          "human_theta_gap_winner_minus_pick": 0.16637614276004525,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9531,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2541
+    },
+    "leave-out site: site_02 (\u221212 sessions)": {
+      "human": {
+        "n_sessions": 2541,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9423,
+        "p_first_beats_second_point": 0.543429131160837,
+        "p_first_beats_second_ci": [
+          0.4945787474772477,
+          0.5928927800091749
+        ],
+        "theta": [
+          0.10833955579591519,
+          0.42135861003556446,
+          0.3557183786063031,
+          0.4490931973155739,
+          0.47789445179826573,
+          0.6520498245259074,
+          -2.4644540180775296
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2541,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.4066,
+          "p_judge_keeps_own_top1": 0.39,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2541,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.4184,
+          "p_judge_keeps_own_top1": 0.4023,
+          "human_theta_gap_winner_minus_pick": 0.1741553727276417,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9605,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2541,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3658,
+          "p_judge_keeps_own_top1": 0.6354,
+          "human_theta_gap_winner_minus_pick": 0.1741553727276417,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9605,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2541,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2305,
+          "p_judge_keeps_own_top1": 0.5966,
+          "human_theta_gap_winner_minus_pick": 0.1741553727276417,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9605,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2541,
+          "tau": -0.6190476190476191,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.116503842603437,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1827,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6775,
+          "p_judge_keeps_own_top1": 0.6757,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1827,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6712,
+          "p_judge_keeps_own_top1": 0.6684,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2533,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2659,
+          "p_judge_keeps_own_top1": 0.6568,
+          "human_theta_gap_winner_minus_pick": 0.1631068472923728,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9494,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2541
+    },
+    "leave-out site: site_03 (\u22121 sessions)": {
+      "human": {
+        "n_sessions": 2552,
+        "top1": "pi0_fast_droid",
+        "p_keeps_own_top1": 0.9417,
+        "p_first_beats_second_point": 0.543830328304651,
+        "p_first_beats_second_ci": [
+          0.4957728960565365,
+          0.5921182088029684
+        ],
+        "theta": [
+          0.11517616948501341,
+          0.4285659341842553,
+          0.3671195220654514,
+          0.4474637625507122,
+          0.47434263518333913,
+          0.6501151095322792,
+          -2.48278313300105
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 2552,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.3992,
+          "p_judge_keeps_own_top1": 0.3841,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 2552,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.418,
+          "p_judge_keeps_own_top1": 0.398,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 2552,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.3333333333333333,
+            0.9047619047619048
+          ],
+          "tau_width": 0.5714285714285714,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.3844,
+          "p_judge_keeps_own_top1": 0.6119,
+          "human_theta_gap_winner_minus_pick": 0.1757724743489401,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9631,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 2552,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1977,
+          "p_judge_keeps_own_top1": 0.6271,
+          "human_theta_gap_winner_minus_pick": 0.1757724743489401,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9631,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 2552,
+          "tau": -0.7142857142857143,
+          "tau_ci": [
+            -0.9047619047619048,
+            -0.23809523809523808
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0,
+          "p_judge_keeps_own_top1": 1.0,
+          "human_theta_gap_winner_minus_pick": 3.1328982425333294,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 1838,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6859,
+          "p_judge_keeps_own_top1": 0.6842,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 1838,
+          "tau": 0.7142857142857143,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "pi0_fast_droid",
+          "p_top1_agree": 0.6966,
+          "p_judge_keeps_own_top1": 0.6946,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 2544,
+          "tau": 0.6190476190476191,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2309,
+          "p_judge_keeps_own_top1": 0.6916,
+          "human_theta_gap_winner_minus_pick": 0.16479594687681481,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.95,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "leave-one-site-out",
+      "inference_target": "the claim as it would read had that one site never participated. It is a sensitivity check on a single group, not a sampling target: the interval inside it is still a session bootstrap over what remains.",
+      "n_sessions_available": 2552
+    },
+    "drop dominant rater (1370 sessions, 53.7%)": {
+      "human": {
+        "n_sessions": 1183,
+        "top1": "paligemma_vq_droid",
+        "p_keeps_own_top1": 0.5117,
+        "p_first_beats_second_point": 0.5212242548404291,
+        "p_first_beats_second_ci": [
+          0.45450085991175004,
+          0.5872278463932511
+        ],
+        "theta": [
+          0.1611176213546293,
+          0.43458245547383884,
+          0.2145834931334833,
+          0.4714158317362864,
+          0.2942789577594678,
+          0.37922702362005634,
+          -1.955205383077762
+        ]
+      },
+      "arms": {
+        "roboreward_4b/video": {
+          "n_sessions": 1183,
+          "tau": 0.42857142857142855,
+          "tau_ci": [
+            0.14285714285714285,
+            0.8095238095238095
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_fast_specialist_droid",
+          "p_top1_agree": 0.2794,
+          "p_judge_keeps_own_top1": 0.6008,
+          "human_theta_gap_winner_minus_pick": 0.03683337626244754,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.6143,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video": {
+          "n_sessions": 1183,
+          "tau": 0.42857142857142855,
+          "tau_ci": [
+            0.047619047619047616,
+            0.8095238095238095
+          ],
+          "tau_width": 0.7619047619047619,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_fast_specialist_droid",
+          "p_top1_agree": 0.2985,
+          "p_judge_keeps_own_top1": 0.6005,
+          "human_theta_gap_winner_minus_pick": 0.03683337626244754,
+          "human_rank_of_pick": 2,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.6143,
+          "n_undefined_tau_draws": 0
+        },
+        "qwen25vl_7b/video": {
+          "n_sessions": 1183,
+          "tau": 0.42857142857142855,
+          "tau_ci": [
+            0.047619047619047616,
+            0.9047619047619048
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.2054,
+          "p_judge_keeps_own_top1": 0.3982,
+          "human_theta_gap_winner_minus_pick": 0.1771368739768186,
+          "human_rank_of_pick": 4,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9155,
+          "n_undefined_tau_draws": 0
+        },
+        "internvl3_8b/video": {
+          "n_sessions": 1183,
+          "tau": 0.8095238095238095,
+          "tau_ci": [
+            0.23809523809523808,
+            0.9047619047619048
+          ],
+          "tau_width": 0.6666666666666667,
+          "tau_excludes_zero": true,
+          "top1": "paligemma_vq_droid",
+          "p_top1_agree": 0.4141,
+          "p_judge_keeps_own_top1": 0.4574,
+          "human_theta_gap_winner_minus_pick": 0.0,
+          "human_rank_of_pick": 1,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": true,
+          "p_human_winner_above_pick": NaN,
+          "n_undefined_tau_draws": 0
+        },
+        "siglip2_b16/video": {
+          "n_sessions": 1183,
+          "tau": -0.3333333333333333,
+          "tau_ci": [
+            -0.7142857142857143,
+            0.14285714285714285
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "paligemma_binning_droid",
+          "p_top1_agree": 0.0008,
+          "p_judge_keeps_own_top1": 0.9942,
+          "human_theta_gap_winner_minus_pick": 2.4266212148140482,
+          "human_rank_of_pick": 7,
+          "p_pick_is_human_last": 1.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 1.0,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_4b/video#clean": {
+          "n_sessions": 481,
+          "tau": 0.3333333333333333,
+          "tau_ci": [
+            -0.047619047619047616,
+            0.8095238095238095
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "paligemma_fast_specialist_droid",
+          "p_top1_agree": 0.2586,
+          "p_judge_keeps_own_top1": 0.3757,
+          "human_theta_gap_winner_minus_pick": 0.09718212178110774,
+          "human_rank_of_pick": 3,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.6824,
+          "n_undefined_tau_draws": 0
+        },
+        "roboreward_8b/video#clean": {
+          "n_sessions": 481,
+          "tau": 0.14285714285714285,
+          "tau_ci": [
+            -0.047619047619047616,
+            0.8095238095238095
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "pi0_droid",
+          "p_top1_agree": 0.1646,
+          "p_judge_keeps_own_top1": 0.5498,
+          "human_theta_gap_winner_minus_pick": 0.21109310107974205,
+          "human_rank_of_pick": 4,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.8608,
+          "n_undefined_tau_draws": 0
+        },
+        "cosmos_reason2_8b/video": {
+          "n_sessions": 1179,
+          "tau": 0.42857142857142855,
+          "tau_ci": [
+            -0.047619047619047616,
+            0.8095238095238095
+          ],
+          "tau_width": 0.8571428571428572,
+          "tau_excludes_zero": false,
+          "top1": "paligemma_diffusion_droid",
+          "p_top1_agree": 0.1089,
+          "p_judge_keeps_own_top1": 0.7382,
+          "human_theta_gap_winner_minus_pick": 0.17706220900712527,
+          "human_rank_of_pick": 4,
+          "p_pick_is_human_last": 0.0,
+          "pick_is_human_top1": false,
+          "p_human_winner_above_pick": 0.9116,
+          "n_undefined_tau_draws": 0
+        }
+      },
+      "kind": "drop-dominant-cluster",
+      "inference_target": "the claim with the single group that supplies most of the data removed. It answers 'is this finding one rater's opinion?' and nothing wider.",
+      "n_sessions_available": 1183
+    }
+  },
+  "meta": {
+    "human_first": "pi0_fast_droid",
+    "human_second": "paligemma_diffusion_droid",
+    "dominant_site": "site_04",
+    "dominant_site_sessions": 1370,
+    "dominant_rater_sessions": 1370,
+    "dominant_rater_is_inside_dominant_site": true,
+    "dominant_rater_and_dominant_site_are_the_same_sessions": true,
+    "n_sites": 12,
+    "n_raters": 44,
+    "site_sizes": {
+      "site_04": 1370,
+      "site_01": 394,
+      "site_11": 318,
+      "site_07": 114,
+      "site_08": 101,
+      "site_12": 100,
+      "site_10": 91,
+      "site_09": 23,
+      "site_06": 17,
+      "site_05": 12,
+      "site_02": 12,
+      "site_03": 1
+    },
+    "n_draws": 10000,
+    "n_sessions": 2553,
+    "loso_threshold": "none \u2014 all 12 sites are reported; the smallest leaves 2,552 of 2,553 sessions and the largest leaves 1,183, so every site is feasible and none is omitted"
+  },
+  "claims_changing_status_between_units": [
+    "siglip2_b16/video"
+  ]
+}

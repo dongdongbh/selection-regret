@@ -1,0 +1,46 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c12/c12_ge600.json",
+      "sha256": "9768f06950b8cfa26168afb225612ed815ce4aae20dac98fd379cd7e323f683f"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c12/c12_ge300.json",
+      "sha256": "e8ce301e66946ac61d5c38325edad1bfd829f35598bf24831541f5ba0c68f247"
+    },
+    {
+      "path": "<robojudge>/runs/review5-2026-09-24/c12/c12_all.json",
+      "sha256": "8ff740b3bea89cfcb57c49981b37d8c891cf5480fe89d5610b947293e4c80dda"
+    },
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c10/c10.json",
+      "sha256": "9b0f62e5b39aa6808f2c36b6e632006c3145dc6879807aeca885a710e3f29e1f"
+    }
+  ],
+  "config": {
+    "analysis": "c12",
+    "seed": 20260802,
+    "ridge": 1e-06,
+    "thresholds": {
+      "ge600": 600,
+      "ge300": 300,
+      "all": 0
+    },
+    "tags": [
+      "llmv-2026-09-04",
+      "llmv-thresh-2026-09-24"
+    ],
+    "judge": "llmv_qwen35_9b/video"
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-24T19:20:12Z",
+  "row_counts": {
+    "ge600": 2506,
+    "ge300": 3022,
+    "all": 3214
+  }
+}

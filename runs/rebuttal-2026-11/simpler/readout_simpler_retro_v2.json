@@ -1,0 +1,601 @@
+{
+ "source_file": "in/metrics.py",
+ "source_sha256": "ee8596be6997d41295bf5b25f90c9b5b3ba47ef2bd92296b8c45e7ffc5606dc6",
+ "seed": 20260802,
+ "draws": 10000,
+ "summary": {
+  "tasks": 9,
+  "pick_is_real_best": 6,
+  "regret_points_per_task": {
+   "google_robot_pick_coke_can": 6.7,
+   "google_robot_move_near": 0.0,
+   "google_robot_open_drawer": 0.0,
+   "google_robot_close_drawer": 18.5,
+   "google_robot_place_apple_in_closed_top_drawer": 0.0,
+   "widowx_spoon_on_towel": 0.0,
+   "widowx_carrot_on_plate": 16.7,
+   "widowx_stack_cube": 0.0,
+   "widowx_put_eggplant_in_basket": 0.0
+  },
+  "max_regret_points": 18.5,
+  "tasks_with_positive_mmrv_but_zero_regret": [
+   "google_robot_move_near"
+  ],
+  "tasks_with_zero_mmrv_but_positive_regret": []
+ },
+ "n_real_check": {
+  "google_robot_pick_coke_can": {
+   "n": 75,
+   "rates_not_multiple_of_1_over_n": {}
+  },
+  "google_robot_move_near": {
+   "n": 60,
+   "rates_not_multiple_of_1_over_n": {}
+  },
+  "google_robot_open_drawer": {
+   "n": 27,
+   "rates_not_multiple_of_1_over_n": {}
+  },
+  "google_robot_close_drawer": {
+   "n": 27,
+   "rates_not_multiple_of_1_over_n": {}
+  },
+  "google_robot_place_apple_in_closed_top_drawer": {
+   "n": 27,
+   "rates_not_multiple_of_1_over_n": {}
+  },
+  "widowx_spoon_on_towel": {
+   "n": 24,
+   "rates_not_multiple_of_1_over_n": {}
+  },
+  "widowx_carrot_on_plate": {
+   "n": 24,
+   "rates_not_multiple_of_1_over_n": {}
+  },
+  "widowx_stack_cube": {
+   "n": 24,
+   "rates_not_multiple_of_1_over_n": {}
+  },
+  "widowx_put_eggplant_in_basket": {
+   "n": 24,
+   "rates_not_multiple_of_1_over_n": {
+    "octo-small": 0.4
+   }
+  }
+ },
+ "per_task": {
+  "google_robot_pick_coke_can": {
+   "task": "google_robot_pick_coke_can",
+   "policies": [
+    "octo-base",
+    "rt-1-15pct",
+    "rt-1-begin",
+    "rt-1-converged",
+    "rt-1-x",
+    "rt-2-x"
+   ],
+   "real": {
+    "octo-base": 0.293,
+    "rt-1-15pct": 0.92,
+    "rt-1-begin": 0.133,
+    "rt-1-converged": 0.853,
+    "rt-1-x": 0.76,
+    "rt-2-x": 0.907
+   },
+   "sim": {
+    "octo-base": 0.17,
+    "rt-1-15pct": 0.71,
+    "rt-1-begin": 0.027,
+    "rt-1-converged": 0.857,
+    "rt-1-x": 0.567,
+    "rt-2-x": 0.787
+   },
+   "real_best": "rt-1-15pct",
+   "real_best_ties": [
+    "rt-1-15pct"
+   ],
+   "sim_pick": "rt-1-converged",
+   "sim_pick_ties": [
+    "rt-1-converged"
+   ],
+   "rank_of_pick_in_real": 3,
+   "regret_points": 6.7,
+   "mmrv": 0.031,
+   "pearson": 0.975,
+   "n_real_trials": 75,
+   "n_real_note": "stated: 3 orientations x 25 grid positions = 75 trials (Appendix B); Table IV per-orientation rates are multiples of 1/25",
+   "boot": {
+    "p_pick_is_real_best": 0.061,
+    "regret_points_mean": 8.0,
+    "regret_points_95": [
+     0.0,
+     17.3
+    ]
+   }
+  },
+  "google_robot_move_near": {
+   "task": "google_robot_move_near",
+   "policies": [
+    "octo-base",
+    "rt-1-15pct",
+    "rt-1-begin",
+    "rt-1-converged",
+    "rt-1-x",
+    "rt-2-x"
+   ],
+   "real": {
+    "octo-base": 0.35,
+    "rt-1-15pct": 0.583,
+    "rt-1-begin": 0.017,
+    "rt-1-converged": 0.633,
+    "rt-1-x": 0.45,
+    "rt-2-x": 0.733
+   },
+   "sim": {
+    "octo-base": 0.042,
+    "rt-1-15pct": 0.354,
+    "rt-1-begin": 0.05,
+    "rt-1-converged": 0.442,
+    "rt-1-x": 0.317,
+    "rt-2-x": 0.779
+   },
+   "real_best": "rt-2-x",
+   "real_best_ties": [
+    "rt-2-x"
+   ],
+   "sim_pick": "rt-2-x",
+   "sim_pick_ties": [
+    "rt-2-x"
+   ],
+   "rank_of_pick_in_real": 1,
+   "regret_points": 0.0,
+   "mmrv": 0.111,
+   "pearson": 0.856,
+   "n_real_trials": 60,
+   "n_real_note": "stated: 5 x 2 x 6 = 60 trials (Appendix B)",
+   "boot": {
+    "p_pick_is_real_best": 0.874,
+    "regret_points_mean": 0.6,
+    "regret_points_95": [
+     0.0,
+     6.7
+    ]
+   }
+  },
+  "google_robot_open_drawer": {
+   "task": "google_robot_open_drawer",
+   "policies": [
+    "octo-base",
+    "rt-1-15pct",
+    "rt-1-begin",
+    "rt-1-converged",
+    "rt-1-x",
+    "rt-2-x"
+   ],
+   "real": {
+    "octo-base": 0.148,
+    "rt-1-15pct": 0.704,
+    "rt-1-begin": 0.0,
+    "rt-1-converged": 0.815,
+    "rt-1-x": 0.519,
+    "rt-2-x": 0.333
+   },
+   "sim": {
+    "octo-base": 0.009,
+    "rt-1-15pct": 0.463,
+    "rt-1-begin": 0.0,
+    "rt-1-converged": 0.601,
+    "rt-1-x": 0.296,
+    "rt-2-x": 0.157
+   },
+   "real_best": "rt-1-converged",
+   "real_best_ties": [
+    "rt-1-converged"
+   ],
+   "sim_pick": "rt-1-converged",
+   "sim_pick_ties": [
+    "rt-1-converged"
+   ],
+   "rank_of_pick_in_real": 1,
+   "regret_points": 0.0,
+   "mmrv": 0.0,
+   "pearson": 0.983,
+   "n_real_trials": 27,
+   "n_real_note": "derived: Appendix B states 9 positions x 3 drawers x 2 (open, close) = 54 trials, so 27 per direction; every released rate is a multiple of 1/27",
+   "boot": {
+    "p_pick_is_real_best": 0.876,
+    "regret_points_mean": 0.9,
+    "regret_points_95": [
+     0.0,
+     11.1
+    ]
+   }
+  },
+  "google_robot_close_drawer": {
+   "task": "google_robot_close_drawer",
+   "policies": [
+    "octo-base",
+    "rt-1-15pct",
+    "rt-1-begin",
+    "rt-1-converged",
+    "rt-1-x",
+    "rt-2-x"
+   ],
+   "real": {
+    "octo-base": 0.519,
+    "rt-1-15pct": 0.889,
+    "rt-1-begin": 0.0,
+    "rt-1-converged": 0.926,
+    "rt-1-x": 0.741,
+    "rt-2-x": 0.63
+   },
+   "sim": {
+    "octo-base": 0.444,
+    "rt-1-15pct": 0.667,
+    "rt-1-begin": 0.278,
+    "rt-1-converged": 0.861,
+    "rt-1-x": 0.891,
+    "rt-2-x": 0.343
+   },
+   "real_best": "rt-1-converged",
+   "real_best_ties": [
+    "rt-1-converged"
+   ],
+   "sim_pick": "rt-1-x",
+   "sim_pick_ties": [
+    "rt-1-x"
+   ],
+   "rank_of_pick_in_real": 3,
+   "regret_points": 18.5,
+   "mmrv": 0.123,
+   "pearson": 0.771,
+   "n_real_trials": 27,
+   "n_real_note": "derived: as open_drawer, 27 per direction; every released rate is a multiple of 1/27",
+   "boot": {
+    "p_pick_is_real_best": 0.022,
+    "regret_points_mean": 19.8,
+    "regret_points_95": [
+     3.7,
+     37.0
+    ]
+   }
+  },
+  "google_robot_place_apple_in_closed_top_drawer": {
+   "task": "google_robot_place_apple_in_closed_top_drawer",
+   "policies": [
+    "octo-base",
+    "rt-1-15pct",
+    "rt-1-begin",
+    "rt-1-converged",
+    "rt-1-x",
+    "rt-2-x"
+   ],
+   "real": {
+    "octo-base": 0.0,
+    "rt-1-15pct": 0.185,
+    "rt-1-begin": 0.0,
+    "rt-1-converged": 0.185,
+    "rt-1-x": 0.407,
+    "rt-2-x": 0.074
+   },
+   "sim": {
+    "octo-base": 0.0,
+    "rt-1-15pct": 0.13,
+    "rt-1-begin": 0.0,
+    "rt-1-converged": 0.065,
+    "rt-1-x": 0.213,
+    "rt-2-x": 0.037
+   },
+   "real_best": "rt-1-x",
+   "real_best_ties": [
+    "rt-1-x"
+   ],
+   "sim_pick": "rt-1-x",
+   "sim_pick_ties": [
+    "rt-1-x"
+   ],
+   "rank_of_pick_in_real": 1,
+   "regret_points": 0.0,
+   "mmrv": 0.0,
+   "pearson": 0.969,
+   "n_real_trials": 27,
+   "n_real_note": "stated: 3 x 9 = 27 trials (Appendix B)",
+   "boot": {
+    "p_pick_is_real_best": 0.957,
+    "regret_points_mean": 0.3,
+    "regret_points_95": [
+     0.0,
+     3.7
+    ]
+   }
+  },
+  "widowx_spoon_on_towel": {
+   "task": "widowx_spoon_on_towel",
+   "policies": [
+    "octo-base",
+    "octo-small",
+    "rt-1-x"
+   ],
+   "real": {
+    "octo-base": 0.333,
+    "octo-small": 0.417,
+    "rt-1-x": 0.0
+   },
+   "sim": {
+    "octo-base": 0.125,
+    "octo-small": 0.472,
+    "rt-1-x": 0.0
+   },
+   "real_best": "octo-small",
+   "real_best_ties": [
+    "octo-small"
+   ],
+   "sim_pick": "octo-small",
+   "sim_pick_ties": [
+    "octo-small"
+   ],
+   "rank_of_pick_in_real": 1,
+   "regret_points": 0.0,
+   "mmrv": 0.0,
+   "pearson": 0.827,
+   "n_real_trials": 24,
+   "n_real_note": "stated: 2 x 12 = 24 trials (Appendix B)",
+   "boot": {
+    "p_pick_is_real_best": 0.772,
+    "regret_points_mean": 2.4,
+    "regret_points_95": [
+     0.0,
+     16.7
+    ]
+   }
+  },
+  "widowx_carrot_on_plate": {
+   "task": "widowx_carrot_on_plate",
+   "policies": [
+    "octo-base",
+    "octo-small",
+    "rt-1-x"
+   ],
+   "real": {
+    "octo-base": 0.25,
+    "octo-small": 0.083,
+    "rt-1-x": 0.0
+   },
+   "sim": {
+    "octo-base": 0.083,
+    "octo-small": 0.097,
+    "rt-1-x": 0.042
+   },
+   "real_best": "octo-base",
+   "real_best_ties": [
+    "octo-base"
+   ],
+   "sim_pick": "octo-small",
+   "sim_pick_ties": [
+    "octo-small"
+   ],
+   "rank_of_pick_in_real": 2,
+   "regret_points": 16.7,
+   "mmrv": 0.111,
+   "pearson": 0.571,
+   "n_real_trials": 24,
+   "n_real_note": "derived: Appendix B says 'a similar setup' to the 24-trial spoon task; released rates 0.250 and 0.083 are multiples of 1/24",
+   "boot": {
+    "p_pick_is_real_best": 0.08,
+    "regret_points_mean": 16.9,
+    "regret_points_95": [
+     0.0,
+     37.5
+    ]
+   }
+  },
+  "widowx_stack_cube": {
+   "task": "widowx_stack_cube",
+   "policies": [
+    "octo-base",
+    "octo-small",
+    "rt-1-x"
+   ],
+   "real": {
+    "octo-base": 0.0,
+    "octo-small": 0.125,
+    "rt-1-x": 0.0
+   },
+   "sim": {
+    "octo-base": 0.0,
+    "octo-small": 0.042,
+    "rt-1-x": 0.0
+   },
+   "real_best": "octo-small",
+   "real_best_ties": [
+    "octo-small"
+   ],
+   "sim_pick": "octo-small",
+   "sim_pick_ties": [
+    "octo-small"
+   ],
+   "rank_of_pick_in_real": 1,
+   "regret_points": 0.0,
+   "mmrv": 0.0,
+   "pearson": 1.0,
+   "n_real_trials": 24,
+   "n_real_note": "stated: 2 x 12 = 24 trials (Appendix B)",
+   "boot": {
+    "p_pick_is_real_best": 1.0,
+    "regret_points_mean": 0.0,
+    "regret_points_95": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "widowx_put_eggplant_in_basket": {
+   "task": "widowx_put_eggplant_in_basket",
+   "policies": [
+    "octo-base",
+    "octo-small",
+    "rt-1-x"
+   ],
+   "real": {
+    "octo-base": 0.25,
+    "octo-small": 0.4,
+    "rt-1-x": 0.0
+   },
+   "sim": {
+    "octo-base": 0.431,
+    "octo-small": 0.569,
+    "rt-1-x": 0.0
+   },
+   "real_best": "octo-small",
+   "real_best_ties": [
+    "octo-small"
+   ],
+   "sim_pick": "octo-small",
+   "sim_pick_ties": [
+    "octo-small"
+   ],
+   "rank_of_pick_in_real": 1,
+   "regret_points": 0.0,
+   "mmrv": 0.0,
+   "pearson": 0.989,
+   "n_real_trials": 24,
+   "n_real_note": "stated: 'a total of 24 trials' (Appendix B); released octo-small rate 0.400 is not a multiple of 1/24, and Table V prints 0.233 and 0.433 (multiples of 1/30) instead of metrics.py's 0.250 and 0.400; the pick and the real best are octo-small under both",
+   "boot": {
+    "p_pick_is_real_best": 0.9,
+    "regret_points_mean": 0.9,
+    "regret_points_95": [
+     0.0,
+     12.5
+    ]
+   }
+  }
+ },
+ "table1_reproduction": {
+  "reported_mmrv": {
+   "pick_coke_can": 0.031,
+   "move_near": 0.111,
+   "drawer": 0.027,
+   "average": 0.056
+  },
+  "reported_pearson": {
+   "pick_coke_can": 0.976,
+   "move_near": 0.855,
+   "drawer": 0.942,
+   "average": 0.924
+  },
+  "recomputed_mmrv": {
+   "google_pick_coke_can": 0.031,
+   "google_move_near": 0.111,
+   "google_drawer_open_close_mean": 0.055,
+   "average": 0.066
+  },
+  "recomputed_pearson": {
+   "google_pick_coke_can": 0.975,
+   "google_move_near": 0.856,
+   "google_drawer_open_close_mean": 0.916,
+   "average": 0.916
+  },
+  "reported_table_iv_drawer_group": {
+   "mmrv": 0.055,
+   "pearson": 0.915
+  },
+  "recomputed_table1_drawer_as_mean_of_drawer_group_and_apple": {
+   "mmrv": 0.028,
+   "pearson": 0.943
+  },
+  "reported_table_iv_close_drawer": {
+   "mmrv": 0.123,
+   "pearson": 0.768
+  }
+ },
+ "google_pooled": {
+  "task": "google_robot_pooled_5_tasks",
+  "policies": [
+   "octo-base",
+   "rt-1-15pct",
+   "rt-1-begin",
+   "rt-1-converged",
+   "rt-1-x",
+   "rt-2-x"
+  ],
+  "real": {
+   "octo-base": 0.262,
+   "rt-1-15pct": 0.6562,
+   "rt-1-begin": 0.030000000000000006,
+   "rt-1-converged": 0.6824000000000001,
+   "rt-1-x": 0.5754,
+   "rt-2-x": 0.5354
+  },
+  "sim": {
+   "octo-base": 0.133,
+   "rt-1-15pct": 0.4648,
+   "rt-1-begin": 0.07100000000000001,
+   "rt-1-converged": 0.5652,
+   "rt-1-x": 0.4568,
+   "rt-2-x": 0.42060000000000003
+  },
+  "real_best": "rt-1-converged",
+  "real_best_ties": [
+   "rt-1-converged"
+  ],
+  "sim_pick": "rt-1-converged",
+  "sim_pick_ties": [
+   "rt-1-converged"
+  ],
+  "rank_of_pick_in_real": 1,
+  "regret_points": 0.0,
+  "mmrv": 0.0,
+  "pearson": 0.974,
+  "n_real_trials": 216,
+  "n_real_note": "sum of the five task counts, treated as one binomial per policy (approximation)",
+  "boot": {
+   "p_pick_is_real_best": 0.743,
+   "regret_points_mean": 0.7,
+   "regret_points_95": [
+    0.0,
+    6.0
+   ]
+  }
+ },
+ "widowx_pooled": {
+  "task": "widowx_pooled_4_tasks",
+  "policies": [
+   "octo-base",
+   "octo-small",
+   "rt-1-x"
+  ],
+  "real": {
+   "octo-base": 0.20825,
+   "octo-small": 0.25625,
+   "rt-1-x": 0.0
+  },
+  "sim": {
+   "octo-base": 0.15975,
+   "octo-small": 0.295,
+   "rt-1-x": 0.0105
+  },
+  "real_best": "octo-small",
+  "real_best_ties": [
+   "octo-small"
+  ],
+  "sim_pick": "octo-small",
+  "sim_pick_ties": [
+   "octo-small"
+  ],
+  "rank_of_pick_in_real": 1,
+  "regret_points": 0.0,
+  "mmrv": 0.0,
+  "pearson": 0.95,
+  "n_real_trials": 96,
+  "n_real_note": "sum of the four task counts (approximation)",
+  "boot": {
+   "p_pick_is_real_best": 0.81,
+   "regret_points_mean": 0.7,
+   "regret_points_95": [
+    0.0,
+    7.3
+   ]
+  }
+ },
+ "computed_at": "2026-11-07 17:46:37"
+}

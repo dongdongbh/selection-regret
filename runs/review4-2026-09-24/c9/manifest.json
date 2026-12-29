@@ -1,0 +1,194 @@
+{
+  "inputs": [
+    {
+      "path": "<robojudge>/runs/parse/dev/sessions.parquet",
+      "sha256": "bd38e30253eed25f88a31f37f569a91222989ff46ab4183dbd4d44547ae139d0"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/contamination/clean_episode_ids.txt",
+      "sha256": "d2756466963b53692da27fe351bdd3549dc42812bc86bbadda730305eb9b81d1"
+    },
+    {
+      "path": "<robojudge>/runs/judge/2026-08-08/index/episodes.jsonl",
+      "sha256": "085ee96b0bbd6ff62593e9fd9c8920e993dae683d5cd32fe0c1771b1cd515fe0"
+    },
+    {
+      "path": "<robojudge>/scripts/review3/c1_selection.py",
+      "sha256": "6fe98851ce0c61e1dff08e7fa53b138a6e160ca089dbe9858ad3764f4c2f4590"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/session.pkl",
+      "sha256": "8648145cd48873dd061e9962c95a9cc05fd7353dda46ea1f8fbedb71d216be86"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/rater.pkl",
+      "sha256": "7bad993887182971ca83d499bfd046b9b607523a7acef5932b1b3e3bc32aad3c"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/site.pkl",
+      "sha256": "76fe6dc525d3c7d10486cf7d9f065015f7db3dce6c1e009c9050a73ae1102053"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/drop-dominant.pkl",
+      "sha256": "cdad1d26f53bf1e1813a9d4c4b1a4395ebbe7d0ffb7e0092254f4779b35c958e"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/site-equal.pkl",
+      "sha256": "eb902510602bfe246c9fac059413bdc7783599c2e7206210bbc0eaf015fd89f6"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/rater-equal.pkl",
+      "sha256": "dbdeff217eda2b406bfbddb972c2ded53414a1cc90e00d3baa19a8b21df3fea6"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/_parts/d10000/session.json",
+      "sha256": "7221dcdc9a419a4462ff31d59edb1801e61edd5037640cf06cb33d2532420430"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/_parts/d10000/rater.json",
+      "sha256": "77bd4a72c8bbabdcf7dfc44bbea1cd2f663ab1d5641852bdbc7d9809694c3b14"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/_parts/d10000/site.json",
+      "sha256": "1c3a92b99054f221d2a98c4417af571f28e95b91da60e9d98ab2f74e75ef68a9"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/_parts/d10000/drop-dominant.json",
+      "sha256": "b5c24b4e6163157b34d1962cd34552d86bff48581cace3a3456656632f9c661c"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/_parts/d10000/site-equal.json",
+      "sha256": "52765ce0385256d1d2e961afb903f3aa3b2cdc9c5cb607953c0269c7ddc82d53"
+    },
+    {
+      "path": "<robojudge>/runs/review3-2026-09-22/c1/_parts/d10000/rater-equal.json",
+      "sha256": "1cc3bb36b89fc1acdd3850ef03fef05244f22ff37a101268af0e12468ee1e25c"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/clean-session.pkl",
+      "sha256": "27ff5e79a4b350024b1d0aa7e8b3312d14bda4e557f47bbb9275884ff6bf6d9d"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/clean-rater.pkl",
+      "sha256": "ce06d4399e328e526c4a639f568c0119e599260361201e7a142ae218b5d2c3bc"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/clean-site.pkl",
+      "sha256": "d6de0bcfa7581e41d3e42c4e3291f895ce166c41154681119a333eb90f007cef"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/strict-session.pkl",
+      "sha256": "43c09cedc553279c32be7b2dcf8c5d24a1e3fa1ced68605c32de0d973877509d"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/strict-rater.pkl",
+      "sha256": "5a37584943a1727cb603e09957c4b36ef8cfd6bde01817165732e769bf9d5281"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/strict-site.pkl",
+      "sha256": "4fde5c28bd3cb711588c3958997af334766931220912aaa78dfdcc47dea89c79"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/strict-drop-dominant.pkl",
+      "sha256": "6142fb6ac28da98d31854fdc077f4d2e0f4ffa9813b0972bf83c2cfd02ee3d5b"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/strict-site-equal.pkl",
+      "sha256": "787d5ac1aa790f3dcffe54c292be4dafa8c565dfc892612b3eef32f9ad6a478b"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/d10000/strict-rater-equal.pkl",
+      "sha256": "29d40b84f1f7d443f78bae271e06e2dd110f533faf958ccf13ddf430bfba9f14"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/ev-cosmos_reason2_8b-o200-i500.pkl",
+      "sha256": "c4b56d0afcba0b8065b1dde187d96d89b150e0efba867d6608b70dcd3c8c88a4"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/ev-internvl3_8b-o200-i500.pkl",
+      "sha256": "e7d8e8009691251e48d0a2e69b6fa1e9233038738519cb69f08c8473a1babb48"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/ev-qwen25vl_7b-o200-i500.pkl",
+      "sha256": "c68be79acf1a963bc415782d49c2167e7397bec64ca4171e1e30bf1db1d180e1"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/ev-roboreward_4b-o200-i500.pkl",
+      "sha256": "72ea3fdf652c6d31d94dd0d6f9b9b5393ba12e908813c0bc28b312d1cbdc8e43"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/ev-roboreward_8b-o200-i500.pkl",
+      "sha256": "653f4556a94ce7afb0c1391cb60f053e4285afd2bbf718325f2d476221b8dc6b"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/mean-llmv_qwen35_9b-o200-i500.pkl",
+      "sha256": "5110d6b8bc3f3044fc74f4809ed71c41ba53093f24de0874fd5ccd3fb67a767b"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/mean-qwen25vl_72b-o200-i500.pkl",
+      "sha256": "4fe8f042edc65abdba6a5d956a0a3e2fd763aa309ab4ed3f6a020a3319245748"
+    },
+    {
+      "path": "<robojudge>/runs/review4-2026-09-24/c9/_parts/double/pairs-o200-i500.pkl",
+      "sha256": "6f3813b4886f7ab0be8a3bf3fd329a2500e81a8de8d1ed11ebc7cbe936e82c11"
+    }
+  ],
+  "config": {
+    "analysis": "c9",
+    "seed": 20260802,
+    "n_bootstrap": 10000,
+    "ridge": 1e-06,
+    "ci_level": 0.95,
+    "policies": [
+      "pi0_droid",
+      "paligemma_fast_specialist_droid",
+      "paligemma_fast_droid",
+      "paligemma_vq_droid",
+      "paligemma_diffusion_droid",
+      "pi0_fast_droid",
+      "paligemma_binning_droid"
+    ],
+    "schemes": [
+      "session",
+      "rater",
+      "site",
+      "drop-dominant",
+      "site-equal",
+      "rater-equal"
+    ],
+    "fixed_variants": [
+      "site-equal-ref",
+      "rater-equal-ref",
+      "drop-dominant-ref"
+    ],
+    "deltas": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "arms": [
+      "roboreward_4b/video",
+      "roboreward_8b/video",
+      "cosmos_reason2_8b/video",
+      "qwen25vl_7b/video",
+      "internvl3_8b/video",
+      "siglip2_b16/video",
+      "roboreward_4b/video#clean",
+      "roboreward_8b/video#clean",
+      "qwen25vl_72b/video",
+      "llmv_qwen35_9b/video",
+      "HUMAN partial_success",
+      "HUMAN binary_success"
+    ]
+  },
+  "git_sha": "<redacted>",
+  "created_at": "2026-09-24T07:18:42Z",
+  "row_counts": {
+    "arms": 12,
+    "schemes": 6,
+    "fixed_variants": 3,
+    "matched_sessions": 2498
+  }
+}
