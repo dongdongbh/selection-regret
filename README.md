@@ -1,7 +1,7 @@
 # Selection Regret: Validating Automatic Evaluators for Robot Policies
 
 Code, data and analysis outputs for the paper by Dongda Li and Senem Velipasalar
-(ICLR 2027 submission; OpenReview forum and arXiv: to come).
+(arXiv:2612.47170, <https://arxiv.org/abs/2612.47170>).
 
 Repository: <https://github.com/dongdongbh/selection-regret>
 
@@ -318,12 +318,13 @@ hashes refer to the files before this rewrite.
 ## Citation
 
 ```
-@misc{li2027selectionregret,
-  title     = {Selection Regret: Validating Automatic Evaluators for Robot Policies},
-  author    = {Li, Dongda and Velipasalar, Senem},
-  howpublished = {Submitted to the International Conference on Learning Representations (ICLR)},
-  year      = {2027},
-  note      = {OpenReview forum and arXiv: to come},
-  url       = {https://github.com/dongdongbh/selection-regret}
+@misc{li2026selectionregret,
+  title         = {Selection Regret: Validating Automatic Evaluators for Robot Policies},
+  author        = {Li, Dongda and Velipasalar, Senem},
+  year          = {2026},
+  eprint        = {2612.47170},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.47170}
 }
 ```
