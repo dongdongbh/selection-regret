@@ -8,46 +8,80 @@
     <link rel="canonical" href="https://dongdongbh.github.io/selection-regret/">
     <link rel="stylesheet" href="site.css">
   </head>
-  <body>
+  <body id="overview">
     <header>
-      <a href="https://dongdongbh.tech/projects/">← Dongda Li’s projects</a>
-      <span>arXiv preprint · 2026</span>
+      <a class="brand" href="#overview"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 26V15h6v11zm10 0V9h6v17zm10 0V2h6v24z"/><circle cx="6" cy="8" r="3" fill="#ed9d36"/></svg>Selection Regret</a>
+      <nav aria-label="On this page">
+        <a href="#example">Example</a>
+        <a href="#abstract">Abstract</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#citation">Citation</a>
+      </nav>
     </header>
     <main>
-      <article>
+      <div class="intro">
+        <p class="kicker">arXiv preprint · 2026</p>
+        <h1><em>Selection Regret</em> <span>Validating Automatic Evaluators for Robot Policies</span></h1>
+        <p class="authors">
+          <span><a href="https://dongdongbh.tech/">Dongda Li</a></span>
+          <span>Senem Velipasalar</span>
+        </p>
+        <p class="institutes">Syracuse University</p>
+        <nav aria-label="Research resources">
+          <a href="https://arxiv.org/html/2612.47170v1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H5V2h1m8 0v6h5M9 12h6m-6 4h6"/></svg>Paper</a>
+          <a href="https://arxiv.org/pdf/2612.47170"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>PDF</a>
+          <a href="https://github.com/dongdongbh/selection-regret"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>GitHub</a>
+          <a href="https://github.com/dongdongbh/selection-regret/blob/main/DATA.md"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a9 3 0 1 0 18 0 9 3 0 1 0-18 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0"/></svg>Data</a>
+          <a href="#citation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v7l-4 7H3l3-7H4zM15 5h6v7l-4 7h-3l3-7h-2z"/></svg>Cite</a>
+        </nav>
+      </div>
+      <section id="example">
         <div>
-          <h1>Selection Regret: Validating Automatic Evaluators for Robot Policies</h1>
-          <p class="authors"><a href="https://dongdongbh.tech/">Dongda Li</a> and Senem Velipasalar</p>
-          <p class="institutes">Syracuse University</p>
-          <nav aria-label="Research resources">
-            <a href="https://arxiv.org/html/2612.47170v1">Paper</a>
-            <a href="https://arxiv.org/pdf/2612.47170">PDF</a>
-            <a href="https://github.com/dongdongbh/selection-regret">GitHub</a>
-            <a href="https://github.com/dongdongbh/selection-regret/blob/main/DATA.md">Data</a>
-            <a href="#citation">Cite</a>
-          </nav>
+          <p class="kicker">ArmnetBench · 7 policies</p>
+          <h2>What does a wrong choice cost?</h2>
+          <p>Choose an evaluator to see where its pick ranks against human judgments. Each bar shows how many success points that choice gives up.</p>
         </div>
-        <figure>
-          <strong>Success points lost on ArmnetBench</strong>
+        <fieldset>
+          <legend>Success points lost · lower is better</legend>
           <div class="chart">
-            <div>Qwen2.5-VL-72B<i style="width:0.00%"></i><b>0</b></div>
-            <div>RoboReward-4B<i style="width:38.34%"></i><b>12.5</b></div>
-            <div>Clip length<i style="width:55.83%"></i><b>18.2</b></div>
-            <div>SigLIP2<i style="width:64.42%"></i><b>21</b></div>
-            <div>Qwen2.5-VL-7B<i style="width:100.00%"></i><b>32.6</b></div>
+            <label>
+              <input type="radio" name="evaluator" value="0">
+              Qwen2.5-VL-72B<span><i style="width:0.00%"></i></span><b>0</b>
+              <small>Policy rank 1 of 7 · Kendall’s τ = 0.524</small>
+            </label>
+            <label>
+              <input type="radio" name="evaluator" value="1" checked>
+              RoboReward-4B<span><i style="width:38.34%"></i></span><b>12.5</b>
+              <small>Policy rank 2 of 7 · Kendall’s τ = 0.429</small>
+            </label>
+            <label>
+              <input type="radio" name="evaluator" value="2">
+              Clip length<span><i style="width:55.83%"></i></span><b>18.2</b>
+              <small>Policy rank 3 of 7 · Kendall’s τ = 0.333</small>
+            </label>
+            <label>
+              <input type="radio" name="evaluator" value="3">
+              SigLIP2<span><i style="width:64.42%"></i></span><b>21</b>
+              <small>Policy rank 4 of 7 · Kendall’s τ = 0.333</small>
+            </label>
+            <label>
+              <input type="radio" name="evaluator" value="4">
+              Qwen2.5-VL-7B<span><i style="width:100.00%"></i></span><b>32.6</b>
+              <small>Policy rank 7 of 7 · Kendall’s τ = 0.143</small>
+            </label>
           </div>
-          <figcaption>Selection regret for four evaluators and a clip length baseline. Zero means the evaluator picked the reference winner. <a href="https://arxiv.org/html/2612.47170v1">Figure 1</a> reports uncertainty intervals.</figcaption>
-        </figure>
-      </article>
-      <section>
-        <h2>Abstract</h2>
-        <div><p>A robot evaluator can rank policies well overall and still recommend the wrong one. We measure the cost of that decision. Selection regret is the gap between the best policy under a human reference and the policy the evaluator selects.</p></div>
+        </fieldset>
       </section>
-      <section>
+      <section id="abstract">
+        <h2>Abstract</h2>
+        <div><p>A robot evaluator can rank policies well overall and still recommend the wrong one. We measure the cost of that decision. Selection regret is the gap between the best policy under a human reference and the policy the evaluator selects. We study this gap on two real-robot benchmarks, ArmnetBench and RoboArena. We find that evaluators with similar rank correlations can lead to very different deployment decisions.</p></div>
+      </section>
+      <section id="method">
         <h2>Method</h2>
         <div><p>We score each policy with an automatic evaluator, take its top choice and compare that choice with a human reference. We resample the observations to estimate uncertainty in the choice, its cost and the reference ranking itself.</p></div>
       </section>
-      <section>
+      <section id="results">
         <h2>Results</h2>
         <div>
           <p>On ArmnetBench, Qwen2.5-VL-72B and RoboReward-4B had overlapping confidence intervals for rank correlation. Qwen chose the reference winner. RoboReward chose a policy that scored 12.5 success points lower, with a 95% interval of 6.1 to 18.7 points.</p>
@@ -76,6 +110,7 @@
 }</pre>
         </div>
       </section>
+      <footer><a href="https://dongdongbh.tech/projects/">More research by Dongda Li</a><a href="#overview">Back to top ↑</a></footer>
     </main>
     <script>
       const button = document.querySelector('button');
