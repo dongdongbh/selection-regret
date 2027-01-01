@@ -1,5 +1,7 @@
 # Selection Regret: Validating Automatic Evaluators for Robot Policies
 
+[Project page](https://dongdongbh.github.io/selection-regret/)
+
 Code, data and analysis outputs for the paper by Dongda Li and Senem Velipasalar
 (arXiv:2612.47170, <https://arxiv.org/abs/2612.47170>).
 

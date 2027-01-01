@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Selection Regret: Validating Automatic Evaluators for Robot Policies</title>
+    <meta name="description" content="How much robot success do we lose when an automatic evaluator picks the wrong policy?">
+    <link rel="canonical" href="https://dongdongbh.github.io/selection-regret/">
+    <link rel="stylesheet" href="site.css">
+  </head>
+  <body>
+    <header>
+      <a href="https://dongdongbh.tech/projects/">← Dongda Li’s projects</a>
+      <span>arXiv preprint · 2026</span>
+    </header>
+    <main>
+      <article>
+        <div>
+          <h1>Selection Regret: Validating Automatic Evaluators for Robot Policies</h1>
+          <p class="authors"><a href="https://dongdongbh.tech/">Dongda Li</a> and Senem Velipasalar</p>
+          <p class="institutes">Syracuse University</p>
+          <nav aria-label="Research resources">
+            <a href="https://arxiv.org/html/2612.47170v1">Paper</a>
+            <a href="https://arxiv.org/pdf/2612.47170">PDF</a>
+            <a href="https://github.com/dongdongbh/selection-regret">GitHub</a>
+            <a href="https://github.com/dongdongbh/selection-regret/blob/main/DATA.md">Data</a>
+            <a href="#citation">Cite</a>
+          </nav>
+        </div>
+        <figure>
+          <strong>Success points lost on ArmnetBench</strong>
+          <div class="chart">
+            <div>Qwen2.5-VL-72B<i style="width:0.00%"></i><b>0</b></div>
+            <div>RoboReward-4B<i style="width:38.34%"></i><b>12.5</b></div>
+            <div>Clip length<i style="width:55.83%"></i><b>18.2</b></div>
+            <div>SigLIP2<i style="width:64.42%"></i><b>21</b></div>
+            <div>Qwen2.5-VL-7B<i style="width:100.00%"></i><b>32.6</b></div>
+          </div>
+          <figcaption>Selection regret for four evaluators and a clip length baseline. Zero means the evaluator picked the reference winner. <a href="https://arxiv.org/html/2612.47170v1">Figure 1</a> reports uncertainty intervals.</figcaption>
+        </figure>
+      </article>
+      <section>
+        <h2>Abstract</h2>
+        <div><p>A robot evaluator can rank policies well overall and still recommend the wrong one. We measure the cost of that decision. Selection regret is the gap between the best policy under a human reference and the policy the evaluator selects.</p></div>
+      </section>
+      <section>
+        <h2>Method</h2>
+        <div><p>We score each policy with an automatic evaluator, take its top choice and compare that choice with a human reference. We resample the observations to estimate uncertainty in the choice, its cost and the reference ranking itself.</p></div>
+      </section>
+      <section>
+        <h2>Results</h2>
+        <div><p>On ArmnetBench, Qwen2.5-VL-72B and RoboReward-4B had overlapping confidence intervals for rank correlation. Qwen chose the reference winner. RoboReward chose a policy that scored 12.5 success points lower, with a 95% interval of 6.1 to 18.7 points.</p>
+        <p>On RoboArena, we studied 2,553 double-blind comparisons across 5,106 episodes. The reference winner can change depending on whose preferences count. A deployment decision therefore depends on how we define success as well as how accurately we predict it.</p></div>
+      </section>
+      <section id="citation">
+        <h2>Citation</h2>
+        <div>
+          <div class="tools">
+            <button type="button" commandfor="bibtex" command="--copy" hidden>Copy BibTeX</button>
+            <span role="status"></span>
+          </div>
+          <pre id="bibtex">@misc{li2026selectionregret,
+  title         = {Selection Regret: Validating Automatic Evaluators for Robot Policies},
+  author        = {Li, Dongda and Velipasalar, Senem},
+  year          = {2026},
+  eprint        = {2612.47170},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.47170}
+}</pre>
+        </div>
+      </section>
+    </main>
+    <script>
+      const button = document.querySelector('button');
+      const feedback = document.querySelector('[role=status]');
+      const citation = document.getElementById('bibtex');
+      let timer;
+      async function copy() {
+        try {
+          await navigator.clipboard.writeText(citation.textContent);
+          feedback.textContent = 'Copied';
+        } catch {
+          feedback.textContent = 'Copy failed. Select the citation below to copy it manually.';
+        }
+        clearTimeout(timer);
+        timer = setTimeout(() => feedback.textContent = '', 4000);
+      }
+      if (navigator.clipboard?.writeText) {
+        button.hidden = false;
+        if ('commandForElement' in button) citation.addEventListener('command', copy);
+        else button.addEventListener('click', copy);
+      }
+    </script>
+  </body>
+</html>
