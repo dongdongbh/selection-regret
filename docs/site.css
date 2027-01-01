@@ -58,3 +58,5 @@ pre { font: .94rem/1.6 monospace; white-space: pre-wrap; overflow-wrap: anywhere
   .chart div { grid-template-columns: 1fr auto; }
   .chart i { grid-row: 2; grid-column: 1 / -1; height: .5rem; }
 }
+.results { margin-top: 1.7rem; background: none; padding: 0; }
+.results img { display: block; width: 100%; height: auto; }

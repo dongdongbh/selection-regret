@@ -49,8 +49,14 @@
       </section>
       <section>
         <h2>Results</h2>
-        <div><p>On ArmnetBench, Qwen2.5-VL-72B and RoboReward-4B had overlapping confidence intervals for rank correlation. Qwen chose the reference winner. RoboReward chose a policy that scored 12.5 success points lower, with a 95% interval of 6.1 to 18.7 points.</p>
-        <p>On RoboArena, we studied 2,553 double-blind comparisons across 5,106 episodes. The reference winner can change depending on whose preferences count. A deployment decision therefore depends on how we define success as well as how accurately we predict it.</p></div>
+        <div>
+          <p>On ArmnetBench, Qwen2.5-VL-72B and RoboReward-4B had overlapping confidence intervals for rank correlation. Qwen chose the reference winner. RoboReward chose a policy that scored 12.5 success points lower, with a 95% interval of 6.1 to 18.7 points.</p>
+          <p>On RoboArena, we studied 2,553 double-blind comparisons across 5,106 episodes. The reference winner can change depending on whose preferences count. A deployment decision therefore depends on how we define success as well as how accurately we predict it.</p>
+          <figure class="results">
+            <a href="armnet.png"><img src="armnet.png" width="1588" height="800" loading="lazy" alt="ArmnetBench regret versus rank correlation with 95% intervals, and the fraction of rankings that put the best policy first"></a>
+            <figcaption>Figure 1. Among all 5,040 ways to rank seven policies, only 42% of rankings with Kendall’s τ of 0.524 put the best policy first. Select the figure to see the full intervals.</figcaption>
+          </figure>
+        </div>
       </section>
       <section id="citation">
         <h2>Citation</h2>
