@@ -6,6 +6,25 @@
     <title>Selection Regret: Validating Automatic Evaluators for Robot Policies</title>
     <meta name="description" content="How much robot success do we lose when an automatic evaluator picks the wrong policy?">
     <link rel="canonical" href="https://dongdongbh.github.io/selection-regret/">
+    <script>
+      if (location.hostname === 'dongdongbh.github.io') {
+        const tag = document.createElement('script');
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-T5WX69V2D0';
+        document.head.append(tag);
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { window.dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-T5WX69V2D0', { content_group: 'selection-regret' });
+
+        function trackResource(event) {
+          if (event.button > 1) return;
+          const link = event.target.closest('a[data-event]');
+          if (link) gtag('event', link.dataset.event, { link_url: link.href });
+        }
+        document.addEventListener('click', trackResource);
+        document.addEventListener('auxclick', trackResource);
+      }
+    </script>
     <link rel="stylesheet" href="site.css">
   </head>
   <body id="overview">
@@ -29,10 +48,10 @@
         </p>
         <p class="institutes">Syracuse University</p>
         <nav aria-label="Research resources">
-          <a href="https://arxiv.org/html/2612.47170v1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H5V2h1m8 0v6h5M9 12h6m-6 4h6"/></svg>Paper</a>
-          <a href="https://arxiv.org/pdf/2612.47170"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>PDF</a>
-          <a href="https://github.com/dongdongbh/selection-regret"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>GitHub</a>
-          <a href="https://github.com/dongdongbh/selection-regret/blob/main/DATA.md"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a9 3 0 1 0 18 0 9 3 0 1 0-18 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0"/></svg>Data</a>
+          <a href="https://arxiv.org/html/2612.47170v1" data-event="paper_click"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H5V2h1m8 0v6h5M9 12h6m-6 4h6"/></svg>Paper</a>
+          <a href="https://arxiv.org/pdf/2612.47170" data-event="paper_pdf_click"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>PDF</a>
+          <a href="https://github.com/dongdongbh/selection-regret" data-event="github_click"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>GitHub</a>
+          <a href="https://github.com/dongdongbh/selection-regret/blob/main/DATA.md" data-event="data_click"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a9 3 0 1 0 18 0 9 3 0 1 0-18 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0"/></svg>Data</a>
           <a href="#citation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v7l-4 7H3l3-7H4zM15 5h6v7l-4 7h-3l3-7h-2z"/></svg>Cite</a>
         </nav>
       </div>
@@ -110,7 +129,7 @@
 }</pre>
         </div>
       </section>
-      <footer><a href="https://dongdongbh.tech/projects/">More research by Dongda Li</a><a href="#overview">Back to top ↑</a></footer>
+      <footer><a href="https://dongdongbh.tech/projects/">More research by Dongda Li</a><a href="https://dongdongbh.tech/terms/#google-analytics">Privacy</a><a href="#overview">Back to top ↑</a></footer>
     </main>
     <script>
       const button = document.querySelector('button');
